@@ -84,6 +84,10 @@ conferência: `npx remotion still <Id> q.png --frame=N`. Grátis para pessoa fí
 - `remotion/ilha-ep1`: demo do canal de dorama "Ilha dos Desconhecidos" (sobrevivência, bonecos 2D, 16:9). Personagens
   originais no `Boneco` (`voce`, `hana`, `davi`, `bento`); cenários da ilha em `src/ilha.tsx` (praia por hora do dia, coqueiro,
   fogueira, rocha, pegadas, rádio). Fala da Hana com `[francisca]` na narração.
+  **Boneco 2.0** (a versão mais nova, copie daqui): `Boneco` com `t`/`fase` (respiração, troca de peso, cabeça inclinando
+  quando parado) e `abre` (boca aberta); `src/anima.ts` com `fala()` (boca sincronizada pelo `src/palavras.ts`, gerado do
+  transcript), `pose()`/`valor()` (transição com mola), `estado()` (máquina de estados: parado, falando, surpreso, triste, feliz,
+  assustado, comemorando, pensando), `arco()` e `cascata()`. Sem filtros SVG pesados: renderiza na CPU.
 - Fotos grátis: Unsplash (`?license=free`, baixar `images.unsplash.com/photo-ID?w=1080&h=1920&fit=crop`);
   trilha: Pixabay Music (licença Pixabay). Registre autor/licença no código.
 - Dueto de vozes: linhas do roteiro começando com `[francisca]` / `[antonio]` no `falar_natural.py`.
