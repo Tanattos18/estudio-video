@@ -1,0 +1,67 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      color: var(--ink);
+    }
+    #pr-livro {
+      position: absolute;
+      top: 330px;
+      left: 390px;
+      width: 300px;
+      height: 200px;
+    }
+    #pr-com {
+      position: absolute;
+      top: 600px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 700 64px/1 var(--font-display);
+      color: var(--accent);
+      letter-spacing: 0.12em;
+    }
+    #pr-nome {
+      position: absolute;
+      top: 680px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 700 190px/1.15 var(--font-display);
+      text-transform: uppercase;
+    }
+    #pr-barra {
+      position: absolute;
+      top: 930px;
+      left: 340px;
+      width: 400px;
+      height: 10px;
+      border-radius: 5px;
+      background: var(--accent);
+      transform-origin: center center;
+    }
+  </style>
+  <div id="root" data-composition-id="preletor" data-width="1080" data-height="1920">
+    <svg id="pr-livro" viewBox="0 0 300 200" fill="none" stroke="#ffffff" stroke-width="9"
+      stroke-linejoin="round" stroke-linecap="round">
+      <path id="pr-pag-e" d="M150 40 C115 18 60 14 18 26 V176 C60 164 115 168 150 190 Z" />
+      <path id="pr-pag-d" d="M150 40 C185 18 240 14 282 26 V176 C240 164 185 168 150 190 Z" />
+      <path d="M150 40 V190" />
+      <path d="M232 20 V70 L246 58 L260 70 V22" stroke="#f8d700" fill="#f8d700" />
+    </svg>
+    <div id="pr-com">PALAVRA COM</div>
+    <div id="pr-nome" data-var-text="preletor">PR. GIORGE</div>
+    <div id="pr-barra"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#root", { opacity: 0 }, { opacity: 1, duration: 0.12 }, 0);
+    tl.fromTo("#pr-livro", { opacity: 0, y: 40, scale: 0.8 }, { opacity: 1, y: 0, scale: 1, duration: 0.45, ease: "back.out(1.8)" }, 0);
+    tl.fromTo("#pr-com", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.1);
+    tl.fromTo("#pr-nome", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out" }, 0.2);
+    tl.fromTo("#pr-barra", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 0.5);
+    tl.to("#root", { opacity: 0, duration: 0.15, ease: "power2.in" }, 1.98);
+    window.__timelines["preletor"] = tl;
+  </script>
+</template>

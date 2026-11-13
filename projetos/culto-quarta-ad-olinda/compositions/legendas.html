@@ -1,0 +1,103 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+    }
+    .lg-grupo {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 1200px;
+      text-align: center;
+      overflow: visible;
+    }
+    .lg-caixa {
+      display: inline-block;
+      max-width: 900px;
+      padding: 16px 30px;
+      border-radius: 16px;
+      background: rgba(0, 32, 85, 0.9);
+      font: 700 54px/1.25 var(--font-body);
+      color: #ffffff;
+    }
+    .lg-palavra {
+      display: inline-block;
+      margin: 0 0.06em;
+    }
+  </style>
+  <div id="root" data-composition-id="legendas" data-width="1080" data-height="1920">
+    <div id="lg0" class="clip lg-grupo" data-start="0.220" data-duration="1.18"><span id="lg0-caixa" class="lg-caixa"><span id="lg0-w0" class="lg-palavra">Hoje</span> <span id="lg0-w1" class="lg-palavra">é</span> <span id="lg0-w2" class="lg-palavra">quarta-feira,</span></span></div>
+    <div id="lg1" class="clip lg-grupo" data-start="1.400" data-duration="2.4"><span id="lg1-caixa" class="lg-caixa"><span id="lg1-w0" class="lg-palavra">e</span> <span id="lg1-w1" class="lg-palavra">tem</span> <span id="lg1-w2" class="lg-palavra">culto</span> <span id="lg1-w3" class="lg-palavra">na</span> <span id="lg1-w4" class="lg-palavra">Assembleia</span> <span id="lg1-w5" class="lg-palavra">de</span> <span id="lg1-w6" class="lg-palavra">Deus</span> <span id="lg1-w7" class="lg-palavra">Olinda!</span></span></div>
+    <div id="lg2" class="clip lg-grupo" data-start="3.800" data-duration="1.63"><span id="lg2-caixa" class="lg-caixa"><span id="lg2-w0" class="lg-palavra">Às</span> <span id="lg2-w1" class="lg-palavra">20</span> <span id="lg2-w2" class="lg-palavra">horas.</span></span></div>
+    <div id="lg3" class="clip lg-grupo" data-start="5.740" data-duration="1.87"><span id="lg3-caixa" class="lg-caixa"><span id="lg3-w0" class="lg-palavra">Com</span> <span id="lg3-w1" class="lg-palavra">a</span> <span id="lg3-w2" class="lg-palavra">palavra</span> <span id="lg3-w3" class="lg-palavra">do</span> <span id="lg3-w4" class="lg-palavra">Pastor</span> <span id="lg3-w5" class="lg-palavra">Giorge.</span></span></div>
+    <div id="lg4" class="clip lg-grupo" data-start="7.900" data-duration="1.83"><span id="lg4-caixa" class="lg-caixa"><span id="lg4-w0" class="lg-palavra">Uma</span> <span id="lg4-w1" class="lg-palavra">casa</span> <span id="lg4-w2" class="lg-palavra">para</span> <span id="lg4-w3" class="lg-palavra">chamar</span> <span id="lg4-w4" class="lg-palavra">de</span> <span id="lg4-w5" class="lg-palavra">sua.</span></span></div>
+    <div id="lg5" class="clip lg-grupo" data-start="9.900" data-duration="1.09"><span id="lg5-caixa" class="lg-caixa"><span id="lg5-w0" class="lg-palavra">Te</span> <span id="lg5-w1" class="lg-palavra">esperamos!</span></span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#lg0-caixa", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "power3.out" }, 0.220);
+    tl.fromTo("#lg0-w0", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 0.300);
+    tl.to("#lg0-w0", { color: "#ffffff", scale: 1, duration: 0.1 }, 0.720);
+    tl.fromTo("#lg0-w1", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 0.720);
+    tl.to("#lg0-w1", { color: "#ffffff", scale: 1, duration: 0.1 }, 0.820);
+    tl.fromTo("#lg0-w2", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 0.820);
+    tl.to("#lg0-caixa", { opacity: 0, duration: 0.1, ease: "power2.in" }, 1.300);
+    tl.fromTo("#lg1-caixa", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "power3.out" }, 1.400);
+    tl.fromTo("#lg1-w0", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 1.480);
+    tl.to("#lg1-w0", { color: "#ffffff", scale: 1, duration: 0.1 }, 1.740);
+    tl.fromTo("#lg1-w1", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 1.740);
+    tl.to("#lg1-w1", { color: "#ffffff", scale: 1, duration: 0.1 }, 1.860);
+    tl.fromTo("#lg1-w2", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 1.860);
+    tl.to("#lg1-w2", { color: "#ffffff", scale: 1, duration: 0.1 }, 2.220);
+    tl.fromTo("#lg1-w3", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 2.220);
+    tl.to("#lg1-w3", { color: "#ffffff", scale: 1, duration: 0.1 }, 2.320);
+    tl.fromTo("#lg1-w4", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 2.320);
+    tl.to("#lg1-w4", { color: "#ffffff", scale: 1, duration: 0.1 }, 2.840);
+    tl.fromTo("#lg1-w5", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 2.840);
+    tl.to("#lg1-w5", { color: "#ffffff", scale: 1, duration: 0.1 }, 2.940);
+    tl.fromTo("#lg1-w6", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 2.940);
+    tl.to("#lg1-w6", { color: "#ffffff", scale: 1, duration: 0.1 }, 3.160);
+    tl.fromTo("#lg1-w7", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 3.160);
+    tl.to("#lg1-caixa", { opacity: 0, duration: 0.1, ease: "power2.in" }, 3.700);
+    tl.fromTo("#lg2-caixa", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "power3.out" }, 3.800);
+    tl.fromTo("#lg2-w0", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 3.880);
+    tl.to("#lg2-w0", { color: "#ffffff", scale: 1, duration: 0.1 }, 4.440);
+    tl.fromTo("#lg2-w1", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 4.440);
+    tl.to("#lg2-w1", { color: "#ffffff", scale: 1, duration: 0.1 }, 4.680);
+    tl.fromTo("#lg2-w2", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 4.680);
+    tl.to("#lg2-caixa", { opacity: 0, duration: 0.1, ease: "power2.in" }, 5.330);
+    tl.fromTo("#lg3-caixa", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "power3.out" }, 5.740);
+    tl.fromTo("#lg3-w0", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 5.820);
+    tl.to("#lg3-w0", { color: "#ffffff", scale: 1, duration: 0.1 }, 5.960);
+    tl.fromTo("#lg3-w1", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 5.960);
+    tl.to("#lg3-w1", { color: "#ffffff", scale: 1, duration: 0.1 }, 6.060);
+    tl.fromTo("#lg3-w2", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 6.060);
+    tl.to("#lg3-w2", { color: "#ffffff", scale: 1, duration: 0.1 }, 6.340);
+    tl.fromTo("#lg3-w3", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 6.340);
+    tl.to("#lg3-w3", { color: "#ffffff", scale: 1, duration: 0.1 }, 6.540);
+    tl.fromTo("#lg3-w4", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 6.540);
+    tl.to("#lg3-w4", { color: "#ffffff", scale: 1, duration: 0.1 }, 6.760);
+    tl.fromTo("#lg3-w5", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 6.760);
+    tl.to("#lg3-caixa", { opacity: 0, duration: 0.1, ease: "power2.in" }, 7.510);
+    tl.fromTo("#lg4-caixa", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "power3.out" }, 7.900);
+    tl.fromTo("#lg4-w0", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 7.980);
+    tl.to("#lg4-w0", { color: "#ffffff", scale: 1, duration: 0.1 }, 8.100);
+    tl.fromTo("#lg4-w1", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 8.100);
+    tl.to("#lg4-w1", { color: "#ffffff", scale: 1, duration: 0.1 }, 8.380);
+    tl.fromTo("#lg4-w2", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 8.380);
+    tl.to("#lg4-w2", { color: "#ffffff", scale: 1, duration: 0.1 }, 8.640);
+    tl.fromTo("#lg4-w3", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 8.640);
+    tl.to("#lg4-w3", { color: "#ffffff", scale: 1, duration: 0.1 }, 8.960);
+    tl.fromTo("#lg4-w4", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 8.960);
+    tl.to("#lg4-w4", { color: "#ffffff", scale: 1, duration: 0.1 }, 9.100);
+    tl.fromTo("#lg4-w5", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 9.100);
+    tl.to("#lg4-caixa", { opacity: 0, duration: 0.1, ease: "power2.in" }, 9.630);
+    tl.fromTo("#lg5-caixa", { opacity: 0, y: 18, scale: 0.96 }, { opacity: 1, y: 0, scale: 1, duration: 0.16, ease: "power3.out" }, 9.900);
+    tl.fromTo("#lg5-w0", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 9.980);
+    tl.to("#lg5-w0", { color: "#ffffff", scale: 1, duration: 0.1 }, 10.140);
+    tl.fromTo("#lg5-w1", { color: "#ffffff", scale: 1 }, { color: "#f8d700", scale: 1.08, duration: 0.08 }, 10.140);
+    tl.to("#lg5-caixa", { opacity: 0, duration: 0.1, ease: "power2.in" }, 10.890);
+    window.__timelines["legendas"] = tl;
+  </script>
+</template>

@@ -1,0 +1,427 @@
+[
+ [
+  {
+   "text": "Seu",
+   "start": 0.2,
+   "end": 0.439
+  },
+  {
+   "text": "negócio",
+   "start": 0.45,
+   "end": 0.87
+  },
+  {
+   "text": "ainda",
+   "start": 0.882,
+   "end": 1.075
+  },
+  {
+   "text": "depende",
+   "start": 1.086,
+   "end": 1.518
+  }
+ ],
+ [
+  {
+   "text": "só",
+   "start": 1.53,
+   "end": 1.711
+  },
+  {
+   "text": "do",
+   "start": 1.723,
+   "end": 1.825
+  },
+  {
+   "text": "boca",
+   "start": 1.836,
+   "end": 2.098
+  },
+  {
+   "text": "a",
+   "start": 2.109,
+   "end": 2.132
+  },
+  {
+   "text": "boca?",
+   "start": 2.143,
+   "end": 2.495
+  }
+ ],
+ [
+  {
+   "text": "O",
+   "start": 3.025,
+   "end": 3.116
+  },
+  {
+   "text": "cliente",
+   "start": 3.128,
+   "end": 3.582
+  },
+  {
+   "text": "procura",
+   "start": 3.594,
+   "end": 3.991
+  },
+  {
+   "text": "no",
+   "start": 4.003,
+   "end": 4.105
+  },
+  {
+   "text": "Google",
+   "start": 4.116,
+   "end": 4.503
+  }
+ ],
+ [
+  {
+   "text": "e",
+   "start": 4.514,
+   "end": 4.548
+  },
+  {
+   "text": "não",
+   "start": 4.56,
+   "end": 4.764
+  },
+  {
+   "text": "te",
+   "start": 4.775,
+   "end": 4.9
+  },
+  {
+   "text": "acha.",
+   "start": 4.912,
+   "end": 5.253
+  }
+ ],
+ [
+  {
+   "text": "Manda",
+   "start": 6.032,
+   "end": 6.362
+  },
+  {
+   "text": "mensagem",
+   "start": 6.373,
+   "end": 6.975
+  },
+  {
+   "text": "e",
+   "start": 6.987,
+   "end": 7.021
+  },
+  {
+   "text": "ninguém",
+   "start": 7.032,
+   "end": 7.396
+  },
+  {
+   "text": "responde.",
+   "start": 7.407,
+   "end": 8.01
+  }
+ ],
+ [
+  {
+   "text": "A",
+   "start": 8.54,
+   "end": 8.653
+  },
+  {
+   "text": "Akylla",
+   "start": 8.665,
+   "end": 9.005
+  },
+  {
+   "text": "Studio",
+   "start": 9.017,
+   "end": 9.403
+  },
+  {
+   "text": "cria",
+   "start": 9.415,
+   "end": 9.642
+  },
+  {
+   "text": "sites,",
+   "start": 9.653,
+   "end": 10.153
+  }
+ ],
+ [
+  {
+   "text": "lojas",
+   "start": 10.29,
+   "end": 10.699
+  },
+  {
+   "text": "virtuais,",
+   "start": 10.71,
+   "end": 11.267
+  }
+ ],
+ [
+  {
+   "text": "cardápios",
+   "start": 11.46,
+   "end": 12.017
+  },
+  {
+   "text": "digitais,",
+   "start": 12.028,
+   "end": 12.653
+  }
+ ],
+ [
+  {
+   "text": "sistemas",
+   "start": 12.926,
+   "end": 13.38
+  },
+  {
+   "text": "e",
+   "start": 13.392,
+   "end": 13.505
+  },
+  {
+   "text": "bots",
+   "start": 13.517,
+   "end": 13.858
+  }
+ ],
+ [
+  {
+   "text": "com",
+   "start": 13.869,
+   "end": 13.983
+  },
+  {
+   "text": "inteligência",
+   "start": 13.994,
+   "end": 14.528
+  },
+  {
+   "text": "artificial",
+   "start": 14.54,
+   "end": 15.096
+  }
+ ],
+ [
+  {
+   "text": "para",
+   "start": 15.108,
+   "end": 15.278
+  },
+  {
+   "text": "pequenos",
+   "start": 15.29,
+   "end": 15.676
+  },
+  {
+   "text": "negócios.",
+   "start": 15.687,
+   "end": 16.29
+  }
+ ],
+ [
+  {
+   "text": "São",
+   "start": 16.82,
+   "end": 17.104
+  },
+  {
+   "text": "4",
+   "start": 17.115,
+   "end": 17.467
+  },
+  {
+   "text": "produtos",
+   "start": 17.479,
+   "end": 17.945
+  },
+  {
+   "text": "no",
+   "start": 17.956,
+   "end": 18.047
+  },
+  {
+   "text": "ar",
+   "start": 18.058,
+   "end": 18.183
+  }
+ ],
+ [
+  {
+   "text": "e",
+   "start": 18.195,
+   "end": 18.229
+  },
+  {
+   "text": "projetos",
+   "start": 18.24,
+   "end": 18.785
+  },
+  {
+   "text": "para",
+   "start": 18.797,
+   "end": 18.967
+  },
+  {
+   "text": "clientes",
+   "start": 18.979,
+   "end": 19.433
+  },
+  {
+   "text": "reais,",
+   "start": 19.445,
+   "end": 19.876
+  }
+ ],
+ [
+  {
+   "text": "aqui",
+   "start": 20.092,
+   "end": 20.274
+  },
+  {
+   "text": "em",
+   "start": 20.286,
+   "end": 20.376
+  },
+  {
+   "text": "Goiânia.",
+   "start": 20.388,
+   "end": 20.876
+  }
+ ],
+ [
+  {
+   "text": "Página",
+   "start": 21.406,
+   "end": 21.77
+  },
+  {
+   "text": "de",
+   "start": 21.781,
+   "end": 21.872
+  },
+  {
+   "text": "vendas",
+   "start": 21.884,
+   "end": 22.179
+  }
+ ],
+ [
+  {
+   "text": "a",
+   "start": 22.19,
+   "end": 22.304
+  },
+  {
+   "text": "partir",
+   "start": 22.315,
+   "end": 22.668
+  },
+  {
+   "text": "de",
+   "start": 22.679,
+   "end": 22.759
+  },
+  {
+   "text": "R$",
+   "start": 22.77,
+   "end": 23.338
+  },
+  {
+   "text": "900.",
+   "start": 23.35,
+   "end": 23.815
+  }
+ ],
+ [
+  {
+   "text": "Cardápio",
+   "start": 24.595,
+   "end": 25.129
+  },
+  {
+   "text": "digital",
+   "start": 25.14,
+   "end": 25.572
+  }
+ ],
+ [
+  {
+   "text": "a",
+   "start": 25.584,
+   "end": 25.629
+  },
+  {
+   "text": "partir",
+   "start": 25.64,
+   "end": 26.004
+  },
+  {
+   "text": "de",
+   "start": 26.015,
+   "end": 26.106
+  },
+  {
+   "text": "R$",
+   "start": 26.118,
+   "end": 26.445
+  },
+  {
+   "text": "297.",
+   "start": 26.445,
+   "end": 27.425
+  }
+ ],
+ [
+  {
+   "text": "Orçamento",
+   "start": 27.955,
+   "end": 28.5
+  },
+  {
+   "text": "grátis",
+   "start": 28.511,
+   "end": 28.898
+  },
+  {
+   "text": "e",
+   "start": 28.909,
+   "end": 29.011
+  },
+  {
+   "text": "sem",
+   "start": 29.023,
+   "end": 29.193
+  },
+  {
+   "text": "compromisso.",
+   "start": 29.205,
+   "end": 29.818
+  }
+ ],
+ [
+  {
+   "text": "Chama",
+   "start": 30.598,
+   "end": 30.95
+  },
+  {
+   "text": "no",
+   "start": 30.961,
+   "end": 31.041
+  },
+  {
+   "text": "WhatsApp!",
+   "start": 31.052,
+   "end": 31.78
+  }
+ ]
+]

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      /* Identidade AD Olinda (Instagram @ad.olinda.oficial) */
+      :root {
+        --ground: #004aad;
+        --ground-deep: #002a6b;
+        --ground-light: #1f6fe0;
+        --ink: #ffffff;
+        --muted: rgba(255, 255, 255, 0.72);
+        --accent: #f8d700;
+        --font-display: "Oswald";
+        --font-body: "Inter";
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        font-family: var(--font-body);
+      }
+      #bg {
+        position: absolute;
+        inset: 0;
+        background-color: var(--ground);
+        background-image:
+          radial-gradient(ellipse 70% 40% at 50% 62%, rgba(248, 215, 0, 0.22) 0%, transparent 70%),
+          radial-gradient(ellipse 90% 55% at 50% 0%, var(--ground-light) 0%, transparent 70%),
+          radial-gradient(ellipse at 50% 60%, transparent 45%, var(--ground-deep) 100%),
+          radial-gradient(rgba(255, 255, 255, 0.09) 2px, transparent 2.5px);
+        background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="15.5" data-width="1080" data-height="1920">
+      <div id="bg" class="clip" data-start="0" data-duration="15.5" data-track-index="0" data-layout-ignore></div>
+      <div id="saudacao" data-composition-id="saudacao" data-composition-src="compositions/saudacao.html"
+        data-start="0" data-duration="2.9" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="convite" data-composition-id="convite" data-composition-src="compositions/convite.html"
+        data-start="2.9" data-duration="4.85" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="palavra" data-composition-id="palavra" data-composition-src="compositions/palavra.html"
+        data-start="7.75" data-duration="2.7" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="casa" data-composition-id="casa" data-composition-src="compositions/casa.html"
+        data-start="10.45" data-duration="5.05" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="boneco" data-composition-id="boneco" data-composition-src="compositions/boneco.html"
+        data-start="0" data-duration="15.5" data-track-index="2" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="legendas" data-composition-id="legendas" data-composition-src="compositions/legendas.html"
+        data-start="0" data-duration="15.5" data-track-index="3" data-track-kind="captions"
+        data-width="1080" data-height="1920"></div>
+
+      <audio id="narracao" class="clip" src="assets/narracao.wav" data-start="0.3" data-track-index="4"
+        data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

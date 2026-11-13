@@ -1,0 +1,332 @@
+[
+ [
+  {
+   "text": "Seu",
+   "start": 0.19,
+   "end": 0.463
+  },
+  {
+   "text": "celular",
+   "start": 0.474,
+   "end": 0.917
+  },
+  {
+   "text": "morre",
+   "start": 0.929,
+   "end": 1.258
+  },
+  {
+   "text": "antes",
+   "start": 1.27,
+   "end": 1.576
+  }
+ ],
+ [
+  {
+   "text": "do",
+   "start": 1.588,
+   "end": 1.701
+  },
+  {
+   "text": "dia",
+   "start": 1.713,
+   "end": 1.917
+  },
+  {
+   "text": "acabar?",
+   "start": 1.929,
+   "end": 2.36
+  }
+ ],
+ [
+  {
+   "text": "Esse",
+   "start": 2.87,
+   "end": 3.098
+  },
+  {
+   "text": "power",
+   "start": 3.109,
+   "end": 3.427
+  },
+  {
+   "text": "bank",
+   "start": 3.439,
+   "end": 3.78
+  },
+  {
+   "text": "da",
+   "start": 3.791,
+   "end": 3.893
+  },
+  {
+   "text": "Kapbom",
+   "start": 3.905,
+   "end": 4.257
+  }
+ ],
+ [
+  {
+   "text": "gruda",
+   "start": 4.268,
+   "end": 4.575
+  },
+  {
+   "text": "no",
+   "start": 4.586,
+   "end": 4.666
+  },
+  {
+   "text": "celular",
+   "start": 4.677,
+   "end": 5.109
+  },
+  {
+   "text": "compatível",
+   "start": 5.132,
+   "end": 5.848
+  }
+ ],
+ [
+  {
+   "text": "e",
+   "start": 5.905,
+   "end": 5.973
+  },
+  {
+   "text": "carrega",
+   "start": 5.984,
+   "end": 6.393
+  },
+  {
+   "text": "sem",
+   "start": 6.405,
+   "end": 6.598
+  },
+  {
+   "text": "fio.",
+   "start": 6.609,
+   "end": 6.916
+  }
+ ],
+ [
+  {
+   "text": "São",
+   "start": 7.426,
+   "end": 7.71
+  },
+  {
+   "text": "10.000",
+   "start": 7.721,
+   "end": 8.424
+  },
+  {
+   "text": "mAh,",
+   "start": 8.424,
+   "end": 8.846
+  }
+ ],
+ [
+  {
+   "text": "carga",
+   "start": 8.949,
+   "end": 9.255
+  },
+  {
+   "text": "turbo",
+   "start": 9.267,
+   "end": 9.608
+  },
+  {
+   "text": "de",
+   "start": 9.619,
+   "end": 9.733
+  },
+  {
+   "text": "22,5W",
+   "start": 9.744,
+   "end": 10.971
+  }
+ ],
+ [
+  {
+   "text": "e",
+   "start": 10.983,
+   "end": 11.119
+  },
+  {
+   "text": "cabo",
+   "start": 11.153,
+   "end": 11.415
+  },
+  {
+   "text": "embutido.",
+   "start": 11.426,
+   "end": 11.994
+  }
+ ],
+ [
+  {
+   "text": "E",
+   "start": 12.504,
+   "end": 12.584
+  },
+  {
+   "text": "o",
+   "start": 12.595,
+   "end": 12.652
+  },
+  {
+   "text": "display",
+   "start": 12.663,
+   "end": 13.015
+  },
+  {
+   "text": "mostra",
+   "start": 13.027,
+   "end": 13.39
+  }
+ ],
+ [
+  {
+   "text": "quanto",
+   "start": 13.425,
+   "end": 13.731
+  },
+  {
+   "text": "de",
+   "start": 13.743,
+   "end": 13.822
+  },
+  {
+   "text": "bateria",
+   "start": 13.834,
+   "end": 14.243
+  },
+  {
+   "text": "ainda",
+   "start": 14.254,
+   "end": 14.493
+  },
+  {
+   "text": "resta.",
+   "start": 14.504,
+   "end": 14.936
+  }
+ ],
+ [
+  {
+   "text": "Na",
+   "start": 15.446,
+   "end": 15.594
+  },
+  {
+   "text": "inauguração",
+   "start": 15.605,
+   "end": 16.207
+  },
+  {
+   "text": "da",
+   "start": 16.219,
+   "end": 16.298
+  },
+  {
+   "text": "Akylla",
+   "start": 16.31,
+   "end": 16.594
+  },
+  {
+   "text": "Shop,",
+   "start": 16.605,
+   "end": 17.037
+  }
+ ],
+ [
+  {
+   "text": "sai",
+   "start": 17.219,
+   "end": 17.4
+  },
+  {
+   "text": "de",
+   "start": 17.412,
+   "end": 17.514
+  },
+  {
+   "text": "R$",
+   "start": 17.525,
+   "end": 17.747
+  },
+  {
+   "text": "119,80",
+   "start": 17.747,
+   "end": 18.855
+  }
+ ],
+ [
+  {
+   "text": "por",
+   "start": 18.866,
+   "end": 19.003
+  },
+  {
+   "text": "R$",
+   "start": 19.014,
+   "end": 19.205
+  },
+  {
+   "text": "107,80",
+   "start": 19.205,
+   "end": 20.162
+  },
+  {
+   "text": "no",
+   "start": 20.173,
+   "end": 20.264
+  },
+  {
+   "text": "PIX.",
+   "start": 20.275,
+   "end": 20.866
+  }
+ ],
+ [
+  {
+   "text": "Válido",
+   "start": 21.376,
+   "end": 21.763
+  },
+  {
+   "text": "até",
+   "start": 21.774,
+   "end": 21.979
+  },
+  {
+   "text": "dia",
+   "start": 21.99,
+   "end": 22.263
+  },
+  {
+   "text": "10.",
+   "start": 22.274,
+   "end": 22.581
+  }
+ ],
+ [
+  {
+   "text": "Link",
+   "start": 22.592,
+   "end": 22.854
+  },
+  {
+   "text": "na",
+   "start": 22.865,
+   "end": 22.99
+  },
+  {
+   "text": "bio!",
+   "start": 23.001,
+   "end": 23.285
+  }
+ ]
+]

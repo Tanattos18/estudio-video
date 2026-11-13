@@ -1,0 +1,548 @@
+[
+ {
+  "id": "w0",
+  "text": "Faz",
+  "start": 0.2,
+  "end": 0.507
+ },
+ {
+  "id": "w1",
+  "text": "quanto",
+  "start": 0.518,
+  "end": 0.836
+ },
+ {
+  "id": "w2",
+  "text": "tempo",
+  "start": 0.848,
+  "end": 1.166
+ },
+ {
+  "id": "w3",
+  "text": "que",
+  "start": 1.177,
+  "end": 1.268
+ },
+ {
+  "id": "w4",
+  "text": "você",
+  "start": 1.28,
+  "end": 1.518
+ },
+ {
+  "id": "w5",
+  "text": "não",
+  "start": 1.53,
+  "end": 1.711
+ },
+ {
+  "id": "w6",
+  "text": "limpa",
+  "start": 1.723,
+  "end": 1.995
+ },
+ {
+  "id": "w7",
+  "text": "o",
+  "start": 2.007,
+  "end": 2.03
+ },
+ {
+  "id": "w8",
+  "text": "seu",
+  "start": 2.041,
+  "end": 2.211
+ },
+ {
+  "id": "w9",
+  "text": "ar-condicionado",
+  "start": 2.223,
+  "end": 2.95
+ },
+ {
+  "id": "w10",
+  "text": "Olha",
+  "start": 3.48,
+  "end": 3.753
+ },
+ {
+  "id": "w11",
+  "text": "três",
+  "start": 3.764,
+  "end": 4.025
+ },
+ {
+  "id": "w12",
+  "text": "motivos",
+  "start": 4.037,
+  "end": 4.525
+ },
+ {
+  "id": "w13",
+  "text": "pra",
+  "start": 4.537,
+  "end": 4.673
+ },
+ {
+  "id": "w14",
+  "text": "fazer",
+  "start": 4.685,
+  "end": 4.991
+ },
+ {
+  "id": "w15",
+  "text": "a",
+  "start": 5.003,
+  "end": 5.048
+ },
+ {
+  "id": "w16",
+  "text": "manutenção",
+  "start": 5.06,
+  "end": 5.696
+ },
+ {
+  "id": "w17",
+  "text": "agora",
+  "start": 5.707,
+  "end": 6.082
+ },
+ {
+  "id": "w18",
+  "text": "Um",
+  "start": 6.612,
+  "end": 6.851
+ },
+ {
+  "id": "w19",
+  "text": "economia",
+  "start": 7.055,
+  "end": 7.624
+ },
+ {
+  "id": "w20",
+  "text": "de",
+  "start": 7.635,
+  "end": 7.714
+ },
+ {
+  "id": "w21",
+  "text": "energia",
+  "start": 7.726,
+  "end": 8.305
+ },
+ {
+  "id": "w22",
+  "text": "Com",
+  "start": 9.085,
+  "end": 9.278
+ },
+ {
+  "id": "w23",
+  "text": "o",
+  "start": 9.29,
+  "end": 9.324
+ },
+ {
+  "id": "w24",
+  "text": "filtro",
+  "start": 9.335,
+  "end": 9.687
+ },
+ {
+  "id": "w25",
+  "text": "e",
+  "start": 9.699,
+  "end": 9.744
+ },
+ {
+  "id": "w26",
+  "text": "a",
+  "start": 9.755,
+  "end": 9.812
+ },
+ {
+  "id": "w27",
+  "text": "serpentina",
+  "start": 9.824,
+  "end": 10.38
+ },
+ {
+  "id": "w28",
+  "text": "sujos",
+  "start": 10.392,
+  "end": 10.835
+ },
+ {
+  "id": "w29",
+  "text": "o",
+  "start": 11.085,
+  "end": 11.142
+ },
+ {
+  "id": "w30",
+  "text": "aparelho",
+  "start": 11.153,
+  "end": 11.562
+ },
+ {
+  "id": "w31",
+  "text": "força",
+  "start": 11.574,
+  "end": 11.937
+ },
+ {
+  "id": "w32",
+  "text": "mais",
+  "start": 11.949,
+  "end": 12.187
+ },
+ {
+  "id": "w33",
+  "text": "e",
+  "start": 12.199,
+  "end": 12.312
+ },
+ {
+  "id": "w34",
+  "text": "a",
+  "start": 12.324,
+  "end": 12.392
+ },
+ {
+  "id": "w35",
+  "text": "conta",
+  "start": 12.403,
+  "end": 12.71
+ },
+ {
+  "id": "w36",
+  "text": "de",
+  "start": 12.721,
+  "end": 12.812
+ },
+ {
+  "id": "w37",
+  "text": "luz",
+  "start": 12.824,
+  "end": 13.051
+ },
+ {
+  "id": "w38",
+  "text": "sobe",
+  "start": 13.062,
+  "end": 13.426
+ },
+ {
+  "id": "w39",
+  "text": "Dois",
+  "start": 13.956,
+  "end": 14.433
+ },
+ {
+  "id": "w40",
+  "text": "ar",
+  "start": 14.649,
+  "end": 14.808
+ },
+ {
+  "id": "w41",
+  "text": "mais",
+  "start": 14.819,
+  "end": 15.069
+ },
+ {
+  "id": "w42",
+  "text": "saudável",
+  "start": 15.081,
+  "end": 15.615
+ },
+ {
+  "id": "w43",
+  "text": "A",
+  "start": 16.395,
+  "end": 16.485
+ },
+ {
+  "id": "w44",
+  "text": "limpeza",
+  "start": 16.497,
+  "end": 16.985
+ },
+ {
+  "id": "w45",
+  "text": "tira",
+  "start": 16.997,
+  "end": 17.19
+ },
+ {
+  "id": "w46",
+  "text": "a",
+  "start": 17.201,
+  "end": 17.235
+ },
+ {
+  "id": "w47",
+  "text": "poeira",
+  "start": 17.247,
+  "end": 17.633
+ },
+ {
+  "id": "w48",
+  "text": "os",
+  "start": 17.906,
+  "end": 18.031
+ },
+ {
+  "id": "w49",
+  "text": "fungos",
+  "start": 18.042,
+  "end": 18.372
+ },
+ {
+  "id": "w50",
+  "text": "e",
+  "start": 18.383,
+  "end": 18.474
+ },
+ {
+  "id": "w51",
+  "text": "as",
+  "start": 18.485,
+  "end": 18.588
+ },
+ {
+  "id": "w52",
+  "text": "bactérias",
+  "start": 18.599,
+  "end": 19.179
+ },
+ {
+  "id": "w53",
+  "text": "que",
+  "start": 19.19,
+  "end": 19.292
+ },
+ {
+  "id": "w54",
+  "text": "se",
+  "start": 19.304,
+  "end": 19.383
+ },
+ {
+  "id": "w55",
+  "text": "acumulam",
+  "start": 19.395,
+  "end": 19.86
+ },
+ {
+  "id": "w56",
+  "text": "e",
+  "start": 19.872,
+  "end": 19.929
+ },
+ {
+  "id": "w57",
+  "text": "voltam",
+  "start": 19.94,
+  "end": 20.349
+ },
+ {
+  "id": "w58",
+  "text": "pro",
+  "start": 20.36,
+  "end": 20.485
+ },
+ {
+  "id": "w59",
+  "text": "ambiente",
+  "start": 20.497,
+  "end": 21.031
+ },
+ {
+  "id": "w60",
+  "text": "Três",
+  "start": 21.561,
+  "end": 21.936
+ },
+ {
+  "id": "w61",
+  "text": "o",
+  "start": 22.22,
+  "end": 22.277
+ },
+ {
+  "id": "w62",
+  "text": "aparelho",
+  "start": 22.288,
+  "end": 22.72
+ },
+ {
+  "id": "w63",
+  "text": "dura",
+  "start": 22.731,
+  "end": 22.993
+ },
+ {
+  "id": "w64",
+  "text": "mais",
+  "start": 23.004,
+  "end": 23.424
+ },
+ {
+  "id": "w65",
+  "text": "Na",
+  "start": 24.204,
+  "end": 24.34
+ },
+ {
+  "id": "w66",
+  "text": "manutenção",
+  "start": 24.352,
+  "end": 25.056
+ },
+ {
+  "id": "w67",
+  "text": "o",
+  "start": 25.306,
+  "end": 25.386
+ },
+ {
+  "id": "w68",
+  "text": "técnico",
+  "start": 25.397,
+  "end": 25.806
+ },
+ {
+  "id": "w69",
+  "text": "encontra",
+  "start": 25.818,
+  "end": 26.193
+ },
+ {
+  "id": "w70",
+  "text": "pequenos",
+  "start": 26.204,
+  "end": 26.556
+ },
+ {
+  "id": "w71",
+  "text": "problemas",
+  "start": 26.568,
+  "end": 27.022
+ },
+ {
+  "id": "w72",
+  "text": "antes",
+  "start": 27.034,
+  "end": 27.397
+ },
+ {
+  "id": "w73",
+  "text": "de",
+  "start": 27.409,
+  "end": 27.477
+ },
+ {
+  "id": "w74",
+  "text": "virarem",
+  "start": 27.488,
+  "end": 27.863
+ },
+ {
+  "id": "w75",
+  "text": "um",
+  "start": 27.874,
+  "end": 27.954
+ },
+ {
+  "id": "w76",
+  "text": "conserto",
+  "start": 27.965,
+  "end": 28.465
+ },
+ {
+  "id": "w77",
+  "text": "caro",
+  "start": 28.477,
+  "end": 28.761
+ },
+ {
+  "id": "w78",
+  "text": "Quer",
+  "start": 29.291,
+  "end": 29.484
+ },
+ {
+  "id": "w79",
+  "text": "um",
+  "start": 29.495,
+  "end": 29.598
+ },
+ {
+  "id": "w80",
+  "text": "vídeo",
+  "start": 29.609,
+  "end": 29.859
+ },
+ {
+  "id": "w81",
+  "text": "assim",
+  "start": 29.87,
+  "end": 30.154
+ },
+ {
+  "id": "w82",
+  "text": "para",
+  "start": 30.166,
+  "end": 30.279
+ },
+ {
+  "id": "w83",
+  "text": "a",
+  "start": 30.291,
+  "end": 30.314
+ },
+ {
+  "id": "w84",
+  "text": "sua",
+  "start": 30.325,
+  "end": 30.495
+ },
+ {
+  "id": "w85",
+  "text": "empresa",
+  "start": 30.507,
+  "end": 30.961
+ },
+ {
+  "id": "w86",
+  "text": "Fala",
+  "start": 31.741,
+  "end": 32.139
+ },
+ {
+  "id": "w87",
+  "text": "com",
+  "start": 32.15,
+  "end": 32.309
+ },
+ {
+  "id": "w88",
+  "text": "a",
+  "start": 32.32,
+  "end": 32.366
+ },
+ {
+  "id": "w89",
+  "text": "Akylla",
+  "start": 32.377,
+  "end": 32.695
+ },
+ {
+  "id": "w90",
+  "text": "Studio",
+  "start": 32.707,
+  "end": 33.218
+ }
+]

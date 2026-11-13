@@ -1,0 +1,50 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      color: var(--ink);
+    }
+    #sd-logo {
+      position: absolute;
+      top: 200px;
+      left: 475px;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid var(--ink);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    #sd-titulo {
+      position: absolute;
+      top: 345px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 700 110px/1 var(--font-display);
+      text-transform: uppercase;
+    }
+    #sd-l2 {
+      color: var(--accent);
+    }
+    .sd-linha {
+      display: block;
+    }
+  </style>
+  <div id="root" data-composition-id="saudacao" data-width="1080" data-height="1920">
+    <img id="sd-logo" src="assets/logo-ad-olinda.png" alt="AD Olinda" />
+    <h1 id="sd-titulo">
+      <span id="sd-l1" class="sd-linha">A paz do</span>
+      <span id="sd-l2" class="sd-linha">Senhor!</span>
+    </h1>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Visível no quadro 0 (miniatura): só assenta.
+    tl.fromTo("#sd-logo", { scale: 0.85, rotation: -10 }, { scale: 1, rotation: 0, duration: 0.6, ease: "back.out(2)" }, 0);
+    tl.fromTo(".sd-linha", { scale: 1.08 }, { scale: 1, duration: 0.6, ease: "power3.out", stagger: 0.1 }, 0);
+    const SAIDA = 2.42; // = data-duration do host − 0.18
+    tl.to("#root", { opacity: 0, duration: 0.18, ease: "power2.in" }, SAIDA);
+    window.__timelines["saudacao"] = tl;
+  </script>
+</template>

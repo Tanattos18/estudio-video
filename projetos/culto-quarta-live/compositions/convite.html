@@ -1,0 +1,58 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      color: var(--ink);
+    }
+    #cv-selo {
+      position: absolute;
+      top: 200px;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    #cv-selo span {
+      display: inline-block;
+      padding: 12px 30px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--ground-deep);
+      font: 700 36px/1 var(--font-body);
+      letter-spacing: 0.06em;
+    }
+    #cv-titulo {
+      position: absolute;
+      top: 270px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 700 128px/1.05 var(--font-display);
+      text-transform: uppercase;
+    }
+    #cv-hora {
+      color: var(--accent);
+    }
+    .cv-linha {
+      display: block;
+    }
+  </style>
+  <div id="root" data-composition-id="convite" data-width="1080" data-height="1920">
+    <div id="cv-selo"><span>QUARTA-FEIRA</span></div>
+    <h2 id="cv-titulo">
+      <span id="cv-l1" class="cv-linha">Hoje tem culto</span>
+      <span id="cv-hora" class="cv-linha">às 20h</span>
+    </h2>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const SAIDA = 2.67; // = data-duration do host − 0.18
+    const HORA = 0.9; // quando a voz diz "às vinte horas" (tempo local da cena)
+    tl.fromTo("#root", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 0);
+    tl.fromTo("#cv-selo span", { scale: 0.6 }, { scale: 1, duration: 0.35, ease: "back.out(2.5)" }, 0.05);
+    tl.fromTo("#cv-l1", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, 0.15);
+    tl.fromTo("#cv-hora", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power4.out" }, HORA);
+    tl.to("#root", { opacity: 0, duration: 0.18, ease: "power2.in" }, SAIDA);
+    window.__timelines["convite"] = tl;
+  </script>
+</template>

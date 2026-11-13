@@ -1,0 +1,85 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      color: var(--ink);
+    }
+    #intro-topo {
+      position: absolute;
+      top: 200px;
+      left: 90px;
+      right: 90px;
+      display: flex;
+      justify-content: space-between;
+      font: 600 28px/1 var(--font-body);
+      letter-spacing: 0.24em;
+      color: var(--muted);
+      padding-bottom: 18px;
+      border-bottom: 2px solid rgba(255, 255, 255, 0.18);
+    }
+    #intro-selo {
+      position: absolute;
+      top: 470px;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    #intro-selo span {
+      display: inline-block;
+      padding: 12px 30px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--ground-deep);
+      font: 700 30px/1 var(--font-body);
+      letter-spacing: 0.08em;
+    }
+    #intro-titulo {
+      position: absolute;
+      top: 500px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+    .intro-linha {
+      display: block;
+      font-size: 170px;
+    }
+    #intro-l2 {
+      color: var(--accent);
+    }
+    #intro-regua {
+      position: absolute;
+      top: 1090px;
+      left: 140px;
+      right: 140px;
+      height: 6px;
+      background: var(--accent);
+      transform-origin: left center;
+    }
+  </style>
+  <div id="root" data-composition-id="intro" data-width="1080" data-height="1920">
+    <div id="intro-topo"><span>ESTÚDIO DE VÍDEO</span><span>DEMO</span></div>
+    <div id="intro-selo"><span>BEM-VINDO</span></div>
+    <h1 id="intro-titulo">
+      <span id="intro-l1" class="intro-linha">Seu</span>
+      <span id="intro-l2" class="intro-linha">Estúdio</span>
+      <span id="intro-l3" class="intro-linha">de vídeo</span>
+    </h1>
+    <div id="intro-regua"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#intro-topo", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0);
+    tl.fromTo("#intro-selo span", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)" }, 0.1);
+    // O título já está na tela no quadro 0 (é a miniatura do vídeo); só assenta a escala.
+    tl.fromTo(".intro-linha", { scale: 1.05 }, { scale: 1, duration: 0.6, ease: "power3.out", stagger: 0.08 }, 0);
+    tl.fromTo("#intro-regua", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power2.inOut" }, 0.5);
+    tl.to("#root", { opacity: 0, duration: 0.2, ease: "power2.in" }, 1.98);
+    window.__timelines["intro"] = tl;
+  </script>
+</template>

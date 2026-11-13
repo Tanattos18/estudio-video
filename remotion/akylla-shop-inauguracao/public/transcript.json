@@ -1,0 +1,1118 @@
+[
+ {
+  "id": "w0",
+  "text": "Dez",
+  "start": 0.2,
+  "end": 0.466
+ },
+ {
+  "id": "w1",
+  "text": "por",
+  "start": 0.478,
+  "end": 0.617
+ },
+ {
+  "id": "w2",
+  "text": "cento",
+  "start": 0.628,
+  "end": 0.941
+ },
+ {
+  "id": "w3",
+  "text": "de",
+  "start": 0.952,
+  "end": 1.045
+ },
+ {
+  "id": "w4",
+  "text": "desconto",
+  "start": 1.056,
+  "end": 1.531
+ },
+ {
+  "id": "w5",
+  "text": "na",
+  "start": 1.543,
+  "end": 1.647
+ },
+ {
+  "id": "w6",
+  "text": "loja",
+  "start": 1.658,
+  "end": 1.948
+ },
+ {
+  "id": "w7",
+  "text": "inteira",
+  "start": 1.959,
+  "end": 2.411
+ },
+ {
+  "id": "w8",
+  "text": "É",
+  "start": 2.941,
+  "end": 3.056
+ },
+ {
+  "id": "w9",
+  "text": "a",
+  "start": 3.068,
+  "end": 3.126
+ },
+ {
+  "id": "w10",
+  "text": "inauguração",
+  "start": 3.137,
+  "end": 3.762
+ },
+ {
+  "id": "w11",
+  "text": "da",
+  "start": 3.774,
+  "end": 3.867
+ },
+ {
+  "id": "w12",
+  "text": "Akylla",
+  "start": 3.878,
+  "end": 4.191
+ },
+ {
+  "id": "w13",
+  "text": "Shop",
+  "start": 4.202,
+  "end": 4.665
+ },
+ {
+  "id": "w14",
+  "text": "em",
+  "start": 4.711,
+  "end": 4.804
+ },
+ {
+  "id": "w15",
+  "text": "Goiânia",
+  "start": 4.816,
+  "end": 5.29
+ },
+ {
+  "id": "w16",
+  "text": "com",
+  "start": 5.429,
+  "end": 5.568
+ },
+ {
+  "id": "w17",
+  "text": "quarenta",
+  "start": 5.579,
+  "end": 5.938
+ },
+ {
+  "id": "w18",
+  "text": "e",
+  "start": 5.95,
+  "end": 5.996
+ },
+ {
+  "id": "w19",
+  "text": "dois",
+  "start": 6.008,
+  "end": 6.239
+ },
+ {
+  "id": "w20",
+  "text": "produtos",
+  "start": 6.251,
+  "end": 6.725
+ },
+ {
+  "id": "w21",
+  "text": "em",
+  "start": 6.737,
+  "end": 6.876
+ },
+ {
+  "id": "w22",
+  "text": "promoção",
+  "start": 6.887,
+  "end": 7.478
+ },
+ {
+  "id": "w23",
+  "text": "Tem",
+  "start": 8.008,
+  "end": 8.135
+ },
+ {
+  "id": "w24",
+  "text": "relógio",
+  "start": 8.147,
+  "end": 8.633
+ },
+ {
+  "id": "w25",
+  "text": "inteligente",
+  "start": 8.644,
+  "end": 9.246
+ },
+ {
+  "id": "w26",
+  "text": "a",
+  "start": 9.258,
+  "end": 9.292
+ },
+ {
+  "id": "w27",
+  "text": "partir",
+  "start": 9.304,
+  "end": 9.651
+ },
+ {
+  "id": "w28",
+  "text": "de",
+  "start": 9.663,
+  "end": 9.767
+ },
+ {
+  "id": "w29",
+  "text": "noventa",
+  "start": 9.779,
+  "end": 10.137
+ },
+ {
+  "id": "w30",
+  "text": "e",
+  "start": 10.149,
+  "end": 10.195
+ },
+ {
+  "id": "w31",
+  "text": "cinco",
+  "start": 10.207,
+  "end": 10.496
+ },
+ {
+  "id": "w32",
+  "text": "e",
+  "start": 10.508,
+  "end": 10.554
+ },
+ {
+  "id": "w33",
+  "text": "vinte",
+  "start": 10.566,
+  "end": 10.982
+ },
+ {
+  "id": "w34",
+  "text": "E",
+  "start": 11.512,
+  "end": 11.605
+ },
+ {
+  "id": "w35",
+  "text": "o",
+  "start": 11.616,
+  "end": 11.674
+ },
+ {
+  "id": "w36",
+  "text": "dáblio",
+  "start": 11.686,
+  "end": 12.056
+ },
+ {
+  "id": "w37",
+  "text": "trinta",
+  "start": 12.068,
+  "end": 12.346
+ },
+ {
+  "id": "w38",
+  "text": "e",
+  "start": 12.357,
+  "end": 12.403
+ },
+ {
+  "id": "w39",
+  "text": "um",
+  "start": 12.415,
+  "end": 12.496
+ },
+ {
+  "id": "w40",
+  "text": "Pro",
+  "start": 12.508,
+  "end": 12.658
+ },
+ {
+  "id": "w41",
+  "text": "Max",
+  "start": 12.67,
+  "end": 13.063
+ },
+ {
+  "id": "w42",
+  "text": "da",
+  "start": 13.179,
+  "end": 13.295
+ },
+ {
+  "id": "w43",
+  "text": "Bazik",
+  "start": 13.306,
+  "end": 13.723
+ },
+ {
+  "id": "w44",
+  "text": "por",
+  "start": 13.827,
+  "end": 13.966
+ },
+ {
+  "id": "w45",
+  "text": "duzentos",
+  "start": 13.978,
+  "end": 14.406
+ },
+ {
+  "id": "w46",
+  "text": "e",
+  "start": 14.417,
+  "end": 14.521
+ },
+ {
+  "id": "w47",
+  "text": "trinta",
+  "start": 14.533,
+  "end": 14.799
+ },
+ {
+  "id": "w48",
+  "text": "e",
+  "start": 14.811,
+  "end": 14.857
+ },
+ {
+  "id": "w49",
+  "text": "sete",
+  "start": 14.869,
+  "end": 15.181
+ },
+ {
+  "id": "w50",
+  "text": "e",
+  "start": 15.193,
+  "end": 15.216
+ },
+ {
+  "id": "w51",
+  "text": "quarenta",
+  "start": 15.228,
+  "end": 15.748
+ },
+ {
+  "id": "w52",
+  "text": "Power",
+  "start": 16.278,
+  "end": 16.602
+ },
+ {
+  "id": "w53",
+  "text": "bank",
+  "start": 16.614,
+  "end": 17.089
+ },
+ {
+  "id": "w54",
+  "text": "A",
+  "start": 17.328,
+  "end": 17.42
+ },
+ {
+  "id": "w55",
+  "text": "partir",
+  "start": 17.432,
+  "end": 17.802
+ },
+ {
+  "id": "w56",
+  "text": "de",
+  "start": 17.814,
+  "end": 17.918
+ },
+ {
+  "id": "w57",
+  "text": "quarenta",
+  "start": 17.93,
+  "end": 18.3
+ },
+ {
+  "id": "w58",
+  "text": "e",
+  "start": 18.312,
+  "end": 18.37
+ },
+ {
+  "id": "w59",
+  "text": "três",
+  "start": 18.381,
+  "end": 18.566
+ },
+ {
+  "id": "w60",
+  "text": "e",
+  "start": 18.578,
+  "end": 18.682
+ },
+ {
+  "id": "w61",
+  "text": "setenta",
+  "start": 18.694,
+  "end": 19.261
+ },
+ {
+  "id": "w62",
+  "text": "Headset",
+  "start": 19.791,
+  "end": 20.381
+ },
+ {
+  "id": "w63",
+  "text": "Bluetooth",
+  "start": 20.393,
+  "end": 20.902
+ },
+ {
+  "id": "w64",
+  "text": "por",
+  "start": 20.913,
+  "end": 21.029
+ },
+ {
+  "id": "w65",
+  "text": "sessenta",
+  "start": 21.041,
+  "end": 21.469
+ },
+ {
+  "id": "w66",
+  "text": "e",
+  "start": 21.481,
+  "end": 21.527
+ },
+ {
+  "id": "w67",
+  "text": "um",
+  "start": 21.538,
+  "end": 21.619
+ },
+ {
+  "id": "w68",
+  "text": "reais",
+  "start": 21.631,
+  "end": 22.048
+ },
+ {
+  "id": "w69",
+  "text": "e",
+  "start": 22.268,
+  "end": 22.337
+ },
+ {
+  "id": "w70",
+  "text": "fones",
+  "start": 22.349,
+  "end": 22.707
+ },
+ {
+  "id": "w71",
+  "text": "sem",
+  "start": 22.719,
+  "end": 22.916
+ },
+ {
+  "id": "w72",
+  "text": "fio",
+  "start": 22.927,
+  "end": 23.182
+ },
+ {
+  "id": "w73",
+  "text": "a",
+  "start": 23.194,
+  "end": 23.251
+ },
+ {
+  "id": "w74",
+  "text": "partir",
+  "start": 23.263,
+  "end": 23.599
+ },
+ {
+  "id": "w75",
+  "text": "de",
+  "start": 23.61,
+  "end": 23.703
+ },
+ {
+  "id": "w76",
+  "text": "setenta",
+  "start": 23.714,
+  "end": 24.119
+ },
+ {
+  "id": "w77",
+  "text": "e",
+  "start": 24.131,
+  "end": 24.177
+ },
+ {
+  "id": "w78",
+  "text": "sete",
+  "start": 24.189,
+  "end": 24.536
+ },
+ {
+  "id": "w79",
+  "text": "e",
+  "start": 24.548,
+  "end": 24.582
+ },
+ {
+  "id": "w80",
+  "text": "vinte",
+  "start": 24.594,
+  "end": 24.999
+ },
+ {
+  "id": "w81",
+  "text": "Microfone",
+  "start": 25.529,
+  "end": 26.119
+ },
+ {
+  "id": "w82",
+  "text": "de",
+  "start": 26.131,
+  "end": 26.212
+ },
+ {
+  "id": "w83",
+  "text": "lapela",
+  "start": 26.224,
+  "end": 26.675
+ },
+ {
+  "id": "w84",
+  "text": "sem",
+  "start": 26.687,
+  "end": 26.883
+ },
+ {
+  "id": "w85",
+  "text": "fio",
+  "start": 26.895,
+  "end": 27.138
+ },
+ {
+  "id": "w86",
+  "text": "por",
+  "start": 27.149,
+  "end": 27.288
+ },
+ {
+  "id": "w87",
+  "text": "cento",
+  "start": 27.3,
+  "end": 27.578
+ },
+ {
+  "id": "w88",
+  "text": "e",
+  "start": 27.589,
+  "end": 27.612
+ },
+ {
+  "id": "w89",
+  "text": "sessenta",
+  "start": 27.624,
+  "end": 28.029
+ },
+ {
+  "id": "w90",
+  "text": "e",
+  "start": 28.041,
+  "end": 28.087
+ },
+ {
+  "id": "w91",
+  "text": "cinco",
+  "start": 28.099,
+  "end": 28.423
+ },
+ {
+  "id": "w92",
+  "text": "e",
+  "start": 28.434,
+  "end": 28.48
+ },
+ {
+  "id": "w93",
+  "text": "vinte",
+  "start": 28.492,
+  "end": 28.92
+ },
+ {
+  "id": "w94",
+  "text": "Drone",
+  "start": 29.45,
+  "end": 29.809
+ },
+ {
+  "id": "w95",
+  "text": "com",
+  "start": 29.821,
+  "end": 29.994
+ },
+ {
+  "id": "w96",
+  "text": "câmera",
+  "start": 30.006,
+  "end": 30.365
+ },
+ {
+  "id": "w97",
+  "text": "a",
+  "start": 30.376,
+  "end": 30.411
+ },
+ {
+  "id": "w98",
+  "text": "partir",
+  "start": 30.423,
+  "end": 30.77
+ },
+ {
+  "id": "w99",
+  "text": "de",
+  "start": 30.781,
+  "end": 30.886
+ },
+ {
+  "id": "w100",
+  "text": "cento",
+  "start": 30.897,
+  "end": 31.198
+ },
+ {
+  "id": "w101",
+  "text": "e",
+  "start": 31.21,
+  "end": 31.233
+ },
+ {
+  "id": "w102",
+  "text": "sessenta",
+  "start": 31.244,
+  "end": 31.615
+ },
+ {
+  "id": "w103",
+  "text": "e",
+  "start": 31.626,
+  "end": 31.673
+ },
+ {
+  "id": "w104",
+  "text": "sete",
+  "start": 31.684,
+  "end": 31.997
+ },
+ {
+  "id": "w105",
+  "text": "e",
+  "start": 32.008,
+  "end": 32.043
+ },
+ {
+  "id": "w106",
+  "text": "vinte",
+  "start": 32.055,
+  "end": 32.471
+ },
+ {
+  "id": "w107",
+  "text": "E",
+  "start": 33.001,
+  "end": 33.082
+ },
+ {
+  "id": "w108",
+  "text": "para",
+  "start": 33.094,
+  "end": 33.256
+ },
+ {
+  "id": "w109",
+  "text": "o",
+  "start": 33.267,
+  "end": 33.314
+ },
+ {
+  "id": "w110",
+  "text": "dia",
+  "start": 33.325,
+  "end": 33.534
+ },
+ {
+  "id": "w111",
+  "text": "a",
+  "start": 33.545,
+  "end": 33.591
+ },
+ {
+  "id": "w112",
+  "text": "dia",
+  "start": 33.603,
+  "end": 33.973
+ },
+ {
+  "id": "w113",
+  "text": "cabos",
+  "start": 34.043,
+  "end": 34.321
+ },
+ {
+  "id": "w114",
+  "text": "a",
+  "start": 34.332,
+  "end": 34.448
+ },
+ {
+  "id": "w115",
+  "text": "partir",
+  "start": 34.46,
+  "end": 34.795
+ },
+ {
+  "id": "w116",
+  "text": "de",
+  "start": 34.807,
+  "end": 34.922
+ },
+ {
+  "id": "w117",
+  "text": "doze",
+  "start": 34.934,
+  "end": 35.258
+ },
+ {
+  "id": "w118",
+  "text": "e",
+  "start": 35.27,
+  "end": 35.304
+ },
+ {
+  "id": "w119",
+  "text": "quarenta",
+  "start": 35.316,
+  "end": 35.814
+ },
+ {
+  "id": "w120",
+  "text": "e",
+  "start": 35.999,
+  "end": 36.068
+ },
+ {
+  "id": "w121",
+  "text": "carregadores",
+  "start": 36.08,
+  "end": 36.728
+ },
+ {
+  "id": "w122",
+  "text": "a",
+  "start": 36.74,
+  "end": 36.855
+ },
+ {
+  "id": "w123",
+  "text": "partir",
+  "start": 36.879,
+  "end": 37.214
+ },
+ {
+  "id": "w124",
+  "text": "de",
+  "start": 37.226,
+  "end": 37.365
+ },
+ {
+  "id": "w125",
+  "text": "trinta",
+  "start": 37.376,
+  "end": 37.665
+ },
+ {
+  "id": "w126",
+  "text": "e",
+  "start": 37.677,
+  "end": 37.747
+ },
+ {
+  "id": "w127",
+  "text": "um",
+  "start": 37.758,
+  "end": 37.897
+ },
+ {
+  "id": "w128",
+  "text": "e",
+  "start": 37.943,
+  "end": 37.978
+ },
+ {
+  "id": "w129",
+  "text": "cinquenta",
+  "start": 37.99,
+  "end": 38.58
+ },
+ {
+  "id": "w130",
+  "text": "Esses",
+  "start": 39.11,
+  "end": 39.411
+ },
+ {
+  "id": "w131",
+  "text": "são",
+  "start": 39.422,
+  "end": 39.561
+ },
+ {
+  "id": "w132",
+  "text": "os",
+  "start": 39.573,
+  "end": 39.677
+ },
+ {
+  "id": "w133",
+  "text": "preços",
+  "start": 39.689,
+  "end": 40.047
+ },
+ {
+  "id": "w134",
+  "text": "no",
+  "start": 40.059,
+  "end": 40.163
+ },
+ {
+  "id": "w135",
+  "text": "PIX",
+  "start": 40.175,
+  "end": 40.753
+ },
+ {
+  "id": "w136",
+  "text": "No",
+  "start": 40.993,
+  "end": 41.097
+ },
+ {
+  "id": "w137",
+  "text": "cartão",
+  "start": 41.108,
+  "end": 41.571
+ },
+ {
+  "id": "w138",
+  "text": "parcela",
+  "start": 41.595,
+  "end": 42.023
+ },
+ {
+  "id": "w139",
+  "text": "em",
+  "start": 42.034,
+  "end": 42.127
+ },
+ {
+  "id": "w140",
+  "text": "até",
+  "start": 42.139,
+  "end": 42.335
+ },
+ {
+  "id": "w141",
+  "text": "doze",
+  "start": 42.347,
+  "end": 42.706
+ },
+ {
+  "id": "w142",
+  "text": "vezes",
+  "start": 42.717,
+  "end": 43.088
+ },
+ {
+  "id": "w143",
+  "text": "com",
+  "start": 43.111,
+  "end": 43.25
+ },
+ {
+  "id": "w144",
+  "text": "acréscimo",
+  "start": 43.261,
+  "end": 43.852
+ },
+ {
+  "id": "w145",
+  "text": "Retire",
+  "start": 44.382,
+  "end": 44.775
+ },
+ {
+  "id": "w146",
+  "text": "de",
+  "start": 44.787,
+  "end": 44.879
+ },
+ {
+  "id": "w147",
+  "text": "graça",
+  "start": 44.891,
+  "end": 45.215
+ },
+ {
+  "id": "w148",
+  "text": "na",
+  "start": 45.226,
+  "end": 45.319
+ },
+ {
+  "id": "w149",
+  "text": "loja",
+  "start": 45.331,
+  "end": 45.713
+ },
+ {
+  "id": "w150",
+  "text": "ou",
+  "start": 45.794,
+  "end": 45.875
+ },
+ {
+  "id": "w151",
+  "text": "receba",
+  "start": 45.886,
+  "end": 46.257
+ },
+ {
+  "id": "w152",
+  "text": "em",
+  "start": 46.268,
+  "end": 46.326
+ },
+ {
+  "id": "w153",
+  "text": "Goiânia",
+  "start": 46.338,
+  "end": 46.801
+ },
+ {
+  "id": "w154",
+  "text": "com",
+  "start": 46.858,
+  "end": 47.02
+ },
+ {
+  "id": "w155",
+  "text": "frete",
+  "start": 47.032,
+  "end": 47.345
+ },
+ {
+  "id": "w156",
+  "text": "calculado",
+  "start": 47.356,
+  "end": 47.865
+ },
+ {
+  "id": "w157",
+  "text": "pelo",
+  "start": 47.877,
+  "end": 48.062
+ },
+ {
+  "id": "w158",
+  "text": "CEP",
+  "start": 48.074,
+  "end": 48.502
+ },
+ {
+  "id": "w159",
+  "text": "Tem",
+  "start": 49.032,
+  "end": 49.159
+ },
+ {
+  "id": "w160",
+  "text": "atendimento",
+  "start": 49.171,
+  "end": 49.796
+ },
+ {
+  "id": "w161",
+  "text": "direto",
+  "start": 49.807,
+  "end": 50.201
+ },
+ {
+  "id": "w162",
+  "text": "no",
+  "start": 50.212,
+  "end": 50.282
+ },
+ {
+  "id": "w163",
+  "text": "WhatsApp",
+  "start": 50.294,
+  "end": 50.919
+ },
+ {
+  "id": "w164",
+  "text": "e",
+  "start": 51.138,
+  "end": 51.208
+ },
+ {
+  "id": "w165",
+  "text": "garantia",
+  "start": 51.219,
+  "end": 51.706
+ },
+ {
+  "id": "w166",
+  "text": "legal",
+  "start": 51.717,
+  "end": 52.088
+ },
+ {
+  "id": "w167",
+  "text": "de",
+  "start": 52.099,
+  "end": 52.203
+ },
+ {
+  "id": "w168",
+  "text": "noventa",
+  "start": 52.215,
+  "end": 52.666
+ },
+ {
+  "id": "w169",
+  "text": "dias",
+  "start": 52.678,
+  "end": 53.002
+ },
+ {
+  "id": "w170",
+  "text": "nos",
+  "start": 53.013,
+  "end": 53.164
+ },
+ {
+  "id": "w171",
+  "text": "produtos",
+  "start": 53.175,
+  "end": 53.662
+ },
+ {
+  "id": "w172",
+  "text": "duráveis",
+  "start": 53.673,
+  "end": 54.287
+ },
+ {
+  "id": "w173",
+  "text": "Promoção",
+  "start": 54.817,
+  "end": 55.372
+ },
+ {
+  "id": "w174",
+  "text": "só",
+  "start": 55.384,
+  "end": 55.58
+ },
+ {
+  "id": "w175",
+  "text": "até",
+  "start": 55.592,
+  "end": 55.812
+ },
+ {
+  "id": "w176",
+  "text": "dia",
+  "start": 55.824,
+  "end": 56.101
+ },
+ {
+  "id": "w177",
+  "text": "dez",
+  "start": 56.113,
+  "end": 56.367
+ },
+ {
+  "id": "w178",
+  "text": "de",
+  "start": 56.379,
+  "end": 56.46
+ },
+ {
+  "id": "w179",
+  "text": "novembro",
+  "start": 56.472,
+  "end": 56.992
+ },
+ {
+  "id": "w180",
+  "text": "Compre",
+  "start": 57.232,
+  "end": 57.544
+ },
+ {
+  "id": "w181",
+  "text": "em",
+  "start": 57.556,
+  "end": 57.637
+ },
+ {
+  "id": "w182",
+  "text": "akylla",
+  "start": 57.649,
+  "end": 57.973
+ },
+ {
+  "id": "w183",
+  "text": "shop",
+  "start": 57.984,
+  "end": 58.378
+ },
+ {
+  "id": "w184",
+  "text": "ponto",
+  "start": 58.412,
+  "end": 58.713
+ },
+ {
+  "id": "w185",
+  "text": "com",
+  "start": 58.725,
+  "end": 58.98
+ }
+]

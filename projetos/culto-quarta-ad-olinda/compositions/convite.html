@@ -1,0 +1,83 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      color: var(--ink);
+    }
+    #cv-logo {
+      position: absolute;
+      top: 200px;
+      left: 470px;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid var(--ink);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    #cv-selo {
+      position: absolute;
+      top: 400px;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    #cv-selo span {
+      display: inline-block;
+      padding: 14px 34px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--ground-deep);
+      font: 700 40px/1 var(--font-body);
+      letter-spacing: 0.06em;
+    }
+    #cv-titulo {
+      position: absolute;
+      top: 500px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      line-height: 1.02;
+      text-transform: uppercase;
+    }
+    .cv-linha {
+      display: block;
+      font-size: 220px;
+    }
+    #cv-l2 {
+      color: var(--accent);
+      font-size: 300px;
+    }
+    #cv-sub {
+      position: absolute;
+      top: 1070px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 600 46px/1.2 var(--font-body);
+      color: var(--ink);
+    }
+  </style>
+  <div id="root" data-composition-id="convite" data-width="1080" data-height="1920">
+    <img id="cv-logo" src="assets/logo-ad-olinda.png" alt="AD Olinda" />
+    <div id="cv-selo"><span>QUARTA-FEIRA</span></div>
+    <h1 id="cv-titulo">
+      <span id="cv-l1" class="cv-linha">Hoje tem</span>
+      <span id="cv-l2" class="cv-linha">Culto</span>
+    </h1>
+    <div id="cv-sub">na Assembleia de Deus Olinda</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // Quadro 0 já mostra "HOJE TEM CULTO" (é a miniatura do vídeo).
+    tl.fromTo(".cv-linha", { scale: 1.08 }, { scale: 1, duration: 0.7, ease: "power3.out", stagger: 0.1 }, 0);
+    tl.fromTo("#cv-logo", { scale: 0.6, rotation: -20 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, 0);
+    tl.fromTo("#cv-selo span", { scale: 0.7 }, { scale: 1, duration: 0.4, ease: "back.out(2.5)" }, 0.4);
+    tl.fromTo("#cv-sub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 2.1);
+    tl.fromTo("#cv-l2", { color: "#f8d700" }, { color: "#ffffff", duration: 0.12, yoyo: true, repeat: 1 }, 1.9);
+    tl.to("#root", { opacity: 0, scale: 1.04, duration: 0.2, ease: "power2.in" }, 3.53);
+    window.__timelines["convite"] = tl;
+  </script>
+</template>

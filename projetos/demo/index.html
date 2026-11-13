@@ -1,0 +1,99 @@
+<!doctype html>
+<html
+  lang="pt-BR"
+  data-resolution="portrait"
+  data-composition-variables='[
+    {"id":"ground","type":"color","label":"Fundo","default":"#0f2d63"},
+    {"id":"accent","type":"color","label":"Destaque","default":"#f6c445"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --ground: #0f2d63;
+        --ground-deep: #0a1f47;
+        --grid: rgba(255, 255, 255, 0.07);
+        --ink: #ffffff;
+        --muted: rgba(255, 255, 255, 0.62);
+        --accent: #f6c445;
+        --paper: #f6efdf;
+        --font-display: "Oswald";
+        --font-body: "Inter";
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--ground);
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        font-family: var(--font-body);
+      }
+      #bg {
+        position: absolute;
+        inset: 0;
+        background-color: var(--ground);
+        background-image:
+          radial-gradient(ellipse at 50% 40%, transparent 40%, var(--ground-deep) 100%),
+          linear-gradient(var(--grid) 2px, transparent 2px),
+          linear-gradient(90deg, var(--grid) 2px, transparent 2px),
+          linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        background-size: 100% 100%, 120px 120px, 120px 120px, 30px 30px, 30px 30px;
+        background-position: 0 0, -2px -2px, -2px -2px, -2px -2px, -2px -2px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="14"
+      data-width="1080"
+      data-height="1920"
+    >
+      <div id="bg" class="clip" data-start="0" data-duration="14" data-track-index="0" data-layout-ignore></div>
+
+      <div id="intro" data-composition-id="intro" data-composition-src="compositions/intro.html"
+        data-start="0" data-duration="2.2" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="passo1" data-composition-id="passo1" data-composition-src="compositions/passo1.html"
+        data-start="2.2" data-duration="2.05" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="passo2" data-composition-id="passo2" data-composition-src="compositions/passo2.html"
+        data-start="4.25" data-duration="2.1" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="passo3" data-composition-id="passo3" data-composition-src="compositions/passo3.html"
+        data-start="6.35" data-duration="2.25" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+      <div id="final" data-composition-id="final" data-composition-src="compositions/final.html"
+        data-start="8.6" data-duration="5.4" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+
+      <div id="legendas" data-composition-id="legendas" data-composition-src="compositions/legendas.html"
+        data-start="0" data-duration="14" data-track-index="2" data-track-kind="captions"
+        data-width="1080" data-height="1920"></div>
+
+      <audio id="narracao" class="clip" src="assets/narracao.wav" data-start="0.15" data-track-index="3"
+        data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

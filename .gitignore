@@ -1,0 +1,22 @@
+# Reinstaláveis (o instalar.ps1 recria): não vão para o git
+node_modules/
+.venv/
+__pycache__/
+voz/vozes/
+.hyperframes/
+*.wav.tmp
+
+# canal "por dentro" + Lumi: repositório próprio (Tanattos18/tik-tok_videos), clonado em canal\ pelo instalar.ps1
+canal/
+
+# vídeos prontos e saídas de render (grandes demais para o GitHub grátis; guarde-os em outro lugar)
+renders/**/*.mp4
+renders/**/*.webm
+remotion/*/out/
+edicao/**/*.mp4
+
+# logs das produções
+logs/
+
+# painel: miniaturas geradas
+painel/.cache/

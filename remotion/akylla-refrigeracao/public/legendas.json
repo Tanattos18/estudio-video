@@ -1,0 +1,501 @@
+[
+ [
+  {
+   "text": "Faz",
+   "start": 0.2,
+   "end": 0.507
+  },
+  {
+   "text": "quanto",
+   "start": 0.518,
+   "end": 0.836
+  },
+  {
+   "text": "tempo",
+   "start": 0.848,
+   "end": 1.166
+  },
+  {
+   "text": "que",
+   "start": 1.177,
+   "end": 1.268
+  },
+  {
+   "text": "você",
+   "start": 1.28,
+   "end": 1.518
+  }
+ ],
+ [
+  {
+   "text": "não",
+   "start": 1.53,
+   "end": 1.711
+  },
+  {
+   "text": "limpa",
+   "start": 1.723,
+   "end": 1.995
+  },
+  {
+   "text": "o",
+   "start": 2.007,
+   "end": 2.03
+  },
+  {
+   "text": "seu",
+   "start": 2.041,
+   "end": 2.211
+  },
+  {
+   "text": "ar-condicionado?",
+   "start": 2.223,
+   "end": 2.95
+  }
+ ],
+ [
+  {
+   "text": "Olha",
+   "start": 3.48,
+   "end": 3.753
+  },
+  {
+   "text": "3",
+   "start": 3.764,
+   "end": 4.025
+  },
+  {
+   "text": "motivos",
+   "start": 4.037,
+   "end": 4.525
+  }
+ ],
+ [
+  {
+   "text": "pra",
+   "start": 4.537,
+   "end": 4.673
+  },
+  {
+   "text": "fazer",
+   "start": 4.685,
+   "end": 4.991
+  },
+  {
+   "text": "a",
+   "start": 5.003,
+   "end": 5.048
+  },
+  {
+   "text": "manutenção",
+   "start": 5.06,
+   "end": 5.696
+  },
+  {
+   "text": "agora.",
+   "start": 5.707,
+   "end": 6.082
+  }
+ ],
+ [
+  {
+   "text": "Um:",
+   "start": 6.612,
+   "end": 6.851
+  },
+  {
+   "text": "economia",
+   "start": 7.055,
+   "end": 7.624
+  },
+  {
+   "text": "de",
+   "start": 7.635,
+   "end": 7.714
+  },
+  {
+   "text": "energia.",
+   "start": 7.726,
+   "end": 8.305
+  }
+ ],
+ [
+  {
+   "text": "Com",
+   "start": 9.085,
+   "end": 9.278
+  },
+  {
+   "text": "o",
+   "start": 9.29,
+   "end": 9.324
+  },
+  {
+   "text": "filtro",
+   "start": 9.335,
+   "end": 9.687
+  }
+ ],
+ [
+  {
+   "text": "e",
+   "start": 9.699,
+   "end": 9.744
+  },
+  {
+   "text": "a",
+   "start": 9.755,
+   "end": 9.812
+  },
+  {
+   "text": "serpentina",
+   "start": 9.824,
+   "end": 10.38
+  },
+  {
+   "text": "sujos,",
+   "start": 10.392,
+   "end": 10.835
+  }
+ ],
+ [
+  {
+   "text": "o",
+   "start": 11.085,
+   "end": 11.142
+  },
+  {
+   "text": "aparelho",
+   "start": 11.153,
+   "end": 11.562
+  },
+  {
+   "text": "força",
+   "start": 11.574,
+   "end": 11.937
+  },
+  {
+   "text": "mais",
+   "start": 11.949,
+   "end": 12.187
+  }
+ ],
+ [
+  {
+   "text": "e",
+   "start": 12.199,
+   "end": 12.312
+  },
+  {
+   "text": "a",
+   "start": 12.324,
+   "end": 12.392
+  },
+  {
+   "text": "conta",
+   "start": 12.403,
+   "end": 12.71
+  },
+  {
+   "text": "de",
+   "start": 12.721,
+   "end": 12.812
+  },
+  {
+   "text": "luz",
+   "start": 12.824,
+   "end": 13.051
+  },
+  {
+   "text": "sobe.",
+   "start": 13.062,
+   "end": 13.426
+  }
+ ],
+ [
+  {
+   "text": "Dois:",
+   "start": 13.956,
+   "end": 14.433
+  },
+  {
+   "text": "ar",
+   "start": 14.649,
+   "end": 14.808
+  },
+  {
+   "text": "mais",
+   "start": 14.819,
+   "end": 15.069
+  },
+  {
+   "text": "saudável.",
+   "start": 15.081,
+   "end": 15.615
+  }
+ ],
+ [
+  {
+   "text": "A",
+   "start": 16.395,
+   "end": 16.485
+  },
+  {
+   "text": "limpeza",
+   "start": 16.497,
+   "end": 16.985
+  },
+  {
+   "text": "tira",
+   "start": 16.997,
+   "end": 17.19
+  },
+  {
+   "text": "a",
+   "start": 17.201,
+   "end": 17.235
+  },
+  {
+   "text": "poeira,",
+   "start": 17.247,
+   "end": 17.633
+  }
+ ],
+ [
+  {
+   "text": "os",
+   "start": 17.906,
+   "end": 18.031
+  },
+  {
+   "text": "fungos",
+   "start": 18.042,
+   "end": 18.372
+  },
+  {
+   "text": "e",
+   "start": 18.383,
+   "end": 18.474
+  },
+  {
+   "text": "as",
+   "start": 18.485,
+   "end": 18.588
+  },
+  {
+   "text": "bactérias",
+   "start": 18.599,
+   "end": 19.179
+  }
+ ],
+ [
+  {
+   "text": "que",
+   "start": 19.19,
+   "end": 19.292
+  },
+  {
+   "text": "se",
+   "start": 19.304,
+   "end": 19.383
+  },
+  {
+   "text": "acumulam",
+   "start": 19.395,
+   "end": 19.86
+  }
+ ],
+ [
+  {
+   "text": "e",
+   "start": 19.872,
+   "end": 19.929
+  },
+  {
+   "text": "voltam",
+   "start": 19.94,
+   "end": 20.349
+  },
+  {
+   "text": "pro",
+   "start": 20.36,
+   "end": 20.485
+  },
+  {
+   "text": "ambiente.",
+   "start": 20.497,
+   "end": 21.031
+  }
+ ],
+ [
+  {
+   "text": "Três:",
+   "start": 21.561,
+   "end": 21.936
+  },
+  {
+   "text": "o",
+   "start": 22.22,
+   "end": 22.277
+  },
+  {
+   "text": "aparelho",
+   "start": 22.288,
+   "end": 22.72
+  },
+  {
+   "text": "dura",
+   "start": 22.731,
+   "end": 22.993
+  },
+  {
+   "text": "mais.",
+   "start": 23.004,
+   "end": 23.424
+  }
+ ],
+ [
+  {
+   "text": "Na",
+   "start": 24.204,
+   "end": 24.34
+  },
+  {
+   "text": "manutenção,",
+   "start": 24.352,
+   "end": 25.056
+  },
+  {
+   "text": "o",
+   "start": 25.306,
+   "end": 25.386
+  },
+  {
+   "text": "técnico",
+   "start": 25.397,
+   "end": 25.806
+  }
+ ],
+ [
+  {
+   "text": "encontra",
+   "start": 25.818,
+   "end": 26.193
+  },
+  {
+   "text": "pequenos",
+   "start": 26.204,
+   "end": 26.556
+  },
+  {
+   "text": "problemas",
+   "start": 26.568,
+   "end": 27.022
+  }
+ ],
+ [
+  {
+   "text": "antes",
+   "start": 27.034,
+   "end": 27.397
+  },
+  {
+   "text": "de",
+   "start": 27.409,
+   "end": 27.477
+  },
+  {
+   "text": "virarem",
+   "start": 27.488,
+   "end": 27.863
+  }
+ ],
+ [
+  {
+   "text": "um",
+   "start": 27.874,
+   "end": 27.954
+  },
+  {
+   "text": "conserto",
+   "start": 27.965,
+   "end": 28.465
+  },
+  {
+   "text": "caro.",
+   "start": 28.477,
+   "end": 28.761
+  }
+ ],
+ [
+  {
+   "text": "Quer",
+   "start": 29.291,
+   "end": 29.484
+  },
+  {
+   "text": "um",
+   "start": 29.495,
+   "end": 29.598
+  },
+  {
+   "text": "vídeo",
+   "start": 29.609,
+   "end": 29.859
+  },
+  {
+   "text": "assim",
+   "start": 29.87,
+   "end": 30.154
+  }
+ ],
+ [
+  {
+   "text": "para",
+   "start": 30.166,
+   "end": 30.279
+  },
+  {
+   "text": "a",
+   "start": 30.291,
+   "end": 30.314
+  },
+  {
+   "text": "sua",
+   "start": 30.325,
+   "end": 30.495
+  },
+  {
+   "text": "empresa?",
+   "start": 30.507,
+   "end": 30.961
+  }
+ ],
+ [
+  {
+   "text": "Fala",
+   "start": 31.741,
+   "end": 32.139
+  },
+  {
+   "text": "com",
+   "start": 32.15,
+   "end": 32.309
+  },
+  {
+   "text": "a",
+   "start": 32.32,
+   "end": 32.366
+  },
+  {
+   "text": "Akylla",
+   "start": 32.377,
+   "end": 32.695
+  },
+  {
+   "text": "Studio!",
+   "start": 32.707,
+   "end": 33.218
+  }
+ ]
+]

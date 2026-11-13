@@ -1,0 +1,56 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      color: var(--ink);
+    }
+    #pl-livro {
+      position: absolute;
+      top: 200px;
+      left: 470px;
+      width: 140px;
+      height: 94px;
+    }
+    #pl-com {
+      position: absolute;
+      top: 320px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 700 56px/1 var(--font-display);
+      color: var(--accent);
+      letter-spacing: 0.12em;
+    }
+    #pl-nome {
+      position: absolute;
+      top: 385px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 700 150px/1.1 var(--font-display);
+      text-transform: uppercase;
+    }
+  </style>
+  <div id="root" data-composition-id="palavra" data-width="1080" data-height="1920">
+    <svg id="pl-livro" viewBox="0 0 300 200" fill="none" stroke="#ffffff" stroke-width="12"
+      stroke-linejoin="round" stroke-linecap="round">
+      <path d="M150 40 C115 18 60 14 18 26 V176 C60 164 115 168 150 190 Z" />
+      <path d="M150 40 C185 18 240 14 282 26 V176 C240 164 185 168 150 190 Z" />
+      <path d="M150 40 V190" />
+      <path d="M232 20 V70 L246 58 L260 70 V22" stroke="#f8d700" fill="#f8d700" />
+    </svg>
+    <div id="pl-com">PALAVRA COM</div>
+    <div id="pl-nome">PR. GIORGE</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const SAIDA = 1.57; // = data-duration do host − 0.18
+    tl.fromTo("#root", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 0);
+    tl.fromTo("#pl-livro", { opacity: 0, y: 30, scale: 0.7 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, 0);
+    tl.fromTo("#pl-com", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.1);
+    tl.fromTo("#pl-nome", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "power4.out" }, 0.2);
+    tl.to("#root", { opacity: 0, duration: 0.18, ease: "power2.in" }, SAIDA);
+    window.__timelines["palavra"] = tl;
+  </script>
+</template>

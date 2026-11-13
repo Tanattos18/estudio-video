@@ -1,0 +1,554 @@
+[
+ {
+  "id": "w0",
+  "text": "Seu",
+  "start": 0.2,
+  "end": 0.455
+ },
+ {
+  "id": "w1",
+  "text": "relógio",
+  "start": 0.466,
+  "end": 0.929
+ },
+ {
+  "id": "w2",
+  "text": "só",
+  "start": 0.941,
+  "end": 1.091
+ },
+ {
+  "id": "w3",
+  "text": "marca",
+  "start": 1.103,
+  "end": 1.392
+ },
+ {
+  "id": "w4",
+  "text": "as",
+  "start": 1.404,
+  "end": 1.427
+ },
+ {
+  "id": "w5",
+  "text": "horas",
+  "start": 1.438,
+  "end": 1.971
+ },
+ {
+  "id": "w6",
+  "text": "Esse",
+  "start": 2.501,
+  "end": 2.767
+ },
+ {
+  "id": "w7",
+  "text": "é",
+  "start": 2.779,
+  "end": 2.825
+ },
+ {
+  "id": "w8",
+  "text": "o",
+  "start": 2.837,
+  "end": 2.883
+ },
+ {
+  "id": "w9",
+  "text": "dáblio",
+  "start": 2.894,
+  "end": 3.253
+ },
+ {
+  "id": "w10",
+  "text": "trinta",
+  "start": 3.265,
+  "end": 3.542
+ },
+ {
+  "id": "w11",
+  "text": "e",
+  "start": 3.554,
+  "end": 3.6
+ },
+ {
+  "id": "w12",
+  "text": "um",
+  "start": 3.612,
+  "end": 3.693
+ },
+ {
+  "id": "w13",
+  "text": "Pro",
+  "start": 3.705,
+  "end": 3.855
+ },
+ {
+  "id": "w14",
+  "text": "Max",
+  "start": 3.867,
+  "end": 4.237
+ },
+ {
+  "id": "w15",
+  "text": "da",
+  "start": 4.33,
+  "end": 4.445
+ },
+ {
+  "id": "w16",
+  "text": "Bazik",
+  "start": 4.457,
+  "end": 4.908
+ },
+ {
+  "id": "w17",
+  "text": "com",
+  "start": 5.059,
+  "end": 5.244
+ },
+ {
+  "id": "w18",
+  "text": "tela",
+  "start": 5.255,
+  "end": 5.498
+ },
+ {
+  "id": "w19",
+  "text": "colorida",
+  "start": 5.51,
+  "end": 5.985
+ },
+ {
+  "id": "w20",
+  "text": "de",
+  "start": 5.996,
+  "end": 6.112
+ },
+ {
+  "id": "w21",
+  "text": "alta",
+  "start": 6.124,
+  "end": 6.367
+ },
+ {
+  "id": "w22",
+  "text": "definição",
+  "start": 6.378,
+  "end": 7.003
+ },
+ {
+  "id": "w23",
+  "text": "Ele",
+  "start": 7.533,
+  "end": 7.672
+ },
+ {
+  "id": "w24",
+  "text": "acompanha",
+  "start": 7.684,
+  "end": 8.1
+ },
+ {
+  "id": "w25",
+  "text": "batimentos",
+  "start": 8.112,
+  "end": 8.737
+ },
+ {
+  "id": "w26",
+  "text": "pressão",
+  "start": 8.76,
+  "end": 9.13
+ },
+ {
+  "id": "w27",
+  "text": "e",
+  "start": 9.142,
+  "end": 9.177
+ },
+ {
+  "id": "w28",
+  "text": "sono",
+  "start": 9.188,
+  "end": 9.593
+ },
+ {
+  "id": "w29",
+  "text": "Tem",
+  "start": 10.123,
+  "end": 10.262
+ },
+ {
+  "id": "w30",
+  "text": "modos",
+  "start": 10.274,
+  "end": 10.563
+ },
+ {
+  "id": "w31",
+  "text": "esportivos",
+  "start": 10.575,
+  "end": 11.362
+ },
+ {
+  "id": "w32",
+  "text": "música",
+  "start": 11.489,
+  "end": 11.929
+ },
+ {
+  "id": "w33",
+  "text": "e",
+  "start": 11.941,
+  "end": 11.998
+ },
+ {
+  "id": "w34",
+  "text": "notificações",
+  "start": 12.01,
+  "end": 12.959
+ },
+ {
+  "id": "w35",
+  "text": "Usa",
+  "start": 13.489,
+  "end": 13.802
+ },
+ {
+  "id": "w36",
+  "text": "o",
+  "start": 13.813,
+  "end": 13.883
+ },
+ {
+  "id": "w37",
+  "text": "app",
+  "start": 13.894,
+  "end": 14.102
+ },
+ {
+  "id": "w38",
+  "text": "RD",
+  "start": 14.114,
+  "end": 14.427
+ },
+ {
+  "id": "w39",
+  "text": "Fit",
+  "start": 14.438,
+  "end": 14.82
+ },
+ {
+  "id": "w40",
+  "text": "no",
+  "start": 14.843,
+  "end": 14.947
+ },
+ {
+  "id": "w41",
+  "text": "Android",
+  "start": 14.959,
+  "end": 15.468
+ },
+ {
+  "id": "w42",
+  "text": "e",
+  "start": 15.48,
+  "end": 15.526
+ },
+ {
+  "id": "w43",
+  "text": "no",
+  "start": 15.538,
+  "end": 15.677
+ },
+ {
+  "id": "w44",
+  "text": "iOS",
+  "start": 15.688,
+  "end": 16.255
+ },
+ {
+  "id": "w45",
+  "text": "e",
+  "start": 16.475,
+  "end": 16.533
+ },
+ {
+  "id": "w46",
+  "text": "já",
+  "start": 16.545,
+  "end": 16.695
+ },
+ {
+  "id": "w47",
+  "text": "vem",
+  "start": 16.707,
+  "end": 16.869
+ },
+ {
+  "id": "w48",
+  "text": "com",
+  "start": 16.88,
+  "end": 17.019
+ },
+ {
+  "id": "w49",
+  "text": "pulseira",
+  "start": 17.031,
+  "end": 17.482
+ },
+ {
+  "id": "w50",
+  "text": "e",
+  "start": 17.494,
+  "end": 17.563
+ },
+ {
+  "id": "w51",
+  "text": "cabo",
+  "start": 17.575,
+  "end": 17.852
+ },
+ {
+  "id": "w52",
+  "text": "de",
+  "start": 17.864,
+  "end": 17.945
+ },
+ {
+  "id": "w53",
+  "text": "carregamento",
+  "start": 17.957,
+  "end": 18.582
+ },
+ {
+  "id": "w54",
+  "text": "por",
+  "start": 18.593,
+  "end": 18.709
+ },
+ {
+  "id": "w55",
+  "text": "indução",
+  "start": 18.721,
+  "end": 19.23
+ },
+ {
+  "id": "w56",
+  "text": "Na",
+  "start": 19.76,
+  "end": 19.933
+ },
+ {
+  "id": "w57",
+  "text": "inauguração",
+  "start": 19.945,
+  "end": 20.57
+ },
+ {
+  "id": "w58",
+  "text": "da",
+  "start": 20.582,
+  "end": 20.674
+ },
+ {
+  "id": "w59",
+  "text": "Akylla",
+  "start": 20.686,
+  "end": 21.01
+ },
+ {
+  "id": "w60",
+  "text": "Shop",
+  "start": 21.021,
+  "end": 21.45
+ },
+ {
+  "id": "w61",
+  "text": "sai",
+  "start": 21.658,
+  "end": 21.855
+ },
+ {
+  "id": "w62",
+  "text": "de",
+  "start": 21.866,
+  "end": 21.959
+ },
+ {
+  "id": "w63",
+  "text": "duzentos",
+  "start": 21.97,
+  "end": 22.399
+ },
+ {
+  "id": "w64",
+  "text": "e",
+  "start": 22.41,
+  "end": 22.491
+ },
+ {
+  "id": "w65",
+  "text": "sessenta",
+  "start": 22.503,
+  "end": 22.908
+ },
+ {
+  "id": "w66",
+  "text": "e",
+  "start": 22.92,
+  "end": 22.966
+ },
+ {
+  "id": "w67",
+  "text": "três",
+  "start": 22.977,
+  "end": 23.186
+ },
+ {
+  "id": "w68",
+  "text": "e",
+  "start": 23.197,
+  "end": 23.29
+ },
+ {
+  "id": "w69",
+  "text": "oitenta",
+  "start": 23.301,
+  "end": 23.753
+ },
+ {
+  "id": "w70",
+  "text": "por",
+  "start": 23.764,
+  "end": 23.892
+ },
+ {
+  "id": "w71",
+  "text": "duzentos",
+  "start": 23.903,
+  "end": 24.343
+ },
+ {
+  "id": "w72",
+  "text": "e",
+  "start": 24.355,
+  "end": 24.47
+ },
+ {
+  "id": "w73",
+  "text": "trinta",
+  "start": 24.482,
+  "end": 24.725
+ },
+ {
+  "id": "w74",
+  "text": "e",
+  "start": 24.737,
+  "end": 24.783
+ },
+ {
+  "id": "w75",
+  "text": "sete",
+  "start": 24.795,
+  "end": 25.13
+ },
+ {
+  "id": "w76",
+  "text": "e",
+  "start": 25.142,
+  "end": 25.176
+ },
+ {
+  "id": "w77",
+  "text": "quarenta",
+  "start": 25.188,
+  "end": 25.616
+ },
+ {
+  "id": "w78",
+  "text": "no",
+  "start": 25.628,
+  "end": 25.732
+ },
+ {
+  "id": "w79",
+  "text": "PIX",
+  "start": 25.744,
+  "end": 26.357
+ },
+ {
+  "id": "w80",
+  "text": "Promoção",
+  "start": 26.887,
+  "end": 27.396
+ },
+ {
+  "id": "w81",
+  "text": "até",
+  "start": 27.408,
+  "end": 27.616
+ },
+ {
+  "id": "w82",
+  "text": "dia",
+  "start": 27.628,
+  "end": 27.906
+ },
+ {
+  "id": "w83",
+  "text": "dez",
+  "start": 27.917,
+  "end": 28.183
+ },
+ {
+  "id": "w84",
+  "text": "de",
+  "start": 28.195,
+  "end": 28.276
+ },
+ {
+  "id": "w85",
+  "text": "novembro",
+  "start": 28.287,
+  "end": 28.82
+ },
+ {
+  "id": "w86",
+  "text": "Compre",
+  "start": 29.059,
+  "end": 29.372
+ },
+ {
+  "id": "w87",
+  "text": "em",
+  "start": 29.383,
+  "end": 29.464
+ },
+ {
+  "id": "w88",
+  "text": "akylla",
+  "start": 29.476,
+  "end": 29.8
+ },
+ {
+  "id": "w89",
+  "text": "shop",
+  "start": 29.812,
+  "end": 30.205
+ },
+ {
+  "id": "w90",
+  "text": "ponto",
+  "start": 30.24,
+  "end": 30.541
+ },
+ {
+  "id": "w91",
+  "text": "com",
+  "start": 30.552,
+  "end": 30.807
+ }
+]

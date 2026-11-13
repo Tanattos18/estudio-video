@@ -1,0 +1,107 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      color: var(--ink);
+    }
+    #cs-brilho {
+      position: absolute;
+      top: 180px;
+      left: 290px;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(248, 215, 0, 0.35) 0%, transparent 65%);
+    }
+    #cs-logo {
+      position: absolute;
+      top: 280px;
+      left: 410px;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      border: 6px solid var(--ink);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+    #cs-frase {
+      position: absolute;
+      top: 600px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 700 108px/1.08 var(--font-display);
+      text-transform: uppercase;
+    }
+    #cs-f2 {
+      color: var(--accent);
+    }
+    .cs-linha {
+      display: block;
+    }
+    #cs-quando {
+      position: absolute;
+      top: 870px;
+      left: 0;
+      right: 0;
+      text-align: center;
+    }
+    #cs-quando span {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: var(--ground-deep);
+      font: 700 40px/1 var(--font-body);
+      letter-spacing: 0.04em;
+    }
+    #cs-end {
+      position: absolute;
+      top: 970px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 600 40px/1.35 var(--font-body);
+    }
+    #cs-end svg {
+      width: 36px;
+      height: 36px;
+      vertical-align: -5px;
+      margin-right: 8px;
+    }
+    #cs-insta {
+      position: absolute;
+      top: 1120px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font: 600 36px/1 var(--font-body);
+      color: var(--muted);
+    }
+  </style>
+  <div id="root" data-composition-id="casa" data-width="1080" data-height="1920">
+    <div id="cs-brilho" data-layout-ignore></div>
+    <img id="cs-logo" src="assets/logo-ad-olinda.png" alt="AD Olinda" />
+    <h2 id="cs-frase">
+      <span id="cs-f1" class="cs-linha">Uma casa para</span>
+      <span id="cs-f2" class="cs-linha">chamar de sua</span>
+    </h2>
+    <div id="cs-quando"><span>HOJE · 20H</span></div>
+    <div id="cs-end">
+      <svg viewBox="0 0 24 24" fill="#f8d700"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" /></svg>R. MA-14 · Res. Olinda<br />Goiânia - GO
+    </div>
+    <div id="cs-insta">@ad.olinda.oficial</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#root", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 0);
+    tl.fromTo("#cs-brilho", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.8, ease: "power2.out" }, 0);
+    tl.fromTo("#cs-brilho", { rotation: 0 }, { rotation: 0, scale: 1.12, duration: 2.4, ease: "sine.inOut", yoyo: true, repeat: 2 }, 0.8);
+    tl.fromTo("#cs-logo", { opacity: 0, scale: 0.5, rotation: -25 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.6, ease: "back.out(1.8)" }, 0.05);
+    tl.fromTo(".cs-linha", { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.45, ease: "power4.out", stagger: 0.35 }, 0.25);
+    tl.fromTo("#cs-quando span", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.5)" }, 1.9);
+    tl.fromTo("#cs-end", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 2.2);
+    tl.fromTo("#cs-insta", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 2.5);
+    window.__timelines["casa"] = tl;
+  </script>
+</template>

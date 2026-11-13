@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:01,780
+Bem-vindo ao seu estúdio de vídeo.
+
+2
+00:00:02,420 --> 00:00:03,820
+passo um, o roteiro.
+
+3
+00:00:04,320 --> 00:00:05,640
+passo dois, a voz.
+
+4
+00:00:06,500 --> 00:00:08,020
+passo três, o vídeo pronto.
+
+5
+00:00:08,800 --> 00:00:10,960
+tudo no seu computador, com custo zero.

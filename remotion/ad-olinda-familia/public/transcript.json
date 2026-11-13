@@ -1,0 +1,596 @@
+[
+ {
+  "id": "w0",
+  "text": "Se",
+  "start": 0.275,
+  "end": 0.455
+ },
+ {
+  "id": "w1",
+  "text": "o",
+  "start": 0.467,
+  "end": 0.515
+ },
+ {
+  "id": "w2",
+  "text": "Senhor",
+  "start": 0.527,
+  "end": 0.876
+ },
+ {
+  "id": "w3",
+  "text": "não",
+  "start": 0.888,
+  "end": 1.068
+ },
+ {
+  "id": "w4",
+  "text": "edificar",
+  "start": 1.08,
+  "end": 1.501
+ },
+ {
+  "id": "w5",
+  "text": "a",
+  "start": 1.513,
+  "end": 1.585
+ },
+ {
+  "id": "w6",
+  "text": "casa",
+  "start": 1.597,
+  "end": 2.006
+ },
+ {
+  "id": "w7",
+  "text": "em",
+  "start": 2.03,
+  "end": 2.138
+ },
+ {
+  "id": "w8",
+  "text": "vão",
+  "start": 2.15,
+  "end": 2.318
+ },
+ {
+  "id": "w9",
+  "text": "trabalham",
+  "start": 2.33,
+  "end": 2.799
+ },
+ {
+  "id": "w10",
+  "text": "os",
+  "start": 2.811,
+  "end": 2.919
+ },
+ {
+  "id": "w11",
+  "text": "que",
+  "start": 2.931,
+  "end": 3.051
+ },
+ {
+  "id": "w12",
+  "text": "a",
+  "start": 3.063,
+  "end": 3.124
+ },
+ {
+  "id": "w13",
+  "text": "edificam",
+  "start": 3.136,
+  "end": 3.749
+ },
+ {
+  "id": "w14",
+  "text": "Família",
+  "start": 4.429,
+  "end": 4.909
+ },
+ {
+  "id": "w15",
+  "text": "é",
+  "start": 4.921,
+  "end": 4.969
+ },
+ {
+  "id": "w16",
+  "text": "um",
+  "start": 4.981,
+  "end": 5.078
+ },
+ {
+  "id": "w17",
+  "text": "presente",
+  "start": 5.09,
+  "end": 5.594
+ },
+ {
+  "id": "w18",
+  "text": "de",
+  "start": 5.606,
+  "end": 5.715
+ },
+ {
+  "id": "w19",
+  "text": "Deus",
+  "start": 5.727,
+  "end": 6.159
+ },
+ {
+  "id": "w20",
+  "text": "Pais",
+  "start": 6.839,
+  "end": 7.212
+ },
+ {
+  "id": "w21",
+  "text": "filhos",
+  "start": 7.26,
+  "end": 7.681
+ },
+ {
+  "id": "w22",
+  "text": "avós",
+  "start": 7.765,
+  "end": 8.053
+ },
+ {
+  "id": "w23",
+  "text": "e",
+  "start": 8.065,
+  "end": 8.186
+ },
+ {
+  "id": "w24",
+  "text": "netos",
+  "start": 8.198,
+  "end": 8.702
+ },
+ {
+  "id": "w25",
+  "text": "Neste",
+  "start": 9.382,
+  "end": 9.743
+ },
+ {
+  "id": "w26",
+  "text": "domingo",
+  "start": 9.755,
+  "end": 10.164
+ },
+ {
+  "id": "w27",
+  "text": "é",
+  "start": 10.176,
+  "end": 10.224
+ },
+ {
+  "id": "w28",
+  "text": "o",
+  "start": 10.236,
+  "end": 10.296
+ },
+ {
+  "id": "w29",
+  "text": "Culto",
+  "start": 10.308,
+  "end": 10.62
+ },
+ {
+  "id": "w30",
+  "text": "da",
+  "start": 10.632,
+  "end": 10.74
+ },
+ {
+  "id": "w31",
+  "text": "Família",
+  "start": 10.753,
+  "end": 11.197
+ },
+ {
+  "id": "w32",
+  "text": "na",
+  "start": 11.498,
+  "end": 11.582
+ },
+ {
+  "id": "w33",
+  "text": "Assembleia",
+  "start": 11.594,
+  "end": 12.183
+ },
+ {
+  "id": "w34",
+  "text": "de",
+  "start": 12.195,
+  "end": 12.303
+ },
+ {
+  "id": "w35",
+  "text": "Deus",
+  "start": 12.315,
+  "end": 12.543
+ },
+ {
+  "id": "w36",
+  "text": "Olinda",
+  "start": 12.555,
+  "end": 13.072
+ },
+ {
+  "id": "w37",
+  "text": "Com",
+  "start": 13.752,
+  "end": 13.896
+ },
+ {
+  "id": "w38",
+  "text": "a",
+  "start": 13.909,
+  "end": 13.969
+ },
+ {
+  "id": "w39",
+  "text": "palavra",
+  "start": 13.981,
+  "end": 14.401
+ },
+ {
+  "id": "w40",
+  "text": "do",
+  "start": 14.413,
+  "end": 14.509
+ },
+ {
+  "id": "w41",
+  "text": "Pastor",
+  "start": 14.521,
+  "end": 14.882
+ },
+ {
+  "id": "w42",
+  "text": "Jorge",
+  "start": 14.894,
+  "end": 15.375
+ },
+ {
+  "id": "w43",
+  "text": "Como",
+  "start": 16.055,
+  "end": 16.355
+ },
+ {
+  "id": "w44",
+  "text": "disse",
+  "start": 16.367,
+  "end": 16.68
+ },
+ {
+  "id": "w45",
+  "text": "Josué",
+  "start": 16.692,
+  "end": 17.197
+ },
+ {
+  "id": "w46",
+  "text": "eu",
+  "start": 17.521,
+  "end": 17.677
+ },
+ {
+  "id": "w47",
+  "text": "e",
+  "start": 17.689,
+  "end": 17.75
+ },
+ {
+  "id": "w48",
+  "text": "a",
+  "start": 17.762,
+  "end": 17.834
+ },
+ {
+  "id": "w49",
+  "text": "minha",
+  "start": 17.846,
+  "end": 18.062
+ },
+ {
+  "id": "w50",
+  "text": "casa",
+  "start": 18.074,
+  "end": 18.387
+ },
+ {
+  "id": "w51",
+  "text": "serviremos",
+  "start": 18.399,
+  "end": 18.939
+ },
+ {
+  "id": "w52",
+  "text": "ao",
+  "start": 18.951,
+  "end": 19.144
+ },
+ {
+  "id": "w53",
+  "text": "Senhor",
+  "start": 19.156,
+  "end": 19.576
+ },
+ {
+  "id": "w54",
+  "text": "Então",
+  "start": 20.256,
+  "end": 20.569
+ },
+ {
+  "id": "w55",
+  "text": "traga",
+  "start": 20.581,
+  "end": 20.881
+ },
+ {
+  "id": "w56",
+  "text": "quem",
+  "start": 20.893,
+  "end": 21.026
+ },
+ {
+  "id": "w57",
+  "text": "você",
+  "start": 21.038,
+  "end": 21.314
+ },
+ {
+  "id": "w58",
+  "text": "ama",
+  "start": 21.326,
+  "end": 21.639
+ },
+ {
+  "id": "w59",
+  "text": "os",
+  "start": 21.831,
+  "end": 21.915
+ },
+ {
+  "id": "w60",
+  "text": "seus",
+  "start": 21.927,
+  "end": 22.168
+ },
+ {
+  "id": "w61",
+  "text": "filhos",
+  "start": 22.18,
+  "end": 22.54
+ },
+ {
+  "id": "w62",
+  "text": "os",
+  "start": 22.6,
+  "end": 22.672
+ },
+ {
+  "id": "w63",
+  "text": "seus",
+  "start": 22.684,
+  "end": 22.901
+ },
+ {
+  "id": "w64",
+  "text": "pais",
+  "start": 22.913,
+  "end": 23.297
+ },
+ {
+  "id": "w65",
+  "text": "os",
+  "start": 23.418,
+  "end": 23.502
+ },
+ {
+  "id": "w66",
+  "text": "seus",
+  "start": 23.514,
+  "end": 23.658
+ },
+ {
+  "id": "w67",
+  "text": "avós",
+  "start": 23.67,
+  "end": 24.199
+ },
+ {
+  "id": "w68",
+  "text": "Domingo",
+  "start": 24.879,
+  "end": 25.492
+ },
+ {
+  "id": "w69",
+  "text": "às",
+  "start": 25.696,
+  "end": 25.852
+ },
+ {
+  "id": "w70",
+  "text": "dezoito",
+  "start": 25.864,
+  "end": 26.321
+ },
+ {
+  "id": "w71",
+  "text": "e",
+  "start": 26.333,
+  "end": 26.381
+ },
+ {
+  "id": "w72",
+  "text": "trinta",
+  "start": 26.393,
+  "end": 26.766
+ },
+ {
+  "id": "w73",
+  "text": "No",
+  "start": 27.446,
+  "end": 27.566
+ },
+ {
+  "id": "w74",
+  "text": "Residencial",
+  "start": 27.578,
+  "end": 28.263
+ },
+ {
+  "id": "w75",
+  "text": "Olinda",
+  "start": 28.275,
+  "end": 28.744
+ },
+ {
+  "id": "w76",
+  "text": "aqui",
+  "start": 28.816,
+  "end": 29.044
+ },
+ {
+  "id": "w77",
+  "text": "em",
+  "start": 29.056,
+  "end": 29.164
+ },
+ {
+  "id": "w78",
+  "text": "Goiânia",
+  "start": 29.177,
+  "end": 29.729
+ },
+ {
+  "id": "w79",
+  "text": "Crê",
+  "start": 30.409,
+  "end": 30.626
+ },
+ {
+  "id": "w80",
+  "text": "no",
+  "start": 30.638,
+  "end": 30.746
+ },
+ {
+  "id": "w81",
+  "text": "Senhor",
+  "start": 30.758,
+  "end": 31.082
+ },
+ {
+  "id": "w82",
+  "text": "Jesus",
+  "start": 31.094,
+  "end": 31.611
+ },
+ {
+  "id": "w83",
+  "text": "e",
+  "start": 31.876,
+  "end": 31.924
+ },
+ {
+  "id": "w84",
+  "text": "serás",
+  "start": 31.936,
+  "end": 32.272
+ },
+ {
+  "id": "w85",
+  "text": "salvo",
+  "start": 32.284,
+  "end": 32.717
+ },
+ {
+  "id": "w86",
+  "text": "tu",
+  "start": 32.933,
+  "end": 33.09
+ },
+ {
+  "id": "w87",
+  "text": "e",
+  "start": 33.102,
+  "end": 33.174
+ },
+ {
+  "id": "w88",
+  "text": "a",
+  "start": 33.186,
+  "end": 33.282
+ },
+ {
+  "id": "w89",
+  "text": "tua",
+  "start": 33.294,
+  "end": 33.534
+ },
+ {
+  "id": "w90",
+  "text": "casa",
+  "start": 33.546,
+  "end": 33.943
+ },
+ {
+  "id": "w91",
+  "text": "Uma",
+  "start": 34.623,
+  "end": 34.839
+ },
+ {
+  "id": "w92",
+  "text": "casa",
+  "start": 34.851,
+  "end": 35.224
+ },
+ {
+  "id": "w93",
+  "text": "para",
+  "start": 35.236,
+  "end": 35.404
+ },
+ {
+  "id": "w94",
+  "text": "chamar",
+  "start": 35.416,
+  "end": 35.789
+ },
+ {
+  "id": "w95",
+  "text": "de",
+  "start": 35.801,
+  "end": 35.921
+ },
+ {
+  "id": "w96",
+  "text": "sua",
+  "start": 35.933,
+  "end": 36.318
+ },
+ {
+  "id": "w97",
+  "text": "Te",
+  "start": 36.568,
+  "end": 36.652
+ },
+ {
+  "id": "w98",
+  "text": "esperamos",
+  "start": 36.664,
+  "end": 37.373
+ }
+]
