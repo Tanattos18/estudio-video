@@ -81,6 +81,9 @@ conferência: `npx remotion still <Id> q.png --frame=N`. Grátis para pessoa fí
 - `remotion/historia-mentira`: demo de história com bonecos 2D planos (formato "E se você...?", narração em 2ª pessoa,
   referência: tutorial @ia.sobral, sem IA paga). `src/arte.tsx` tem o `Boneco` reaproveitável (Teo, Bia, Rui: altura,
   braços, caminhada, expressões) e cenários; sons em `sons/sintetizar.py` (CC0 + apito sintetizado), trilha em `sons/trilha.py` (ACE-Step).
+- `remotion/ilha-ep1`: demo do canal de dorama "Ilha dos Desconhecidos" (sobrevivência, bonecos 2D, 16:9). Personagens
+  originais no `Boneco` (`voce`, `hana`, `davi`, `bento`); cenários da ilha em `src/ilha.tsx` (praia por hora do dia, coqueiro,
+  fogueira, rocha, pegadas, rádio). Fala da Hana com `[francisca]` na narração.
 - Fotos grátis: Unsplash (`?license=free`, baixar `images.unsplash.com/photo-ID?w=1080&h=1920&fit=crop`);
   trilha: Pixabay Music (licença Pixabay). Registre autor/licença no código.
 - Dueto de vozes: linhas do roteiro começando com `[francisca]` / `[antonio]` no `falar_natural.py`.
