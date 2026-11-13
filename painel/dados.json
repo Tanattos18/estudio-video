@@ -80,9 +80,13 @@
    "ferramenta": "Remotion",
    "voz": "Antônio + Francisca",
    "roteiro": "remotion/ilha-ep1/narracao.txt",
-   "notas": "Demo de 60 s para um canal novo de dorama de sobrevivência numa ilha, com bonecos de palito 2D. História e personagens originais.",
+   "notas": "Demo de 60 s para um canal novo de dorama de sobrevivência numa ilha, com bonecos de palito 2D. História e personagens originais. Versão Boneco 2.0: respiração, boca sincronizada, molas, arco e cascata.",
    "atualizado": "2026-11-13",
    "arquivos": [
+    {
+     "rotulo": "Boneco 2.0",
+     "caminho": "ilha-dos-desconhecidos-ep1-boneco2.mp4"
+    },
     {
      "rotulo": "Demo 16:9",
      "caminho": "ilha-dos-desconhecidos-ep1-demo.mp4"
@@ -132,30 +136,8 @@
    "atualizado": "2026-11-12",
    "arquivos": [
     {
-<<<<<<< HEAD
-      "id": "ilha-ep1",
-      "empresa": "pessoal",
-      "titulo": "Demo canal dorama na ilha: Episódio 1",
-      "etapa": "revisao",
-      "ferramenta": "Remotion",
-      "voz": "Antônio + Francisca",
-      "roteiro": "remotion/ilha-ep1/narracao.txt",
-      "notas": "Demo de 60 s para um canal novo de dorama de sobrevivência numa ilha, com bonecos de palito 2D. História e personagens originais. Versão Boneco 2.0: respiração, boca sincronizada, molas, arco e cascata.",
-      "atualizado": "2026-11-13",
-      "arquivos": [
-        {
-          "rotulo": "Boneco 2.0",
-          "caminho": "ilha-dos-desconhecidos-ep1-boneco2.mp4"
-        },
-        {
-          "rotulo": "Demo 16:9",
-          "caminho": "ilha-dos-desconhecidos-ep1-demo.mp4"
-        }
-      ]
-=======
      "rotulo": "Short 9:16",
      "caminho": "canal/renders/abs-freio.mp4"
->>>>>>> b2d8464 (Lumi EP 12 em revisão: .txt de postagem, capa SURPRESA!, painel + conserto do instalador)
     },
     {
      "rotulo": "Texto de postagem",
