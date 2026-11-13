@@ -1,4 +1,4 @@
-<#
+﻿<#
   Instala o estúdio inteiro num computador novo (Windows 10/11), tudo grátis.
   Rode na pasta do estúdio (a que tem este arquivo), no PowerShell:
 
