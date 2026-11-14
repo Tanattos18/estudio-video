@@ -57,6 +57,20 @@
  ],
  "videos": [
   {
+   "id": "descarga-esgoto",
+   "empresa": "pessoal",
+   "titulo": "Para onde vai a água depois da descarga",
+   "etapa": "revisao",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/descarga-esgoto/roteiro.txt",
+   "notas": "Pronto em 14/11/2026, 1min29, -14,1 LUFS. Postagem manual sáb 14/11 18h; texto em canal/renders/descarga-esgoto.txt",
+   "atualizado": "2026-11-14",
+   "arquivos": [
+    "descarga-esgoto.mp4"
+   ]
+  },
+  {
    "id": "ilha-ep1",
    "empresa": "pessoal",
    "titulo": "Demo canal dorama na ilha: Episódio 1",
