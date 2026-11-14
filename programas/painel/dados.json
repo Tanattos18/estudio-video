@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "pneu-caminhao-mineracao",
+      "empresa": "pessoal",
+      "titulo": "Quanto mede o pneu do maior caminhão do mundo?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/pneu-caminhao-mineracao.mp4",
+      "notas": "Tamanho de Tudo, 50 s, -14,2 LUFS. Pneu 4,03 m x carro popular x BelAZ 75710 (20,6 m). Postar seg 16/11/2026 21h.",
+      "atualizado": "2026-11-14",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/pneu-caminhao-mineracao.txt"
+        }
+      ]
+    },
+    {
       "id": "carro-ate-a-lua",
       "empresa": "pessoal",
       "titulo": "Quanto tempo um carro levaria para chegar à Lua?",
