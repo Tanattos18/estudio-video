@@ -8,7 +8,7 @@ description: Cria, renderiza, faz a capa, envia e agenda episódios do canal inf
 Projeto em `canais/lumi`. O passo a passo completo, com comandos, padrões e armadilhas, está em
 `canais/lumi/PROCESSO.md`: leia e siga do início ao fim.
 
-**Sempre primeiro:** `node scripts/politicas.mjs --lumi` (a partir de `canal/`). As políticas valem para todo
+**Sempre primeiro:** `node scripts/politicas.mjs --lumi` (a partir de `canais/`). As políticas valem para todo
 episódio e Short sem o usuário precisar repetir. Se ele der uma ideia, crítica ou regra nova, registre antes de
 produzir: `node scripts/politicas.mjs --lumi adicionar SEÇÃO "regra"` (seções: `--lumi secoes`), troque a regra
 antiga se houver conflito, faça commit e diga em uma linha o que ficou registrado.

@@ -5,7 +5,7 @@ description: Busca, baixa e mixa efeitos sonoros reais e grátis (CC0) da Openve
 
 # Efeitos sonoros reais (Openverse, CC0)
 
-Cópia da skill versionada em `canal/skills/sons-openverse/SKILL.md` (edite lá e copie para cá).
+Skill versionada no git do estúdio (`.claude/skills/sons-openverse`).
 
 A Openverse (api.openverse.org) junta mais de 5 milhões de áudios abertos, quase todos do Freesound.
 Funciona **sem conta e sem chave** (custo zero). Testado em 08/11/2026.
@@ -20,7 +20,7 @@ Funciona **sem conta e sem chave** (custo zero). Testado em 08/11/2026.
   ritmo e sincronia fina (tiques, batidas no tempo da música).
 - Volume final do vídeo continua -14 LUFS (loudnorm), efeitos uns 12 a 18 dB abaixo da voz.
 
-## Comandos (a partir de `canal/`)
+## Comandos (a partir de `canais/`)
 ```bash
 python scripts/sons_openverse.py buscar "explosion" --n 10 --min 0.5 --max 5   # lista id, duração, licença, título
 python scripts/sons_openverse.py baixar ID --nome explosao                      # baixa e registra o crédito

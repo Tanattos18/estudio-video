@@ -8,7 +8,7 @@ Produz hoje dois canais automaticamente, um vídeo por vez:
 | **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 60 a 90 s, YouTube Shorts + TikTok + Reels do Facebook |
 | **Lumi Bloquinhos** | canal infantil (3 a 6 anos): a turma Lumi, Eloá e Miguel num mundo de blocos, com música e "Lumi ensina" (inglês) | 16:9, episódios de 6 a 8 min, YouTube |
 
-Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `remotion/` e `projetos-avulsos/hyperframes/`.
+Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `projetos-avulsos\`.
 
 ---
 
@@ -16,42 +16,60 @@ Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studi
 
 Na pasta do estúdio, dê dois cliques em:
 
-- **`Fazer video Akylla.bat`**: o próximo tema da fila do Akylla
-- **`Fazer video Lumi.bat`**: o próximo episódio da Lumi (pelo rodízio da semana)
+| Atalho | Para quê |
+| --- | --- |
+| **`Fazer video Akylla.bat`** | o próximo tema da fila do Akylla |
+| **`Fazer video Lumi.bat`** | o próximo episódio da Lumi |
+| **`Verificar estudio.bat`** | confere se tudo está instalado (não gasta o plano). Use depois de instalar ou se algo falhar |
+| **`Abrir painel.bat`** | painel com todos os vídeos (http://127.0.0.1:4173) |
 
-Ele pergunta **quantos vídeos** e faz **um por vez**. Nada é publicado: **você posta**.
-Cada vídeo sai com um **`.txt` de postagem** ao lado, com tudo pronto: data e hora sugeridas, título, descrição,
-tags, legenda do TikTok, texto do Facebook, cada configuração das redes e um checklist.
+Os dois "Fazer video" mostram um menu:
 
-| Canal | Onde ficam o vídeo e o .txt |
+- **1 a 10**: quantos vídeos fazer agora, um depois do outro. Enter faz 1.
+- **V**: só mostra qual seria o próximo vídeo e para que data, sem gastar o plano.
+- **C**: só confere os programas.
+
+Nada é publicado: **você posta**. Cada vídeo sai com um **`.txt` de postagem** ao lado, com tudo pronto: data e hora
+sugeridas, título, descrição, tags, legenda do TikTok, texto do Facebook, cada configuração das redes e um checklist.
+Quando termina, a pasta dos vídeos abre sozinha.
+
+| Canal | Onde ficam o vídeo, o .txt e a capa |
 | --- | --- |
 | Akylla | `videos-prontos\akylla\TEMA.mp4` e `TEMA.txt` |
-| Lumi | `videos-prontos\lumi\lumi-epNN-nome.mp4` e `.txt` (capa em `videos-prontos\lumi\capa-epNN.jpg`) |
+| Lumi | `videos-prontos\lumi\lumi-epNN-nome.mp4`, `.txt` e `capa-epNN.jpg` |
 
-O que ele faz sozinho:
-1. `git pull` antes de cada vídeo (o que estiver no git vale na hora).
-2. Retoma o que ficou pela metade.
-3. Escolhe o próximo horário livre: Akylla 9h, 13h, 18h e 21h; Lumi pelo dia do episódio, às 14h.
-4. Chama o Claude Code numa sessão nova e curta, com regras para gastar pouco do plano.
-5. Se o limite do plano acabar, espera 30 min e continua. Pode fechar a janela: na próxima vez ele retoma.
+Leva de 30 min a 2 h por vídeo, com o computador ligado. Os logs ficam em `logs\`.
 
-Leva de 30 min a 2 h por vídeo, com o computador ligado. Logs em `logs\`.
-Painel com todos os vídeos: **`Abrir painel.bat`** (http://127.0.0.1:4173).
-Guia detalhado da produção: `canais\COMO-USAR.md`.
+### O que o .bat faz, e como ele evita erros e gasto à toa
 
-### Mudar o que ele faz (tudo no git do canal, pasta `canais\producao\`)
+1. **Confere os programas antes de tudo** (Git, Node, ffmpeg, Claude Code, Python das vozes e legendas, pacotes do
+   canal e, na Lumi, o ACE-Step e os modelos de música). Se faltar algo, ele para e diz o quê, **sem gastar o plano**.
+2. Faz `git pull` nos dois repositórios. Se o git deste computador estiver diferente do GitHub, ele avisa e segue
+   com o que tem aqui.
+3. Escolhe o vídeo:
+   - Akylla: termina o tema que ficou pela metade ou pega o próximo da fila, no próximo horário livre (9h, 13h, 18h, 21h).
+   - Lumi: o primeiro episódio ainda não feito. Episódio já começado continua **com o tema que já tem**.
+4. Chama o Claude Code numa sessão nova e curta, com regras para gastar pouco.
+5. **Só tenta de novo se o limite do plano acabou** (espera 30 min e continua). Se a sessão parar por qualquer outro
+   motivo, ele **para e mostra o motivo** (as últimas linhas do log) em vez de repetir o mesmo erro.
+6. Não deixa abrir duas produções do mesmo canal ao mesmo tempo.
+
+Os códigos de saída aparecem em português no fim da janela: terminou, parou sem terminar, falta instalar algo,
+ou já tem outra janela produzindo.
+
+### Mudar o que ele faz (tudo no git dos canais, pasta `canais\producao\`)
 
 | Arquivo | Para quê |
 | --- | --- |
-| `config.json` | modelo do Claude (`sonnet` gasta menos; `opus` capricha mais), horários, tentativas |
-| `regras-comuns.md` | regras para economizar o limite do plano |
+| `config.json` | modelo do Claude (`sonnet` gasta menos; `opus` capricha mais), horários, esperas |
+| `regras-comuns.md` | regras para economizar o limite e o mapa das pastas para o Claude |
 | `pedido-akylla.md`, `pedido-lumi.md` | o pedido que vai para o Claude em cada vídeo |
 | `modelo-postagem-akylla.txt`, `modelo-postagem-lumi.txt` | o formato do `.txt` de postagem |
 | `canais\akylla\POLITICAS.md`, `canais\lumi\POLITICAS.md` | as regras de cada canal (nicho, visual, voz, música) |
 
 ---
 
-## 2. Instalar num computador novo
+## 2. Instalar num computador novo (ou atualizar um antigo)
 
 Precisa de Windows 10/11 e uns **15 GB livres** (25 GB com os extras). Tudo é grátis.
 
@@ -62,58 +80,70 @@ Precisa de Windows 10/11 e uns **15 GB livres** (25 GB com os extras). Tudo é g
    Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
    .\instalar.ps1 -Musica
    ```
-   Ele instala Node, Python e ffmpeg, clona o canal em `canal\`, faz os `npm install`, cria os ambientes Python,
+   Ele instala Node, Python e ffmpeg, clona os canais em `canais\`, faz os `npm install`, cria os ambientes Python,
    baixa as vozes e os modelos de música e instala o Claude Code. Pode rodar de novo: pula o que já tem.
 3. Faça o login do Claude Code uma vez: rode `claude`, digite `/login` e escolha
    **"Claude account with subscription"** (não a "Console account", que cobra à parte).
-4. Use os `.bat`.
+4. Rode `Verificar estudio.bat`. Se disser "tudo certo" nos dois canais, use os `.bat`.
+
+**Computador com a estrutura antiga** (antes de 14/11/2026, com `canal\`, `renders\` e `voz\` na raiz):
+rode `git pull` e depois `.\instalar.ps1 -Musica`. O passo 0 do instalador move sozinho as pastas que ficam fora do git
+(ambientes Python, pacotes do Node, vídeos prontos) para os lugares novos e manda as pastas antigas vazias para a Lixeira.
 
 Opções do instalador: `.\instalar.ps1` (sem músicas novas da Lumi), `-Musica` (com ACE-Step), `-Tudo` (+ LivePortrait e clonador de voz).
 
 ---
 
-## 3. Tamanho do projeto
+## 3. O que tem em cada pasta
+
+```
+Vide_Macker\
+  Fazer video Akylla.bat / Fazer video Lumi.bat / Verificar estudio.bat / Abrir painel.bat
+  instalar.ps1, README.md, CLAUDE.md (instruções para o Claude)
+  canais\            repositório próprio (tik-tok_videos)
+    akylla\          projeto do Akylla: videos\TEMA, base, modelo, temas\temas.json, marca, POLITICAS, PROCESSO
+    lumi\            projeto da Lumi: src\epN, audio\epN, audio\ace (músicas), personagens, POLITICAS, PROCESSO
+    producao\        o que os .bat leem (config, regras, pedidos, modelos do .txt)
+    scripts\         fila de temas, políticas, sons da Openverse, ajudas de postagem
+    sons\            biblioteca de sons CC0 (créditos em creditos.json)
+    fazer-video.ps1  o motor dos .bat
+  videos-prontos\    MP4 + .txt de postagem + capas
+    akylla\  lumi\  outros\ (Akylla Shop, igreja, demos)
+  programas\         voz, legendas, voz-clone, painel, hyperframes, acestep-build, bat (motor dos atalhos)
+  projetos-avulsos\  remotion\ (campanhas, igreja, demos), hyperframes\, edicao\ (Concat)
+  recursos\          assets (músicas, imagens), temas (paletas), prompts
+  logs\              logs das produções (fora do git)
+  .claude\skills\    skills do Claude: canal-por-dentro, lumi-bloquinhos, sons-openverse, remotion, hyperframes, design
+```
+
+As skills ficam só em `.claude\skills\` (não há mais cópias dentro de `canais\`).
+
+---
+
+## 4. Tamanho do projeto
 
 | Parte | Tamanho | No git? |
 | --- | --- | --- |
 | Código, roteiros, sons, imagens, skills, scripts (este repositório) | ~110 MB | sim |
-| Canal Akylla + Lumi (repositório `tik-tok_videos`, em `canal\`) | ~300 MB | sim, repositório próprio |
+| Canais Akylla + Lumi (repositório `tik-tok_videos`, em `canais\`) | ~300 MB | sim, repositório próprio |
 | Programas do ACE-Step já compilados (`programas\acestep-build`) | 5 MB | sim |
 | Pacotes do Node (`node_modules` de cada projeto) | ~9 GB | não: o instalador baixa (`npm install`) |
 | Ambientes Python (vozes e legendas) | ~0,7 GB | não: o instalador recria |
 | Vozes do Piper | ~180 MB | não: o instalador baixa do Hugging Face |
 | Modelos do ACE-Step (músicas) | ~3,4 GB | não: `instalar.ps1 -Musica` baixa |
 | Extras: LivePortrait e clonador de voz | ~7 GB | não: `instalar.ps1 -Tudo` baixa |
-| Vídeos prontos (`renders\`, `videos-prontos\akylla\`) | ~1 GB | não (ver abaixo) |
+| Vídeos prontos (MP4 em `videos-prontos\`) | varia | não: os `.txt` e as capas entram no git, o MP4 não |
 
 **Por que nem tudo vai para o git:** o GitHub grátis recusa arquivos acima de 100 MB e não comporta dezenas de GB.
-O que fica de fora se baixa de novo das fontes oficiais, de graça. A exceção são os **vídeos prontos**: depois de postados,
-não fazem falta (refazem-se a partir do código). Os que ainda não postou, copie para um pendrive ou HD antes de trocar de computador.
-
----
-
-## 4. O que tem em cada pasta
-
-| Pasta | O que é |
-| --- | --- |
-| `canal\` | Akylla Studio e Lumi Bloquinhos (repositório próprio): fila de temas, políticas, código dos vídeos 3D, sons, produção |
-| `remotion\` | projetos Remotion avulsos (Akylla Shop, campanha Akylla Studio, culto AD Olinda, motor por dentro, demos) |
-| `projetos-avulsos\hyperframes\` | projetos HyperFrames (HTML → vídeo). `demo\` é o modelo de estilo "planta baixa" |
-| `programas\hyperframes\` | motor HyperFrames (CLI 0.9.12) |
-| `programas\voz\` | narração: `falar_natural.py` (voz do Edge, padrão), `falar.py` (Piper), boneco e marionete |
-| `programas\legendas\` | legendas palavra a palavra (Whisper local) |
-| `programas\voz-clone\` | clonador de voz (só com autorização da pessoa) |
-| `programas\painel\` | painel dos vídeos (`dados.json`) |
-| `assets\`, `temas\`, `projetos-avulsos\edicao\` | músicas, imagens, paletas, projetos do editor Concat |
-| `ferramentas\` | programas prontos (ACE-Step) |
-| `.claude\skills\` | skills do Claude: canal-por-dentro, lumi-bloquinhos, sons-openverse, remotion, hyperframes, design |
-| `CLAUDE.md` | instruções do estúdio para o Claude (regras, ferramentas, armadilhas) |
+O que fica de fora se baixa de novo das fontes oficiais, de graça. Os **MP4 prontos** não vão para o git: depois de
+postados, mande-os para a Lixeira. Os que ainda não postou, copie para um pendrive antes de trocar de computador.
 
 ---
 
 ## 5. Gastar menos do plano do Claude
 
 - Produza pelos `.bat`: cada vídeo é uma sessão nova e curta. Conversas longas no app gastam muito mais.
+- Use **V** no menu para ver o que vai ser feito antes de começar.
 - Deixe `"modelo": "sonnet"` em `canais\producao\config.json` (gasta bem menos que o Opus).
 - Postar pelo navegador com o Claude gasta muito (cada tela é uma imagem): poste você mesmo pelo `.txt`.
 
@@ -124,10 +154,11 @@ não fazem falta (refazem-se a partir do código). Os que ainda não postou, cop
   A voz clonada (XTTS) é de uso não comercial.
 - **Licenças:** Remotion grátis para pessoa física e empresa de até 3 pessoas; ACE-Step e acestep.cpp MIT;
   sons CC0 com crédito em `creditos.json`; nada do Minecraft na Lumi.
+- **Apagar:** só para a Lixeira.
 
 ## 7. Repositórios
 
 | Repositório | Conteúdo |
 | --- | --- |
 | `Tanattos18/estudio-video` (privado) | este estúdio inteiro |
-| `Tanattos18/tik-tok_videos` (privado) | os canais Akylla e Lumi (pasta `canal\`) |
+| `Tanattos18/tik-tok_videos` (privado) | os canais Akylla e Lumi (pasta `canais\`) |

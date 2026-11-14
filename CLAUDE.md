@@ -34,10 +34,10 @@ comercial) aceita pelo usuário em 04/11/2026: não usar a voz clonada em anúnc
 | **Personagem em imagem → marionete** | `programas/voz/.venv/Scripts/python programas/voz/recortar.py ficha.png pasta nome=x0,y0,x1,y1 ...` e depois `python -I programas/voz/marionete.py poses.json assets/narracao.wav compositions/boneco.html --offset <audio> --duracao <video>` |
 | Voz clonada (só com autorização) | `COQUI_TOS_AGREED=1 %LOCALAPPDATA%/estudio-video/voz-clone-venv/Scripts/python.exe programas/voz-clone/clonar.py NARRACAO.txt SAIDA.wav --ref programas/voz-clone/referencias/giorge_*.wav` |
 | Boca do boneco | `python -I programas/voz/boca.py NARRACAO.wav compositions/boneco.html --offset <data-start do audio>` |
-| Novo vídeo | `cd projetos && npx --prefix ../estudio hyperframes init NOME --example blank --resolution portrait --skip-skills --skip-transcribe --non-interactive` |
-| Verificar | `cd projetos-avulsos/hyperframes/NOME && npx --prefix ../../estudio hyperframes check --json` |
+| Novo vídeo | `cd projetos-avulsos/hyperframes && npx --prefix ../../programas/hyperframes hyperframes init NOME --example blank --resolution portrait --skip-skills --skip-transcribe --non-interactive` |
+| Verificar | `cd projetos-avulsos/hyperframes/NOME && npx --prefix ../../../programas/hyperframes hyperframes check --json` |
 | Fotos de conferência | `... hyperframes snapshot --at 1,3,5 --no-end --output <pasta temporária>` |
-| Renderizar | `... hyperframes render --fps 30 --quality delivery -o ../../renders/NOME.mp4` |
+| Renderizar | `... hyperframes render --fps 30 --quality delivery -o ../../../videos-prontos/outros/NOME.mp4` |
 | Efeitos sonoros reais (CC0) | skill `sons-openverse`: `cd canal && python scripts/sons_openverse.py buscar "whoosh"` / `baixar ID --nome x`; na mixagem `Mix.amostra()` e `Mix.fundo()` (créditos em `canais/sons/biblioteca/creditos.json`) |
 | Assistir vídeo de referência | skill `watch`: `python .claude/skills/watch/scripts/watch.py URL-ou-arquivo --out-dir <pasta temporária>` (quadros + legendas, tudo local) |
 
@@ -66,7 +66,7 @@ O usuário autorizou rodar o LivePortrait (código do GitHub KwaiVGI) em 04/11/2
 
 ## Remotion (alternativa ao HyperFrames)
 
-Projetos em `remotion/` (skills oficiais `remotion-*` em `.claude/skills/`). Render: `npx remotion render <Id> saida.mp4 --codec=h264 --crf=18`;
+Projetos em `projetos-avulsos/remotion/` (skills oficiais `remotion-*` em `.claude/skills/`). Render: `npx remotion render <Id> saida.mp4 --codec=h264 --crf=18`;
 conferência: `npx remotion still <Id> q.png --frame=N`. Grátis para pessoa física, igreja e empresa de até 3 pessoas.
 - `projetos-avulsos/remotion/akylla-campanha`: campanha da Akylla Studio (empresa do próprio usuário, Joás), 9:16, 34 s.
   Marca: fundo `#0b0d12`, degradê `#8b3dff → #3b6bff → #12d6ff`, Space Grotesk + Inter, WhatsApp (62) 99165-7619.
@@ -104,7 +104,7 @@ conferência: `npx remotion still <Id> q.png --frame=N`. Grátis para pessoa fí
 v0.2.8 instalada com autorização do usuário em 05/11/2026 (setup sem assinatura; SHA-256 conferido com o GitHub).
 O registro como servidor MCP (`concat.exe --mcp`) depende de o usuário rodar `claude mcp add`; sem isso, fale com ele
 por um cliente JSON-RPC via stdio. No estilo das legendas, defina o tamanho: o padrão cobre boa parte do quadro 9:16. Use para vídeo gravado: cortar, legendar, tirar fundo, limpar áudio.
-Animação do zero continua no Remotion. Projetos e exportações em `projetos-avulsos/edicao/`; MP4 final vai para `renders/`.
+Animação do zero continua no Remotion. Projetos e exportações em `projetos-avulsos/edicao/`; MP4 final vai para `videos-prontos/outros/`.
 Edições ficam na memória até `project_save`, e cada processo novo começa do que foi salvo. Só escreve dentro de `C:\Users\jsantana`.
 Clonagem de voz só com autorização da pessoa. Licença AGPL-3.0: não distribuir versão modificada sem o código-fonte.
 
@@ -115,17 +115,27 @@ vídeo e chama o Claude Code de terminal (`claude -p`, instalado via npm em 09/1
 em `revisao` no painel, sem publicar. `-SoDecidir` mostra a escolha sem gastar limite. Logs em `logs\`.
 `Fazer video Akylla.bat` / `Fazer video Lumi.bat` (13/11/2026): pergunta quantos vídeos, faz um por vez, retoma o que ficou pela metade,
 modelo `sonnet` (config em `canais/producao/config.json`); o usuário posta sozinho pelo `.txt` completo ao lado do MP4.
+Desde 14/11/2026 os atalhos chamam `programas/bat/produzir.bat` (menu: 1-10, V = ver próximo, C = conferir) e há
+`Verificar estudio.bat`. O motor confere os programas antes de gastar o plano (`-SoVerificar`), trava produção dupla
+por canal (`logs/producao-CANAL.trava`), só repete quando o limite do plano acaba e mantém o tema de episódio já começado.
+
+## Mapa das pastas (reorganizado em 14/11/2026)
+
+`canais/` (repo tik-tok_videos: `akylla/`, `lumi/`, `producao/`, `scripts/`, `sons/`), `videos-prontos/` (`akylla/`, `lumi/`,
+`outros/`: MP4 + .txt + capas), `programas/` (voz, legendas, voz-clone, painel, hyperframes, acestep-build, bat),
+`projetos-avulsos/` (remotion, hyperframes, edicao), `recursos/` (assets, temas, prompts), `logs/`.
+Comandos antigos com `canal/`, `renders/`, `voz/`, `remotion/` na raiz: troque pelos caminhos acima.
 
 ## Painel de vídeos
 
 `Abrir painel.bat` (ou `node programas/painel/servidor.mjs`) abre http://127.0.0.1:4173. O foco do estúdio são vídeos para
 as empresas do usuário e para os clientes de TI dele. **Ao criar um vídeo, registre-o em `programas/painel/dados.json`**
 e atualize `etapa` (ideia, roteiro, producao, revisao, aprovado, publicado) enquanto avança: o painel atualiza
-sozinho a cada 5 s. Caminhos de `arquivos` são relativos a `renders/`; `roteiro` é relativo à raiz do estúdio.
+sozinho a cada 5 s. Caminhos de `arquivos` são relativos a `videos-prontos/`; `roteiro` é relativo à raiz do estúdio.
 Vídeo pronto entra em `revisao`; só o usuário move para `aprovado`/`publicado`.
 Exceção autorizada pelo usuário em 06/11/2026: vídeos do canal "como funciona por dentro" (Akylla Studio) feitos a partir de um tema que ele passar são publicados direto, sem aprovação, e vão para `publicado`.
 Antes de publicar, conferir quadros, áudio e o canal ativo no navegador (o Chrome dele tem outros canais). Isso não vale para outros vídeos do estúdio.
-Sistema desse canal: pasta `canal/` (repositório privado próprio, fora do Git do estúdio) e skill `canal-por-dentro`. Fila de temas em `canais/akylla/temas/temas.json`, 2 vídeos por dia agendados às 7h e 19h no YouTube e TikTok (Kwai fora do plano). Nada de voz ou imagem de terceiros nesse repositório.
+Sistema desse canal: pasta `canais/akylla/` (repositório privado próprio `canais/`, fora do Git do estúdio) e skill `canal-por-dentro`. Fila de temas em `canais/akylla/temas/temas.json`, 2 vídeos por dia agendados às 7h e 19h no YouTube e TikTok (Kwai fora do plano). Nada de voz ou imagem de terceiros nesse repositório.
 
 ## Preferências do usuário
 

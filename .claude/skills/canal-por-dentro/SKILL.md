@@ -5,7 +5,8 @@ description: Produz e agenda sozinho os vídeos do canal "como funciona por dent
 
 # Canal "como funciona por dentro" (Akylla Studio)
 
-O sistema fica em `canal/` (repositório privado `Tanattos18/tik-tok_videos`). Comandos a partir de `canal/`.
+O sistema fica em `canais/` (repositório privado `Tanattos18/tik-tok_videos`); o projeto do Akylla em `canais/akylla/`.
+Comandos de vídeo (npx, remotion) a partir de `canais/akylla/`; scripts (`node scripts/...`) a partir de `canais/`.
 
 ## 1. Sempre primeiro: ler as políticas
 
@@ -14,7 +15,7 @@ node scripts/politicas.mjs
 ```
 
 Tudo o que está ali vale para o vídeo, sem o usuário precisar repetir: nicho, roteiro, visual 3D, informação na
-tela, som, conferência, publicação, custo zero. O passo a passo técnico está em `PROCESSO.md`.
+tela, som, conferência, publicação, custo zero. O passo a passo técnico está em `canais/akylla/PROCESSO.md`.
 
 ## 2. Se o usuário der uma ideia, crítica ou regra nova
 
@@ -32,5 +33,5 @@ node scripts/politicas.mjs adicionar 3 "Peças girando sempre com desfoque de mo
 
 ## 3. Produzir
 
-Siga `PROCESSO.md` do início ao fim, sem pedir aprovação, aplicando as políticas. Tema fora da lista:
+Siga `canais/akylla/PROCESSO.md` do início ao fim, sem pedir aprovação, aplicando as políticas. Tema fora da lista:
 `node scripts/fila.mjs adicionar` e produza esse. Na conferência, use a seção 6 das políticas como lista de checagem.
