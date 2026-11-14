@@ -57,6 +57,21 @@
  ],
  "videos": [
   {
+   "id": "diferencial",
+   "empresa": "pessoal",
+   "titulo": "Por que as rodas giram diferente na curva",
+   "etapa": "revisao",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "canal/videos/diferencial/roteiro.txt",
+   "notas": "Pronto 14/11/2026: 1min30, 9:16, -14,1 LUFS, pico -1,3 dBFS. Postar sábado 14/11 às 21h pelo .txt ao lado do MP4. Conferido: folha de quadros, duração, loudness; áudio medido, não ouvido.",
+   "atualizado": "2026-11-14",
+   "arquivos": [
+    "diferencial.mp4",
+    "diferencial.txt"
+   ]
+  },
+  {
    "id": "descarga-esgoto",
    "empresa": "pessoal",
    "titulo": "Para onde vai a água depois da descarga",
@@ -114,8 +129,8 @@
    "etapa": "revisao",
    "ferramenta": "Remotion (3D com Three.js)",
    "voz": "Antônio",
-   "roteiro": "canal/videos/injecao-eletronica/roteiro.txt",
-   "notas": "Pronto em 14/11/2026, 1min30, -14 LUFS. Postagem manual sáb 14/11 13h; texto em canal/renders/injecao-eletronica.txt",
+   "roteiro": "videos/injecao-eletronica/roteiro.txt",
+   "notas": "1min30, -14 LUFS, 30,6 MB. Postar domingo 15/11/2026 às 09h pelo .txt ao lado.",
    "atualizado": "2026-11-14",
    "arquivos": [
     "injecao-eletronica.mp4"
