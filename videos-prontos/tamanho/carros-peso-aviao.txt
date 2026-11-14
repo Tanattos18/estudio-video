@@ -1,0 +1,96 @@
+################################################################################
+  TAMANHO DE TUDO (teste no AKYLLA STUDIO)  |  CARROS POPULARES x AVIÃO
+  Postar em: segunda-feira 16/11/2026 às 13h (Brasília), mesmo horário nas 3 redes
+  Canal: Akylla Studio (YouTube, TikTok @akylla.studio e Página do Facebook)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\tamanho\carros-peso-aviao.mp4
+Duração ......: 0min58  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 18,2 MB
+Volume .......: -14,1 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA E TESTE =============================================================
+Tema .........: Quantos carros populares pesam o mesmo que um avião gigante?
+Tipo .........: volume/peso
+Nº na fila ...: 0  |  Vídeo de teste nº 1
+Gancho (1º s) : "Quantos carros = 1 avião?" (pergunta escrita na tela em t=0)
+Degraus ......: 1 carro popular (cerca de 900 kg, menos de 1 tonelada) no prato da balança; 10 carros; 100 carros; 200, 300 e 400 carros, com o avião quase imóvel
+Revelação ....: 497 carros equilibram a balança: cerca de 500 carros populares pesam o mesmo que um Boeing 747-8 no peso máximo de decolagem (cerca de 447 toneladas)
+Loop .........: "E se a gente pesasse um navio inteiro" (puxa o próximo tema)
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Peso máximo de decolagem do 747-8: 447.700 kg (987.000 lb) | fonte 1: Boeing, ficha de planejamento de aeroportos https://www.boeing.com/resources/boeingdotcom/company/about_bca/startup/pdf/historical/747-8I_-_passenger.pdf | fonte 2: FlightGlobal "Boeing increases 747-8 family weights" https://flightglobal.com/boeing-increases-747-8-family-weights/103694.article (448 t); Wikipedia traz 442.253 e 447.696 kg
+Peso do carro popular: 820 a 960 kg conforme modelo e ano (usado: 900 kg) | fonte 1: Garagem360, Renault Kwid 2024, 825 kg https://garagem360.com.br/renault-kwid-2024/ ; Garagem360, Fiat Mobi 2025, 961 kg https://garagem360.com.br/?p=250933 | fonte 2: Ficha Completa, Kwid Intense 2024, 820 kg https://www.fichacompleta.com.br/carros/renault/kwid-intense-1-0-2024 ; AutoPapo, Mobi 907 kg e up! 910 kg https://autopapo.com.br/noticia/duelo-peso-pena-up-mobi/
+Contas .......: 447.700 kg ÷ 900 kg = 497,4 carros, arredondado para "cerca de 500 carros populares" (o contador do vídeo termina em 497). Com o avião vazio (cerca de 222 t) seriam uns 250 carros.
+Ressalvas ....: "só na imaginação" (nenhuma balança de verdade aguenta); o peso do carro varia de 820 a 960 kg conforme o modelo, por isso o "cerca de"; fontes divergem poucos quilos no peso do avião (442 a 448 t), o vídeo usa o valor atual da Boeing
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Quantos carros pesam o mesmo que um avião gigante?
+
+DESCRIÇÃO:
+Quantos carros populares pesam o mesmo que um avião gigante?
+Um Boeing 747 de um lado da balança, carros de verdade do outro. Quantos precisam subir até ela equilibrar? Só na imaginação, claro.
+
+Sons: blocos caindo (LiezelDippenaar, CC0, Freesound) + sons sintetizados. Música instrumental gerada localmente (ACE-Step). Animação própria.
+Fontes: Boeing (ficha de planejamento de aeroportos do 747-8); FlightGlobal; Garagem360; Ficha Completa; AutoPapo
+
+#escala #comparacao #curiosidades #animacao3d #boeing747 #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+escala, comparação, curiosidades, peso, Boeing 747, avião, carro popular, quantos carros pesam um avião, animação 3D, balança, ciência, comparação de tamanho, shorts
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 16/11/2026 às 13:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual coisa gigante você quer ver comparada no próximo vídeo? Pode ser um navio inteiro!
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Quantos carros populares pesam o mesmo que um avião gigante? ✈️
+#escala #comparacao #curiosidades #boeing747
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 16/11/2026 às 13:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+Quantos carros pesam o mesmo que um avião gigante? Um Boeing 747 de um lado da balança, carros de verdade do outro. Só na imaginação! Fontes: Boeing; FlightGlobal; Garagem360 #escala #comparacao #curiosidades
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com a pergunta  |  Remix: "Apenas o uso do áudio original"
+- Programar: 16/11/2026 às 13:00 (America/Sao_Paulo)
+
+== 7. CHECKLIST E MEDIÇÃO DO TESTE =============================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
+
+== 8. NARRAÇÃO COMPLETA (para conferência) =====================================
+Quantos carros populares pesam o mesmo que um avião gigante
+Isso mesmo: um Boeing 747 de um lado, carros de verdade do outro
+Um carro popular pesa cerca de novecentos quilos
+Menos de uma tonelada
+Este é o primeiro, no prato da balança
+No outro prato, o avião, no peso máximo de decolagem
+Com combustível, gente e bagagem, são quase quatrocentas e cinquenta toneladas
+Então vem o segundo carro, o terceiro, o quarto
+Dez carros, e o avião nem se mexe
+Cem carros, e nada
+Duzentos carros, e a balança só estremece
+Trezentos carros, e ainda falta
+Quatrocentos carros, quase lá
+Quatrocentos e noventa e sete, e a balança finalmente equilibra
+Cerca de quinhentos carros populares pesam o mesmo que um único avião
+Isso só na imaginação, claro, nenhuma balança de verdade aguenta
+E se a gente pesasse um navio inteiro

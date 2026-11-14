@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "carros-peso-aviao",
+      "empresa": "pessoal",
+      "titulo": "Quantos carros pesam o mesmo que um avião gigante?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/carros-peso-aviao.mp4",
+      "notas": "Tamanho de Tudo, teste nº 1: 497 carros = 1 Boeing 747-8 (447,7 t). Postar seg 16/11/2026 13h.",
+      "atualizado": "2026-11-14",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/carros-peso-aviao.txt"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep12",
       "empresa": "pessoal",
       "titulo": "A Festa Surpresa da Tuca! | Lumi Bloquinhos | EP 12",
