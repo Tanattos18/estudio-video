@@ -8,7 +8,7 @@ Produz hoje dois canais automaticamente, um vídeo por vez:
 | **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 60 a 90 s, YouTube Shorts + TikTok + Reels do Facebook |
 | **Lumi Bloquinhos** | canal infantil (3 a 6 anos): a turma Lumi, Eloá e Miguel num mundo de blocos, com música e "Lumi ensina" (inglês) | 16:9, episódios de 6 a 8 min, YouTube |
 
-Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `remotion/` e `projetos/`.
+Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `remotion/` e `projetos-avulsos/hyperframes/`.
 
 ---
 
@@ -25,8 +25,8 @@ tags, legenda do TikTok, texto do Facebook, cada configuração das redes e um c
 
 | Canal | Onde ficam o vídeo e o .txt |
 | --- | --- |
-| Akylla | `canal\renders\TEMA.mp4` e `TEMA.txt` |
-| Lumi | `renders\lumi-epNN-nome.mp4` e `.txt` (capa em `renders\canal-lumi-bloquinhos\capa-epNN.jpg`) |
+| Akylla | `videos-prontos\akylla\TEMA.mp4` e `TEMA.txt` |
+| Lumi | `videos-prontos\lumi\lumi-epNN-nome.mp4` e `.txt` (capa em `videos-prontos\lumi\capa-epNN.jpg`) |
 
 O que ele faz sozinho:
 1. `git pull` antes de cada vídeo (o que estiver no git vale na hora).
@@ -37,9 +37,9 @@ O que ele faz sozinho:
 
 Leva de 30 min a 2 h por vídeo, com o computador ligado. Logs em `logs\`.
 Painel com todos os vídeos: **`Abrir painel.bat`** (http://127.0.0.1:4173).
-Guia detalhado da produção: `canal\COMO-USAR.md`.
+Guia detalhado da produção: `canais\COMO-USAR.md`.
 
-### Mudar o que ele faz (tudo no git do canal, pasta `canal\producao\`)
+### Mudar o que ele faz (tudo no git do canal, pasta `canais\producao\`)
 
 | Arquivo | Para quê |
 | --- | --- |
@@ -47,7 +47,7 @@ Guia detalhado da produção: `canal\COMO-USAR.md`.
 | `regras-comuns.md` | regras para economizar o limite do plano |
 | `pedido-akylla.md`, `pedido-lumi.md` | o pedido que vai para o Claude em cada vídeo |
 | `modelo-postagem-akylla.txt`, `modelo-postagem-lumi.txt` | o formato do `.txt` de postagem |
-| `canal\POLITICAS.md`, `canal\lumi\POLITICAS.md` | as regras de cada canal (nicho, visual, voz, música) |
+| `canais\akylla\POLITICAS.md`, `canais\lumi\POLITICAS.md` | as regras de cada canal (nicho, visual, voz, música) |
 
 ---
 
@@ -78,13 +78,13 @@ Opções do instalador: `.\instalar.ps1` (sem músicas novas da Lumi), `-Musica`
 | --- | --- | --- |
 | Código, roteiros, sons, imagens, skills, scripts (este repositório) | ~110 MB | sim |
 | Canal Akylla + Lumi (repositório `tik-tok_videos`, em `canal\`) | ~300 MB | sim, repositório próprio |
-| Programas do ACE-Step já compilados (`ferramentas\acestep-build`) | 5 MB | sim |
+| Programas do ACE-Step já compilados (`programas\acestep-build`) | 5 MB | sim |
 | Pacotes do Node (`node_modules` de cada projeto) | ~9 GB | não: o instalador baixa (`npm install`) |
 | Ambientes Python (vozes e legendas) | ~0,7 GB | não: o instalador recria |
 | Vozes do Piper | ~180 MB | não: o instalador baixa do Hugging Face |
 | Modelos do ACE-Step (músicas) | ~3,4 GB | não: `instalar.ps1 -Musica` baixa |
 | Extras: LivePortrait e clonador de voz | ~7 GB | não: `instalar.ps1 -Tudo` baixa |
-| Vídeos prontos (`renders\`, `canal\renders\`) | ~1 GB | não (ver abaixo) |
+| Vídeos prontos (`renders\`, `videos-prontos\akylla\`) | ~1 GB | não (ver abaixo) |
 
 **Por que nem tudo vai para o git:** o GitHub grátis recusa arquivos acima de 100 MB e não comporta dezenas de GB.
 O que fica de fora se baixa de novo das fontes oficiais, de graça. A exceção são os **vídeos prontos**: depois de postados,
@@ -98,13 +98,13 @@ não fazem falta (refazem-se a partir do código). Os que ainda não postou, cop
 | --- | --- |
 | `canal\` | Akylla Studio e Lumi Bloquinhos (repositório próprio): fila de temas, políticas, código dos vídeos 3D, sons, produção |
 | `remotion\` | projetos Remotion avulsos (Akylla Shop, campanha Akylla Studio, culto AD Olinda, motor por dentro, demos) |
-| `projetos\` | projetos HyperFrames (HTML → vídeo). `demo\` é o modelo de estilo "planta baixa" |
-| `estudio\` | motor HyperFrames (CLI 0.9.12) |
-| `voz\` | narração: `falar_natural.py` (voz do Edge, padrão), `falar.py` (Piper), boneco e marionete |
-| `legendas\` | legendas palavra a palavra (Whisper local) |
-| `voz-clone\` | clonador de voz (só com autorização da pessoa) |
-| `painel\` | painel dos vídeos (`dados.json`) |
-| `assets\`, `temas\`, `edicao\` | músicas, imagens, paletas, projetos do editor Concat |
+| `projetos-avulsos\hyperframes\` | projetos HyperFrames (HTML → vídeo). `demo\` é o modelo de estilo "planta baixa" |
+| `programas\hyperframes\` | motor HyperFrames (CLI 0.9.12) |
+| `programas\voz\` | narração: `falar_natural.py` (voz do Edge, padrão), `falar.py` (Piper), boneco e marionete |
+| `programas\legendas\` | legendas palavra a palavra (Whisper local) |
+| `programas\voz-clone\` | clonador de voz (só com autorização da pessoa) |
+| `programas\painel\` | painel dos vídeos (`dados.json`) |
+| `assets\`, `temas\`, `projetos-avulsos\edicao\` | músicas, imagens, paletas, projetos do editor Concat |
 | `ferramentas\` | programas prontos (ACE-Step) |
 | `.claude\skills\` | skills do Claude: canal-por-dentro, lumi-bloquinhos, sons-openverse, remotion, hyperframes, design |
 | `CLAUDE.md` | instruções do estúdio para o Claude (regras, ferramentas, armadilhas) |
@@ -114,7 +114,7 @@ não fazem falta (refazem-se a partir do código). Os que ainda não postou, cop
 ## 5. Gastar menos do plano do Claude
 
 - Produza pelos `.bat`: cada vídeo é uma sessão nova e curta. Conversas longas no app gastam muito mais.
-- Deixe `"modelo": "sonnet"` em `canal\producao\config.json` (gasta bem menos que o Opus).
+- Deixe `"modelo": "sonnet"` em `canais\producao\config.json` (gasta bem menos que o Opus).
 - Postar pelo navegador com o Claude gasta muito (cada tela é uma imagem): poste você mesmo pelo `.txt`.
 
 ## 6. Regras do estúdio

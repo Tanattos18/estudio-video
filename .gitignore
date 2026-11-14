@@ -2,21 +2,21 @@
 node_modules/
 .venv/
 __pycache__/
-voz/vozes/
+programas/voz/vozes/
 .hyperframes/
 *.wav.tmp
 
-# canal "por dentro" + Lumi: repositório próprio (Tanattos18/tik-tok_videos), clonado em canal\ pelo instalar.ps1
-canal/
+# canais Akylla + Lumi: repositório próprio (Tanattos18/tik-tok_videos), clonado em canais\ pelo instalar.ps1
+canais/
 
-# vídeos prontos e saídas de render (grandes demais para o GitHub grátis; guarde-os em outro lugar)
-renders/**/*.mp4
-renders/**/*.webm
-remotion/*/out/
-edicao/**/*.mp4
+# vídeos prontos e saídas de render (grandes demais para o GitHub grátis; os .txt de postagem e as capas entram)
+videos-prontos/**/*.mp4
+videos-prontos/**/*.webm
+projetos-avulsos/remotion/*/out/
+projetos-avulsos/edicao/**/*.mp4
 
-# logs das produções
+# logs e travas das produções
 logs/
 
 # painel: miniaturas geradas
-painel/.cache/
+programas/painel/.cache/

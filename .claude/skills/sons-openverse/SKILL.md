@@ -13,7 +13,7 @@ Funciona **sem conta e sem chave** (custo zero). Testado em 08/11/2026.
 ## Regras
 - **Só CC0** por padrão: domínio público, uso comercial liberado, sem crédito obrigatório.
   CC BY só se o usuário aceitar pôr o crédito na descrição do vídeo; NC (não comercial) nunca.
-- Todo som baixado fica registrado em `canal/sons/biblioteca/creditos.json` (título, autor, licença, página).
+- Todo som baixado fica registrado em `canais/sons/biblioteca/creditos.json` (título, autor, licença, página).
   Esse arquivo entra no Git; os MP3 não (refazem-se com `restaurar`).
 - Ouça/confira antes de usar: a qualidade varia. Prefira sons curtos para impactos e longos para ambiente.
 - Misture com os sintetizados do `base/sons.py`: real para ambiente e impactos marcantes, sintetizado para

@@ -1,0 +1,84 @@
+################################################################################
+  AKYLLA STUDIO  |  CÂMBIO CVT: O CÂMBIO SEM MARCHAS
+  Postar em: segunda-feira 16/11/2026 às 09h (Brasília), mesmo horário nas 3 redes
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: canalenders\cambio-cvt.mp4
+Duração ......: 1min31  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 49 MB
+Volume .......: -14,1 LUFS (medido; pico -1,4 dBFS)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Câmbio CVT: o câmbio sem marchas
+Categoria ....: carro   |  Nº na fila: 25
+Gancho (1º s) : Este câmbio tem infinitas marchas, e nenhuma delas é uma engrenagem
+Resumo .......: Carro em raio-X mostra o CVT sob o capô. Em close, duas polias de cones em V e a correia de pecinhas de aço; os cones abrem e fecham e a correia sobe ou afunda. Mostra a relação de 2,1:1 na partida a 0,4:1 em velocidade, o óleo sob pressão que move os cones, as pecinhas e anéis de aço da correia, o motor em rotação fixa enquanto o carro acelera e o limite de força da correia.
+Fatos usados .: duas polias de cones com correia de aço de pecinhas e anéis (conhecimento geral de engenharia); polia de entrada pequena = marcha curta, grande = marcha longa; óleo sob pressão move os cones, comandado por central eletrônica; correia mais comum empurra em vez de puxar (nem todos os modelos: há versões com corrente); limite de torque, por isso é mais comum em carros pequenos e médios. Relações mostradas (2,1:1 a 0,4:1) vêm do modelo 3D do vídeo, em valores típicos.
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Câmbio CVT: o câmbio com infinitas marchas e nenhuma engrenagem
+
+DESCRIÇÃO:
+Este câmbio tem infinitas marchas, e nenhuma delas é uma engrenagem?
+Entre no câmbio CVT e veja o que acontece lá dentro: duas polias de cones, a correia de pecinhas de aço, o óleo sob pressão e a troca contínua de marchas.
+
+Sons: motor em marcha lenta (TRP), carro acelerando (smushy34) e clique de chave (deleted_user_2104797), todos CC0 via Freesound/Openverse + sons sintetizados. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #cambiocvt #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+câmbio CVT, como funciona câmbio CVT, câmbio automático, transmissão continuamente variável, polias e correia, como funciona por dentro, animação 3D, carro por dentro, mecânica automotiva, câmbio sem marchas, Akylla Studio
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 16/11/2026 às 09:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Você já sentiu o carro acelerar sem nenhum tranco de marcha? Era o CVT!
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Câmbio com infinitas marchas e nenhuma engrenagem? 🚗 Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #cambiocvt #carro
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 16/11/2026 às 09:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+Câmbio CVT: o câmbio com infinitas marchas e nenhuma engrenagem. Este câmbio tem infinitas marchas, e nenhuma delas é uma engrenagem? Entre no câmbio CVT e veja o que acontece lá dentro: duas polias de cones, a correia de pecinhas de aço, o óleo sob pressão e a troca contínua de marchas. #comofunciona #pordentro #animacao3d #cambiocvt
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com o título  |  Remix: "Apenas o uso do áudio original"
+- Programar: 16/11/2026 às 09:00 (America/Sao_Paulo)
+
+== 6. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+Este câmbio tem infinitas marchas, e nenhuma delas é uma engrenagem
+Em vez de engrenagens, ele usa duas polias e uma correia de aço
+Cada polia é feita de dois cones frente a frente, formando um V
+A correia se encaixa nesse V, e fica mais perto do centro ou mais perto da borda
+Quando os cones se afastam, a correia afunda e a polia fica menor
+Quando os cones se aproximam, a correia sobe e a polia fica maior
+Uma polia abre enquanto a outra fecha, e a correia continua esticada
+O motor gira a polia de entrada, e a polia de saída leva a força até as rodas
+Na partida, a polia do motor é pequena e a das rodas é grande: a rotação cai e a força aumenta, como numa marcha curta
+Conforme o carro ganha velocidade, as polias vão trocando de tamanho, bem devagar e sem saltos
+No fim, a polia do motor fica grande e a das rodas pequena, como numa marcha longa
+Quem empurra os cones é o óleo sob pressão, comandado por uma central eletrônica
+E a correia nem é uma correia comum: são centenas de pecinhas de aço, enfileiradas em anéis de aço
+Nos modelos mais comuns, ela trabalha empurrando, e não puxando
+Assim, o motor pode ficar na rotação mais econômica enquanto o carro acelera
+Mas tem um limite: a correia só aguenta uma força até certo ponto, por isso é mais comum em carros pequenos e médios
+Então, quando sentir o carro acelerar sem trancos, lembre: duas polias estão mudando de tamanho
+Este câmbio tem infinitas marchas, e nenhuma delas é uma engrenagem

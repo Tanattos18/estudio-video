@@ -1,0 +1,84 @@
+################################################################################
+  AKYLLA STUDIO  |  COMO FUNCIONA O MICRO-ONDAS
+  Postar em: domingo 15/11/2026 às 21h (Brasília), mesmo horário nas 3 redes
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: canal\renders\micro-ondas.mp4
+Duração ......: 1min29  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 44,4 MB
+Volume .......: -14,2 LUFS (medido; pico -1,5 dBTP)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como funciona um micro-ondas por dentro
+Categoria ....: casa   |  Nº na fila: 24
+Gancho (1º s) : Uma onda invisível esquenta a sua comida em dois minutos, e quem faz o trabalho é a água que está dentro dela
+Resumo .......: Mostra o caminho da energia: o transformador eleva a tensão, o magnetron (em raio-X) solta elétrons que giram em espiral junto a cavidades e geram a onda de 2,45 bilhões de ciclos por segundo, a guia de onda leva a onda à câmara de metal e a telinha da porta a segura. Depois entra na comida: a molécula de água gira com o campo elétrico, o atrito vira calor, a onda penetra poucos centímetros e o miolo esquenta por condução. Fecha com o prato giratório e os pontos fortes e fracos, o gelo que esquenta devagar e as faíscas do garfo de metal.
+Fatos usados .: onda de 2,45 GHz (2,45 bilhões de ciclos por segundo); transformador eleva a tensão a milhares de volts; magnetron: elétrons em espiral por um campo magnético passam rente a cavidades ressonantes; guia de onda de metal; paredes de metal refletem a onda; furos da tela da porta menores que o comprimento de onda (cerca de 12 cm); molécula de água é polar e gira acompanhando o campo; o atrito entre moléculas vira calor; a onda penetra poucos centímetros e o resto esquenta por condução; pontos fortes e fracos (ondas estacionárias) e prato giratório; no gelo as moléculas estão presas; metal reflete a onda e gera faíscas (conhecimento geral de engenharia)
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Como o micro-ondas esquenta a comida: a água girando por dentro | Micro-ondas
+
+DESCRIÇÃO:
+Uma onda invisível esquenta a sua comida em dois minutos. Como isso é possível?
+Entre no micro-ondas e veja o que acontece lá dentro: transformador, magnetron, guia de onda, câmara, prato giratório e as moléculas de água girando.
+
+Sons: deleted_user_2104797, bassmosphere e kyles (Freesound, CC0) + sons sintetizados. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #microondas #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+micro-ondas, como funciona o micro-ondas, magnetron, microondas por dentro, moléculas de água, ondas eletromagnéticas, por que não pode metal no micro-ondas, eletrodoméstico, ciência, física, animação 3D, por dentro, shorts
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 15/11/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Qual aparelho da sua casa você quer ver por dentro no próximo?
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Como o micro-ondas esquenta a comida sem fogo? 🔥 Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #microondas #casa
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 15/11/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+Como o micro-ondas esquenta a comida: a água girando por dentro. Uma onda invisível esquenta a sua comida em dois minutos. Como isso é possível? Entre no micro-ondas e veja o que acontece lá dentro: transformador, magnetron, guia de onda, câmara, prato giratório e as moléculas de água girando. #comofunciona #pordentro #animacao3d #microondas
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com o título  |  Remix: "Apenas o uso do áudio original"
+- Programar: 15/11/2026 às 21:00 (America/Sao_Paulo)
+
+== 6. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+Uma onda invisível esquenta a sua comida em dois minutos, e quem faz o trabalho é a água que está dentro dela
+Tudo começa numa peça do tamanho de um punho: o magnetron
+Antes, um transformador eleva a tensão da tomada para milhares de volts
+Com essa tensão, um filamento quente no centro solta elétrons
+Um ímã obriga esses elétrons a girar em espiral, passando rente a pequenas cavidades
+Cada cavidade vibra como o ar num apito, só que com eletricidade
+O resultado é uma onda de rádio que oscila 2,45 bilhões de vezes por segundo
+Um guia de onda, um canal de metal, leva essa onda até a câmara
+Lá dentro, as paredes de metal refletem a onda, que fica quicando por todo lado
+A porta tem uma telinha com furos menores que a onda: ela não passa, mas a luz passa
+Agora, a comida: a molécula de água tem um lado positivo e um lado negativo
+A onda inverte o campo elétrico bilhões de vezes por segundo, e a molécula tenta acompanhar, girando sem parar
+Ela esbarra nas vizinhas, e esse atrito vira calor
+A onda entra só alguns centímetros, e o miolo esquenta por condução
+Quicando, a onda forma pontos fortes e fracos, e por isso o prato gira para passar por todos
+O gelo esquenta devagar, porque as moléculas estão presas e não conseguem girar
+Um garfo de metal reflete a onda e acumula carga nas pontas, e aí saem faíscas
+Então: uma onda invisível, moléculas de água girando, e a comida esquenta por atrito

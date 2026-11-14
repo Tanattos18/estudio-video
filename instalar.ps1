@@ -39,7 +39,7 @@ Passo '2. Repositório do canal (Akylla + Lumi) em canal\'
 if (-not (Test-Path (Join-Path $raiz 'canal\.git'))) { git clone https://github.com/Tanattos18/tik-tok_videos canal } else { git -C canal pull --ff-only }
 
 Passo '3. Pacotes de vídeo (npm install) - leva alguns minutos'
-$pastas = @('canal', 'canal\lumi', 'estudio') + (Get-ChildItem remotion -Directory | ForEach-Object { "remotion\$($_.Name)" })
+$pastas = @('canal', 'canais\lumi', 'estudio') + (Get-ChildItem remotion -Directory | ForEach-Object { "remotion\$($_.Name)" })
 foreach ($d in $pastas) {
   if ((Test-Path "$d\package.json") -and -not (Test-Path "$d\node_modules")) { Write-Host "   $d"; Push-Location $d; npm install --no-fund --no-audit --loglevel=error; Pop-Location }
 }
@@ -52,7 +52,7 @@ foreach ($p in @(@{ d = 'voz'; r = 'requisitos-voz.txt' }, @{ d = 'legendas'; r 
   & "$venv\Scripts\python.exe" -m pip install -q -r (Join-Path $raiz $p.r)
 }
 $hf = 'https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR'
-foreach ($v in 'faber', 'cadu', 'jeff') { foreach ($ext in '.onnx', '.onnx.json') { Baixar "$hf/$v/medium/pt_BR-$v-medium$ext" (Join-Path $raiz "voz\vozes\pt_BR-$v-medium$ext") } }
+foreach ($v in 'faber', 'cadu', 'jeff') { foreach ($ext in '.onnx', '.onnx.json') { Baixar "$hf/$v/medium/pt_BR-$v-medium$ext" (Join-Path $raiz "programas\voz\vozes\pt_BR-$v-medium$ext") } }
 
 Passo '5. Claude Code (o .bat usa para produzir os vídeos)'
 if (-not (Tem 'claude')) { npm install -g @anthropic-ai/claude-code; Recarregar }
@@ -61,13 +61,13 @@ if ($Musica) {
   Passo '6. ACE-Step (músicas da Lumi): programas já compilados + modelos (~3,4 GB)'
   $ace = Join-Path $ferr 'acestep'
   New-Item -ItemType Directory -Force "$ace\build", "$ace\models" | Out-Null
-  Copy-Item (Join-Path $raiz 'ferramentas\acestep-build\*') "$ace\build" -Force
+  Copy-Item (Join-Path $raiz 'programas\acestep-build\*') "$ace\build" -Force
   # Os programas precisam do runtime do Visual C++ (grátis); se não abrirem, instala
   & "$ace\build\ace-synth.exe" --help *> $null
   if ($LASTEXITCODE -ne 0 -and $LASTEXITCODE -ne 1) { winget install -e --id Microsoft.VCRedist.2015+.x64 --silent --accept-source-agreements --accept-package-agreements }
   $gguf = 'https://huggingface.co/Serveurperso/ACE-Step-1.5-GGUF/resolve/main'
   foreach ($m in 'acestep-v15-turbo-Q8_0.gguf', 'Qwen3-Embedding-0.6B-Q8_0.gguf', 'vae-BF16.gguf') { Baixar "$gguf/$m" "$ace\models\$m" }
-  Write-Host ("   ace-synth.exe: {0}" -f $(if (Test-Path "$ace\build\ace-synth.exe") { 'ok' } else { 'FALHOU: veja canal\lumi\PROCESSO.md' }))
+  Write-Host ("   ace-synth.exe: {0}" -f $(if (Test-Path "$ace\build\ace-synth.exe") { 'ok' } else { 'FALHOU: veja canais\lumi\PROCESSO.md' }))
 }
 
 if ($Tudo) {
