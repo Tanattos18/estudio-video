@@ -1,0 +1,94 @@
+################################################################################
+  TAMANHO DE TUDO (teste no AKYLLA STUDIO)  |  CARRO ATÉ A LUA
+  Postar em: segunda-feira 16/11/2026 às 18h (Brasília), mesmo horário nas 3 redes
+  Canal: Akylla Studio (YouTube, TikTok @akylla.studio e Página do Facebook)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\tamanho\carro-ate-a-lua.mp4
+Duração ......: 0min49 (48,7 s)  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 8,3 MB
+Volume .......: -14,0 LUFS (medido), pico -1,5 dBTP
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA E TESTE =============================================================
+Tema .........: Quanto tempo um carro a 100 km/h levaria para chegar à Lua?
+Tipo .........: distância
+Nº na fila ...: 1  |  Vídeo de teste nº 2
+Gancho (1º s) : Carro a 100 km/h até a Lua?
+Degraus ......: 2.400 km por dia; uma volta na Terra = mais de 16 dias; 1 mês, 2 meses, 100 dias e 120 dias de estrada (marcos no caminho)
+Revelação ....: 160 dias (mais de 5 meses sem parar) e a estrada vista inteira, dividida em quase 10 voltas ao redor da Terra
+Loop .........: "E se a estrada fosse até o Sol?"
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Distância média Terra-Lua: 384.400 km | fonte 1: NASA Space Place (spaceplace.nasa.gov) e Moon Fact Sheet da NASA (nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html) | fonte 2: Royal Museums Greenwich (rmg.co.uk/stories/topics/how-far-away-moon) e Space.com (perigeu 363.300 km, apogeu 405.500 km)
+Circunferência da Terra no Equador: 40.075 km | fonte 1: NASA Solar System Exploration, Earth Facts and Figures | fonte 2: Space.com "How big is Earth?" (40.075 km; WGS 84: 40.075,017 km)
+Contas .......: 384.400 km / 100 km/h = 3.844 h; 3.844 / 24 = 160,2 dias (mais de 5 meses). 100 km/h x 24 h = 2.400 km por dia. 40.075 / 2.400 = 16,7 dias por volta na Terra ("mais de dezesseis dias"). 384.400 / 40.075 = 9,6 voltas ("quase dez"). Marcos: 30 dias = 72.000 km; 60 = 144.000 km; 100 = 240.000 km; 120 = 288.000 km.
+Ressalvas ....: distância média ("em média": a órbita vai de 363.300 a 405.500 km); a estrada é só na imaginação (não existe estrada no espaço; o vídeo diz isso); no desenho a estrada vai da superfície da Terra à da Lua em escala real.
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Quanto tempo um carro levaria para chegar à Lua?
+
+DESCRIÇÃO:
+Quanto tempo um carro a 100 km/h levaria para chegar à Lua?
+Numa estrada reta imaginária, sem parar nem para dormir, a viagem passa de 5 meses. Dá para acreditar?
+
+Sons: todos sintetizados (sem sons de terceiros). Música: trilha instrumental gerada localmente com ACE-Step. Animação própria.
+Fontes: NASA (distância média Terra-Lua, 384.400 km; circunferência da Terra, 40.075 km); Royal Museums Greenwich; Space.com
+
+#escala #comparacao #curiosidades #animacao3d #lua #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+carro até a lua, quanto tempo até a lua, distância da terra à lua, lua, 100 km por hora, curiosidades, curiosidades do espaço, escala, comparação, animação 3d, espaço, terra, viagem à lua, akylla studio
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 16/11/2026 às 18:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual coisa gigante você quer ver comparada no próximo vídeo? Pode ser o Sol!
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Quanto tempo um carro a 100 km/h levaria para chegar à Lua? 🚗🌙
+#escala #comparacao #curiosidades #lua
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 16/11/2026 às 18:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+Quanto tempo um carro levaria para chegar à Lua? A 100 km/h, sem parar, numa estrada reta imaginária, são mais de 5 meses. Fontes: NASA; Royal Museums Greenwich; Space.com #escala #comparacao #curiosidades
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com a pergunta  |  Remix: "Apenas o uso do áudio original"
+- Programar: 16/11/2026 às 18:00 (America/Sao_Paulo)
+
+== 7. CHECKLIST E MEDIÇÃO DO TESTE =============================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
+
+== 8. NARRAÇÃO COMPLETA (para conferência) =====================================
+Quanto tempo um carro levaria para chegar à Lua
+Isso mesmo: numa estrada reta, a cem por hora
+A Lua fica a trezentos e oitenta e quatro mil quilômetros, em média
+Um carro a cem por hora anda duas mil e quatrocentos quilômetros por dia
+Sem parar, nem para dormir
+Uma volta inteira na Terra já leva mais de dezesseis dias
+Passa um mês, e o carro ainda nem saiu de perto
+Dois meses, e a Lua segue pequena
+Cem dias, e ainda falta um bocado
+Cento e vinte dias, quase lá
+Cento e sessenta dias, e a estrada termina na Lua
+Mais de cinco meses de viagem sem parar
+Quase dez voltas ao redor da Terra, em linha reta
+Isso só na imaginação, claro, não existe estrada no espaço
+E se a estrada fosse até o Sol
