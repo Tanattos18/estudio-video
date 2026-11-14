@@ -48,7 +48,7 @@ A pasta do estúdio foi reorganizada em 14/11/2026. Leia antes de tudo:
 | Efeitos 2D prontos (partículas, polaroid, granulado, texto animado) | `projetos-avulsos/remotion/ad-olinda-familia/src/efeitos.tsx` |
 | Voz natural | `programas/voz/falar_natural.py` (Antônio, `--velocidade +8%`, sem ponto final nas linhas; gera `transcript.json`) |
 | Sons reais CC0 | skill `sons-openverse` (`canais/scripts/sons_openverse.py`), créditos em `canais/sons/biblioteca/creditos.json` |
-| Trilha instrumental local | ACE-Step em `%LOCALAPPDATA%\estudio-video\acestep` (exemplo de uso: `projetos-avulsos/remotion/historia-mentira/sons/trilha.py`) |
+| Trilha instrumental local | ACE-Step em `C:\estudio-video\acestep` (exemplo de uso: `projetos-avulsos/remotion/historia-mentira/sons/trilha.py`) |
 | Painel de vídeos | `programas/painel/dados.json` (ou `programas/painel/registrar.mjs`) |
 | Saída | MP4 e `.txt` de postagem em `videos-prontos/akylla/` (modelo do `.txt`: `canais/producao/modelo-postagem-akylla.txt`) |
 

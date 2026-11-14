@@ -1,2 +1,2 @@
 Programas do acestep.cpp (https://github.com/ServeurpersoCom/acestep.cpp, commit 07abf07, licença MIT)
-compilados nesta máquina para CPU (Windows x64). O instalar.ps1 -Musica copia para %LOCALAPPDATA%\estudio-video\acestep\build.
+compilados nesta máquina para CPU (Windows x64). O instalar.ps1 -Musica copia para C:\estudio-video\acestep\build.

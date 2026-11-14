@@ -1,7 +1,7 @@
 """Narração com voz clonada (XTTS-v2, local). Usar SÓ com autorização da pessoa dona da voz.
 
 Uso (ambiente próprio, fora do OneDrive por causa do "Ç" no caminho):
-    %LOCALAPPDATA%/estudio-video/voz-clone-venv/Scripts/python voz-clone/clonar.py \
+    C:/estudio-video/voz-clone-venv/Scripts/python voz-clone/clonar.py \
         roteiro.txt saida.wav --ref voz-clone/referencias/giorge_a.wav voz-clone/referencias/giorge_b.wav
 
 - Cada linha do roteiro é gerada separadamente e unida com --pausa segundos de silêncio.

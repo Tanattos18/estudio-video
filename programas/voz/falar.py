@@ -5,7 +5,7 @@ Uso:
 
 O espeak-ng (usado pelo Piper para pronúncia) não abre caminhos com acentos,
 como o "Ç" do OneDrive. Por isso os dados dele são copiados uma vez para uma
-pasta só com ASCII em %LOCALAPPDATA%.
+pasta só com ASCII em C:/estudio-video.
 """
 
 import argparse
@@ -19,7 +19,7 @@ from piper import PiperVoice, SynthesisConfig
 
 AQUI = Path(__file__).resolve().parent
 VOZES = AQUI / "vozes"
-ESPEAK_ASCII = Path(os.environ.get("LOCALAPPDATA", "C:/")) / "estudio-video" / "espeak-ng-data"
+ESPEAK_ASCII = Path(r"C:\estudio-video") / "espeak-ng-data"
 
 
 def preparar_espeak() -> Path:

@@ -32,7 +32,7 @@ comercial) aceita pelo usuário em 04/11/2026: não usar a voz clonada em anúnc
 | Cena de legendas | `python -I programas/legendas/gerar_html.py assets/transcript.json compositions/legendas.html --roteiro ROTEIRO.txt --offset <data-start do audio> --duracao <duração do vídeo>` |
 | **Voz natural (padrão)** | `programas/voz/.venv/Scripts/python programas/voz/falar_natural.py NARRACAO.txt assets/narracao.wav --voz antonio\|francisca\|thalita --velocidade +8%` (gera também `assets/transcript.json`; sem pontos finais nas linhas) |
 | **Personagem em imagem → marionete** | `programas/voz/.venv/Scripts/python programas/voz/recortar.py ficha.png pasta nome=x0,y0,x1,y1 ...` e depois `python -I programas/voz/marionete.py poses.json assets/narracao.wav compositions/boneco.html --offset <audio> --duracao <video>` |
-| Voz clonada (só com autorização) | `COQUI_TOS_AGREED=1 %LOCALAPPDATA%/estudio-video/voz-clone-venv/Scripts/python.exe programas/voz-clone/clonar.py NARRACAO.txt SAIDA.wav --ref programas/voz-clone/referencias/giorge_*.wav` |
+| Voz clonada (só com autorização) | `COQUI_TOS_AGREED=1 C:/estudio-video/voz-clone-venv/Scripts/python.exe programas/voz-clone/clonar.py NARRACAO.txt SAIDA.wav --ref programas/voz-clone/referencias/giorge_*.wav` |
 | Boca do boneco | `python -I programas/voz/boca.py NARRACAO.wav compositions/boneco.html --offset <data-start do audio>` |
 | Novo vídeo | `cd projetos-avulsos/hyperframes && npx --prefix ../../programas/hyperframes hyperframes init NOME --example blank --resolution portrait --skip-skills --skip-transcribe --non-interactive` |
 | Verificar | `cd projetos-avulsos/hyperframes/NOME && npx --prefix ../../../programas/hyperframes hyperframes check --json` |
@@ -54,7 +54,7 @@ O usuário autorizou rodar o LivePortrait (código do GitHub KwaiVGI) em 04/11/2
 1. Origem: personagem até a cintura, ampliado 2x, sobre verde `#00B140` (PNG). Ex.: `lp-trabalho/origem.png`.
 2. Guia: trechos do vídeo da pessoa (com áudio) juntos com `ffmpeg trim/concat`, 25 fps.
 3. Animar (CPU ≈ 10 s por quadro → 11 s de vídeo ≈ 45 min; rodar em segundo plano):
-   `cd %LOCALAPPDATA%/estudio-video/liveportrait && PYTHONUTF8=1 ../lp-venv/Scripts/python.exe inference.py
+   `cd C:/estudio-video/liveportrait && PYTHONUTF8=1 ../lp-venv/Scripts/python.exe inference.py
    -s origem.png -d guia.mp4 -o saida --flag_force_cpu --no-flag_use_half_precision --flag_crop_driving_video`
    (sem PYTHONUTF8=1 ele quebra no fim tentando imprimir um emoji.)
 4. Tirar o verde e segurar o último quadro: `ffmpeg -i saida.mp4 -vf "tpad=stop_mode=clone:stop_duration=N,
@@ -96,7 +96,7 @@ conferência: `npx remotion still <Id> q.png --frame=N`. Grátis para pessoa fí
 ## Canal infantil Lumi Bloquinhos
 
 `canais/lumi`: Lumi (ep. 1), o sapinho Bubu (ep. 2) e a tartaruga Tuca (ep. 3) em mundo de blocos, 16:9, original (nada do Minecraft: nome, personagens ou texturas). Composições `Lumi`, `LumiBubu`, `LumiTuca`, `CapaEp1`, `CapaEp2`, `CapaEp3`, `Banner`, `Logo`, `LogoNome`. Não publicar sem pedido do usuário. O time cresce um personagem por episódio.
-- Canto: ACE-Step 1.5 (acestep.cpp), autorizado pelo usuário em 07/11/2026 e compilado em `%LOCALAPPDATA%\estudio-video\acestep`. Músicas: `python -I audio/ace/musicas.py` (5 min cada na CPU, mesma descrição e semente para a voz não mudar); depois `programas/legendas/.venv/Scripts/python audio/ace/alinhar.py` e `programas/voz/.venv/Scripts/python audio/gerar.py [ep2]`. Nome difícil ajuda com acento na letra ("Búbu"). Não afinar voz falada: ele reprovou por distorção.
+- Canto: ACE-Step 1.5 (acestep.cpp), autorizado pelo usuário em 07/11/2026 e compilado em `C:\estudio-video\acestep`. Músicas: `python -I audio/ace/musicas.py` (5 min cada na CPU, mesma descrição e semente para a voz não mudar); depois `programas/legendas/.venv/Scripts/python audio/ace/alinhar.py` e `programas/voz/.venv/Scripts/python audio/gerar.py [ep2]`. Nome difícil ajuda com acento na letra ("Búbu"). Não afinar voz falada: ele reprovou por distorção.
 - `bash folha.sh NOME seg1 seg2 ...` (com `COMP=` e `REBUILD=1`) faz folha de contato. Render: uns 18 min por episódio.
 
 ## Concat (editor de vídeo local)
@@ -156,9 +156,14 @@ Sistema desse canal: pasta `canais/akylla/` (repositório privado próprio `cana
 
 ## Armadilhas conhecidas
 
+- **O app do Claude no Windows virtualiza o AppData** (app empacotado): o que as sessões gravam em `%LOCALAPPDATA%` vai,
+  sem aviso, para `AppData\Local\Packages\Claude_...\LocalCache\Local` e os `.bat` (fora do app) não enxergam. Por isso as
+  ferramentas (ACE-Step, LivePortrait, venvs extras, espeak) ficam em **`C:\estudio-video`** desde 14/11/2026. Nunca
+  instale ferramenta do estúdio em `%LOCALAPPDATA%` ou `%APPDATA%`.
+
 - O caminho tem "Ç" (OneDrive). O espeak-ng do Piper não abre caminhos com acentos; `falar.py`
-  copia os dados dele para `%LOCALAPPDATA%\estudio-video\`. Não chame `python -m piper` direto.
-- Clonador de voz: venv Python 3.12 em `%LOCALAPPDATA%\estudio-video\voz-clone-venv` (torch fixo em 2.8:
+  copia os dados dele para `C:\estudio-video\`. Não chame `python -m piper` direto.
+- Clonador de voz: venv Python 3.12 em `C:\estudio-video\voz-clone-venv` (torch fixo em 2.8:
   o 2.9 exige torchcodec, que precisa do FFmpeg "shared" no Windows; `six` instalado à parte).
 - Boneco do Pr. Giorge: `projetos-avulsos/hyperframes/culto-quarta-pastor/compositions/boneco.html` (SVG com ids para animar).
 - Whisper com `--roteiro` como dica pode entrar em loop repetindo frases: transcreva sem dica e

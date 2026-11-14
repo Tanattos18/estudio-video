@@ -14,7 +14,7 @@ $ErrorActionPreference = 'Stop'
 $raiz = $PSScriptRoot
 Set-Location $raiz
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
-$ferr = Join-Path $env:LOCALAPPDATA 'estudio-video'
+$ferr = 'C:\estudio-video'   # fora do AppData (o app do Claude virtualiza o AppData) e sem acento
 if ($Tudo) { $Musica = $true }
 function Passo($t) { Write-Host "`n== $t" -ForegroundColor Cyan }
 
