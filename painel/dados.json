@@ -57,6 +57,18 @@
  ],
  "videos": [
   {
+   "id": "microchip",
+   "empresa": "pessoal",
+   "titulo": "Como um chip de computador é fabricado",
+   "etapa": "revisao",
+   "ferramenta": "Remotion (3D com Three.js)",
+   "voz": "Antônio",
+   "roteiro": "videos/microchip/roteiro.txt",
+   "notas": "1min26, -14,3 LUFS. Postar domingo 15/11/2026 13h; texto em canal/renders/microchip.txt",
+   "atualizado": "2026-11-14",
+   "arquivos": []
+  },
+  {
    "id": "diferencial",
    "empresa": "pessoal",
    "titulo": "Por que as rodas giram diferente na curva",
