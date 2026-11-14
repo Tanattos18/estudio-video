@@ -49,7 +49,7 @@ foreach ($velha in 'renders', 'canais\renders', 'voz', 'legendas', 'voz-clone', 
     [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteDirectory((Resolve-Path $velha).Path, 'OnlyErrorDialogs', 'SendToRecycleBin')
   }
 }
-New-Item -ItemType Directory -Force $ferr, 'videos-prontos\akylla', 'videos-prontos\lumi', 'videos-prontos\outros', 'logs' | Out-Null
+New-Item -ItemType Directory -Force $ferr, 'videos-prontos\akylla', 'videos-prontos\lumi', 'videos-prontos\tamanho', 'videos-prontos\outros', 'logs' | Out-Null
 function Tem($c) { [bool](Get-Command $c -ErrorAction SilentlyContinue) }
 function Recarregar { $env:Path = [Environment]::GetEnvironmentVariable('Path', 'Machine') + ';' + [Environment]::GetEnvironmentVariable('Path', 'User') }
 function Baixar($url, $destino) {
@@ -83,9 +83,13 @@ Mover 'canais\node_modules' 'canais\akylla\node_modules'
 
 Passo '3. Pacotes de vídeo (npm install) - leva alguns minutos'
 $pastas = @('canais\akylla', 'canais\lumi', 'programas\hyperframes') + (Get-ChildItem projetos-avulsos\remotion -Directory | ForEach-Object { "projetos-avulsos\remotion\$($_.Name)" })
+# Tamanho de Tudo usa os pacotes do Akylla por um atalho (junção): um React só e as peças 3D de canais\akylla\base
+$pastas = $pastas | Where-Object { $_ -ne 'canais\tamanho' }
 foreach ($d in $pastas) {
   if ((Test-Path "$d\package.json") -and -not (Test-Path "$d\node_modules")) { Write-Host "   $d"; Push-Location $d; npm install --no-fund --no-audit --loglevel=error; Pop-Location }
 }
+
+if ((Test-Path 'canais\akylla\node_modules') -and (Test-Path 'canais\tamanho') -and -not (Test-Path 'canais\tamanho\node_modules')) { cmd /c mklink /J "canais\tamanho\node_modules" "canais\akylla\node_modules" | Out-Null; Write-Host '   canais\tamanho: atalho para os pacotes do Akylla' }
 
 Passo '4. Python: vozes (Edge e Piper) e legendas (Whisper)'
 # Os pacotes fixados (onnxruntime, av, ctranslate2, numpy) têm wheel do Python 3.12 ao 3.14;
@@ -155,4 +159,4 @@ if ($Tudo) {
 Passo 'Falta fazer à mão (uma vez)'
 Write-Host '- Login do Claude Code: rode  claude  , digite /login e escolha "Claude account with subscription" (não a "Console account").'
 if (-not $Musica) { Write-Host '- Músicas novas da Lumi: rode  .\instalar.ps1 -Musica  (sem isso, os episódios reaproveitam músicas já feitas).' }
-Write-Host "`nPronto. Rode 'Verificar estudio.bat' e depois use 'Fazer video Akylla.bat' e 'Fazer video Lumi.bat'. Guia: README.md" -ForegroundColor Green
+Write-Host "`nPronto. Rode 'Verificar estudio.bat' e depois use os 'Fazer video ... .bat'. Guia: README.md" -ForegroundColor Green

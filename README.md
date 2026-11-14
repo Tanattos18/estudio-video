@@ -6,6 +6,7 @@ Produz hoje dois canais automaticamente, um vídeo por vez:
 | Canal | O que é | Formato |
 | --- | --- | --- |
 | **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 60 a 90 s, YouTube Shorts + TikTok + Reels do Facebook |
+| **Tamanho de Tudo** (teste) | comparação de escala com números exagerados ("quantos carros pesam um avião?"). Em teste: 3 vídeos postados no Akylla; se for bem, vira canal próprio | 9:16, 45 a 75 s, no Akylla Studio por enquanto |
 | **Lumi Bloquinhos** | canal infantil (3 a 6 anos): a turma Lumi, Eloá e Miguel num mundo de blocos, com música e "Lumi ensina" (inglês) | 16:9, episódios de 6 a 8 min, YouTube |
 
 Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `projetos-avulsos\`.
@@ -20,6 +21,7 @@ Na pasta do estúdio, dê dois cliques em:
 | --- | --- |
 | **`Fazer video Akylla.bat`** | o próximo tema da fila do Akylla |
 | **`Fazer video Lumi.bat`** | o próximo episódio da Lumi |
+| **`Fazer video Tamanho.bat`** | o próximo vídeo do Tamanho de Tudo (no teste, no máximo 3: `limite_teste` em `canais\producao\config.json`) |
 | **`Verificar estudio.bat`** | confere se tudo está instalado (não gasta o plano). Use depois de instalar ou se algo falhar |
 | **`Abrir painel.bat`** | painel com todos os vídeos (http://127.0.0.1:4173) |
 
@@ -37,6 +39,7 @@ Quando termina, a pasta dos vídeos abre sozinha.
 | --- | --- |
 | Akylla | `videos-prontos\akylla\TEMA.mp4` e `TEMA.txt` |
 | Lumi | `videos-prontos\lumi\lumi-epNN-nome.mp4`, `.txt` e `capa-epNN.jpg` |
+| Tamanho de Tudo | `videos-prontos\tamanho\TEMA.mp4` e `TEMA.txt` (com as fontes de cada número) |
 
 Leva de 30 min a 2 h por vídeo, com o computador ligado. Os logs ficam em `logs\`.
 
@@ -65,7 +68,7 @@ ou já tem outra janela produzindo.
 | `regras-comuns.md` | regras para economizar o limite e o mapa das pastas para o Claude |
 | `pedido-akylla.md`, `pedido-lumi.md` | o pedido que vai para o Claude em cada vídeo |
 | `modelo-postagem-akylla.txt`, `modelo-postagem-lumi.txt` | o formato do `.txt` de postagem |
-| `canais\akylla\POLITICAS.md`, `canais\lumi\POLITICAS.md` | as regras de cada canal (nicho, visual, voz, música) |
+| `canais\akylla\POLITICAS.md`, `canais\lumi\POLITICAS.md`, `canais\tamanho\POLITICAS.md` | as regras de cada canal (nicho, visual, voz, música) |
 
 ---
 
@@ -102,13 +105,14 @@ Vide_Macker\
   instalar.ps1, README.md, CLAUDE.md (instruções para o Claude)
   canais\            repositório próprio (tik-tok_videos)
     akylla\          projeto do Akylla: videos\TEMA, base, modelo, temas\temas.json, marca, POLITICAS, PROCESSO
+    tamanho\         Tamanho de Tudo: temas (100), trilhas, POLITICAS, PROCESSO, README (teste e plano do canal próprio)
     lumi\            projeto da Lumi: src\epN, audio\epN, audio\ace (músicas), personagens, POLITICAS, PROCESSO
     producao\        o que os .bat leem (config, regras, pedidos, modelos do .txt)
     scripts\         fila de temas, políticas, sons da Openverse, ajudas de postagem
     sons\            biblioteca de sons CC0 (créditos em creditos.json)
     fazer-video.ps1  o motor dos .bat
   videos-prontos\    MP4 + .txt de postagem + capas
-    akylla\  lumi\  outros\ (Akylla Shop, igreja, demos)
+    akylla\  lumi\  tamanho\  outros\ (Akylla Shop, igreja, demos)
   programas\         voz, legendas, voz-clone, painel, hyperframes, acestep-build, bat (motor dos atalhos)
   projetos-avulsos\  remotion\ (campanhas, igreja, demos), hyperframes\, edicao\ (Concat)
   recursos\          assets (músicas, imagens), temas (paletas), prompts

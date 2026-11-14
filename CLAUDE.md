@@ -119,9 +119,18 @@ Desde 14/11/2026 os atalhos chamam `programas/bat/produzir.bat` (menu: 1-10, V =
 `Verificar estudio.bat`. O motor confere os programas antes de gastar o plano (`-SoVerificar`), trava produção dupla
 por canal (`logs/producao-CANAL.trava`), só repete quando o limite do plano acaba e mantém o tema de episódio já começado.
 
+## Tamanho de Tudo (formato em teste, 14/11/2026)
+
+`canais/tamanho`: comparação de escala com números exagerados, 9:16, 45-75 s. Teste de 3 vídeos postados no Akylla
+(`limite_teste` em `canais/producao/config.json`); se for bem, vira canal próprio (`canais/tamanho/README.md`).
+`Fazer video Tamanho.bat`; fila de 100 temas (`node scripts/fila.mjs --tamanho ...`), políticas (`politicas.mjs --tamanho`).
+Números com duas fontes antes do roteiro; tema sem graça vira `descartado`. Música de fundo sutil obrigatória (`trilhas/`),
+legendas animadas profissionais palavra a palavra e arte refinada (pedidos do usuário). `node_modules` é junção para o do
+Akylla (um React só); as peças 3D vêm de `../akylla/base`. Divide os horários de postagem com o Akylla.
+
 ## Mapa das pastas (reorganizado em 14/11/2026)
 
-`canais/` (repo tik-tok_videos: `akylla/`, `lumi/`, `producao/`, `scripts/`, `sons/`), `videos-prontos/` (`akylla/`, `lumi/`,
+`canais/` (repo tik-tok_videos: `akylla/`, `lumi/`, `tamanho/`, `producao/`, `scripts/`, `sons/`), `videos-prontos/` (`akylla/`, `lumi/`, `tamanho/`,
 `outros/`: MP4 + .txt + capas), `programas/` (voz, legendas, voz-clone, painel, hyperframes, acestep-build, bat),
 `projetos-avulsos/` (remotion, hyperframes, edicao), `recursos/` (assets, temas, prompts), `logs/`.
 Comandos antigos com `canal/`, `renders/`, `voz/`, `remotion/` na raiz: troque pelos caminhos acima.

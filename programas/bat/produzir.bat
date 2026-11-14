@@ -41,6 +41,7 @@ if "%RC%"=="0" echo  Terminou. A pasta videos-prontos\%CANAL% foi aberta.
 if "%RC%"=="1" echo  Parou sem terminar o video. O motivo esta acima e no log da pasta logs\.
 if "%RC%"=="2" echo  Falta instalar algo (lista acima). Rode instalar.ps1 e tente de novo.
 if "%RC%"=="3" echo  Ja tem outra janela produzindo este canal. Espere ela acabar.
+if "%RC%"=="4" echo  Nada para fazer agora (motivo acima: fila vazia ou limite do teste atingido).
 :fim
 echo.
 pause
