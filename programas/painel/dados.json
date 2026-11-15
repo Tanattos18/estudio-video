@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep13",
+      "empresa": "pessoal",
+      "titulo": "A Torre da Montanha Colorida! | Lumi Bloquinhos | EP 13",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep13/historia.py",
+      "notas": "EP 13 (aventura em família), 8 min 5 s, -14 LUFS, sem Shorts. Postar domingo 15/11/2026 às 14:00 pelo .txt ao lado do MP4.",
+      "atualizado": "2026-11-15",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep13-torre-montanha-colorida.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep13-torre-montanha-colorida.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep13.jpg"
+        }
+      ]
+    },
+    {
       "id": "carro-eletrico",
       "empresa": "pessoal",
       "titulo": "Como funciona um carro elétrico por dentro",

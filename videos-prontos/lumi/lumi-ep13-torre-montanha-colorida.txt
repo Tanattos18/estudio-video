@@ -1,0 +1,72 @@
+################################################################################
+  LUMI BLOQUINHOS  |  EP 13: A Torre da Montanha Colorida
+  Postar em: domingo 15/11/2026 às 14:00 (horários do canal: 06h, 10h, 14h ou 18h)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\lumi\lumi-ep13-torre-montanha-colorida.mp4
+Duração ......: 8 min 5 s  |  Formato: 16:9, 1920x1080  |  Tamanho: 374 MB
+Volume .......: -14,0 LUFS (medido)
+Capa .........: videos-prontos\lumi\capa-ep13.jpg  (frase da capa: "AVENTURA!")
+Shorts .......: nenhum (só o episódio longo)
+
+== 2. EPISÓDIO =================================================================
+Pilar do dia .: domingo: aventura em família
+Tema .........: A turma constrói uma torre de explorador para ver a Montanha Colorida e pendurar 5 bandeirinhas lá no alto.
+Resumo .......: Hoje é dia de aventura em família e a turma quer ver a Montanha Colorida, que está bem longe. Eles
+precisam de uma torre e de bandeirinhas, e a Tuca já vem chegando devagarinho pela trilha. Cada um tenta sozinho: a
+Lumi, apressada, pega as cinco bandeirinhas e o vento leva tudo para a árvore; a Eloá empilha a torre mais alta do
+mundo, que balança e cai; o Miguel faz uma torre firme de três andares, mas cinzenta, e tem vergonha de gritar
+"Conseguimos!". Juntos, o Miguel monta uma escadinha, a Lumi pega as bandeirinhas, a Eloá pinta a torre de rosa,
+amarelo e azul, e os três gritam "Conseguimos!" quando a Tuca chega.
+Aprendizado ..: Cores (vermelho, amarelo, verde, azul e rosa), contar de 1 a 5, o inglês do episódio
+(Flag, Tower, Adventure) e que, quando cada amigo ajuda do seu jeito, tudo fica mais bonito.
+Música .......: "É Aventura!" (120 BPM, letra original, voz gerada por IA no ACE-Step)
+Lumi ensina ..: Flag = bandeira; Tower = torre; Adventure = aventura
+
+== 3. YOUTUBE ==================================================================
+TÍTULO (até 100 caracteres):
+A Torre da Montanha Colorida! | Lumi Bloquinhos | EP 13
+
+DESCRIÇÃO:
+Hoje é dia de aventura em família! A turma quer ver a Montanha Colorida lá de cima de uma torre, mas as bandeirinhas voaram pra árvore, a torre da Eloá caiu e a do Miguel ficou cinza. Será que, juntos, eles conseguem antes de a Tuca chegar? 🏔️🚩
+
+Para cantar e dançar tem a música nova "É Aventura!", e a turma ainda ensina as cores, a contagem de 1 a 5 e o inglês do episódio.
+
+Lumi ensina (palavras em inglês do episódio):
+Flag = bandeira
+Tower = torre
+Adventure = aventura
+
+00:00 Música: É Aventura!
+01:25 Dia de aventura em família!
+02:22 Cada um faz uma parte
+04:14 Juntos é que é
+06:21 Música: É Aventura! (dança)
+07:46 Tchau, turminha!
+
+Lumi Bloquinhos: historinhas e músicas da turma da Lumi, da Eloá e do Miguel num mundo de blocos, para crianças de 3 a 6 anos.
+Músicas originais geradas com IA (ACE-Step). Efeitos sonoros: gravações CC0 da Openverse (WannyManny, LiezelDippenaar, Sandermotions, Disarmenemyships e pan14).
+
+TAGS (14 tags, até 500 caracteres; apague antes as tags padrão do canal, senão passa do limite):
+lumi bloquinhos, desenho infantil, historinha infantil, música infantil, aventura infantil, aventura em família, torre de blocos, contar até 5, cores para crianças, inglês para crianças, amizade, desenho animado em português, turma da lumi, música para crianças
+
+CONFIGURAÇÃO (Detalhes > Mostrar mais):
+- Miniatura: enviar a capa (capa-ep13.jpg)
+- Público: SIM, é conteúdo para crianças  |  Sem promoção paga
+- Conteúdo alterado ou sintético: SIM (músicas geradas por IA)
+- Definição automática de conceitos: DESLIGADA
+- Idioma do vídeo: Português (Brasil)
+- Licença padrão  |  Remix: "Permitir remixagem somente do áudio"
+- Categoria: Filme e animação
+- Visibilidade: Programar 15/11/2026 às 14:00 (GMT-3); conferir a hora antes de clicar em Programar
+- Depois de programar: abrir a página de edição do vídeo e pôr "Idioma do título e da descrição" = Português (Brasil), Salvar
+- Comentários ficam desativados (normal em conteúdo para crianças)
+
+== 4. CHECKLIST DE POSTAGEM ====================================================
+[ ] Canal ativo no Chrome é o Lumi Bloquinhos
+[ ] Vídeo, título, descrição, capa e tags
+[ ] Para crianças / IA sim / conceitos desligados / remix só áudio / Filme e animação
+[ ] Programado e hora conferida              Link: ______________________
+[ ] Idioma do título ajustado na página de edição
+[ ] Depois de postar: avisar o Claude para mudar o painel para "publicado"
