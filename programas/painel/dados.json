@@ -906,6 +906,27 @@
           "caminho": "akylla/descarga-esgoto.mp4"
         }
       ]
+    },
+    {
+      "id": "predio-timelapse",
+      "empresa": "pessoal",
+      "titulo": "Como um prédio é construído (time-lapse 3D, modelo)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "sem narração (trilha ACE-Step + sons sintetizados)",
+      "roteiro": "projetos-avulsos/remotion/predio-timelapse/README.md",
+      "notas": "Modelo de time-lapse 9:16, 90 s em 9 etapas de 10 s, tudo local e grátis (15/11/2026). Serve de base para ponte, estádio, casa etc. Pronto: 1min30, 1080x1920, -14 LUFS.",
+      "atualizado": "2026-11-15",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "outros/predio-timelapse.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "outros/predio-timelapse.txt"
+        }
+      ]
     }
   ]
 }

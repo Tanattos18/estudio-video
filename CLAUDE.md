@@ -88,6 +88,9 @@ conferência: `npx remotion still <Id> q.png --frame=N`. Grátis para pessoa fí
   quando parado) e `abre` (boca aberta); `src/anima.ts` com `fala()` (boca sincronizada pelo `src/palavras.ts`, gerado do
   transcript), `pose()`/`valor()` (transição com mola), `estado()` (máquina de estados: parado, falando, surpreso, triste, feliz,
   assustado, comemorando, pensando), `arco()` e `cascata()`. Sem filtros SVG pesados: renderiza na CPU.
+- `projetos-avulsos/remotion/predio-timelapse`: **modelo de time-lapse de obra em 3D** (15/11/2026), prédio do zero ao pronto,
+  9:16, 90 s em 9 etapas de 10 s, sem narração (trilha ACE-Step + sons sintetizados). Alternativa local à IA de vídeo
+  (Veo/YouTube Create): mesma obra e mesma câmera em todas as etapas. Para ponte, casa etc., copie e troque só a obra (ver README).
 - Fotos grátis: Unsplash (`?license=free`, baixar `images.unsplash.com/photo-ID?w=1080&h=1920&fit=crop`);
   trilha: Pixabay Music (licença Pixabay). Registre autor/licença no código.
 - Dueto de vozes: linhas do roteiro começando com `[francisca]` / `[antonio]` no `falar_natural.py`.
