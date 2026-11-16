@@ -1,3 +1,88 @@
+################################################################################
+  TAMANHO DE TUDO (teste no AKYLLA STUDIO)  |  TERRA BOLA DE FUTEBOL x LUA
+  Postar em: terça-feira 17/11/2026 às 13h (Brasília), mesmo horário nas 3 redes
+  Canal: Akylla Studio (YouTube, TikTok @akylla.studio e Página do Facebook)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\tamanho\terra-bola-futebol-lua.mp4
+Duração ......: 0min45  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 13 MB
+Volume .......: -14,0 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA E TESTE =============================================================
+Tema .........: Se a Terra fosse uma bola de futebol, onde estaria a Lua?
+Tipo .........: e se
+Nº na fila ...: 4  |  Vídeo de teste nº 4 (o teste foi ampliado de 3 para 5 vídeos em 16/11/2026)
+Gancho (1º s) : Se a Terra fosse uma bola de futebol, onde estaria a Lua?
+Degraus ......: a Lua vira uma bola de tênis; um passo (ainda parece perto); três passos; seis passos; quase nove passos
+Revelação ....: 6,5 metros de distância: cabem 30 bolas de futebol enfileiradas entre a Terra e a Lua ("a Lua está a trinta Terras de distância")
+Loop .........: "E se fosse o Sol?"
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Distância média Terra-Lua: 384.400 km | fonte 1: NASA (science.nasa.gov/moon/facts) | fonte 2: NASA/NSSDC Moon Fact Sheet (nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html); Royal Museums Greenwich
+Diâmetro médio da Terra: 12.742 km | fonte 1: NASA/NSSDC Earth Fact Sheet (nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html) | fonte 2: NASA/NSSDC Moon Fact Sheet (comparação Terra 12.742 km e Lua 3.475 km)
+Diâmetro da Lua: 3.474,8 km | fonte 1: NASA/NSSDC Moon Fact Sheet | fonte 2: Space.com "How big is the moon?"
+Bola de futebol nº 5: circunferência 68 a 70 cm (diâmetro de cerca de 22 cm) | fonte 1: Regras do Jogo da IFAB/FIFA (Lei 2, A bola) | fonte 2: fabricantes (ex.: Decathlon/Kipsta, 68 a 70 cm)
+Bola de tênis: diâmetro 6,54 a 6,86 cm | fonte 1: ITF, Regras do Tênis (apêndice I) | fonte 2: fabricantes de bolas de tênis
+Contas .......: escala Terra 12.742 km = 22 cm. 384.400 / 12.742 = 30,2 diâmetros da Terra; 30,2 x 22 cm = 6,64 m ("seis metros e meio").
+                Passo médio de 75 cm: 6,64 / 0,75 = 8,9 passos ("quase nove passos").
+                Lua: 3.474,8 / 12.742 x 22 cm = 6,0 cm, perto de uma bola de tênis de 6,7 cm ("mais ou menos").
+                30,2 diâmetros centro a centro: "trinta bolas enfileiradas" e "trinta Terras de distância" (arredondado; entre as superfícies cabem cerca de 29).
+Ressalvas ....: distância média (a órbita vai de 363.300 a 405.500 km); a bola de tênis é um pouco maior que a Lua na mesma escala ("mais ou menos"); fontes da IFAB e da NASA (diâmetro da Terra) conferidas por citação, sem abrir a página original.
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Se a Terra fosse uma bola de futebol, onde estaria a Lua?
+
+DESCRIÇÃO:
+Se a Terra fosse uma bola de futebol, onde estaria a Lua?
+Colada na bola ou lá longe? A resposta surpreende quase todo mundo.
+
+Sons: todos sintetizados (sem sons de terceiros). Música: trilha instrumental "Espaço 1", gerada localmente com ACE-Step. Animação própria.
+Fontes: NASA (distância média Terra-Lua, 384.400 km; diâmetros da Terra e da Lua); NASA/NSSDC; Royal Museums Greenwich; Space.com; IFAB (bola de futebol); ITF (bola de tênis)
+
+#escala #comparacao #curiosidades #animacao3d #lua #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+terra bola de futebol, distância da terra à lua, lua, escala do sistema solar, curiosidades do espaço, curiosidades, escala, comparação, animação 3d, espaço, terra, bola de tênis, akylla studio
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 17/11/2026 às 13:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: E se fosse o Sol? Onde você acha que ele estaria nessa escala?
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Se a Terra fosse uma bola de futebol, onde estaria a Lua? ⚽🌙
+#escala #comparacao #curiosidades #lua
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 17/11/2026 às 13:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+Se a Terra fosse uma bola de futebol, onde estaria a Lua? Colada na bola ou lá longe? A resposta surpreende. Fontes: NASA; Royal Museums Greenwich; Space.com #escala #comparacao #curiosidades
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite, opção Criar reel)
+- Miniatura: a sugestão com a pergunta  |  Remix: "Apenas o uso do áudio original"
+- Programar: 17/11/2026 às 13:00 (America/Sao_Paulo)
+
+== 7. CHECKLIST E MEDIÇÃO DO TESTE =============================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
+
+== 8. NARRAÇÃO COMPLETA (para conferência) =====================================
 Se a Terra fosse uma bola de futebol, onde estaria a Lua
 Isso mesmo: a Terra inteira, do tamanho de uma bola de futebol
 E a Lua seria uma bola de tênis, mais ou menos
