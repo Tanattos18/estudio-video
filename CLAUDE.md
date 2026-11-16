@@ -98,6 +98,12 @@ conferência: `npx remotion still <Id> q.png --frame=N`. Grátis para pessoa fí
 
 ## Canal infantil Lumi Bloquinhos
 
+**Desde 16/11/2026 é um canal evangélico: série "Lumi na Bíblia"** (piloto EP 14 "O Mar se Abriu!", aprovado). A turma visita
+as histórias da Bíblia como turista (roupa temática) e só observa; fiel ao texto, Deus nunca com rosto; Bíblia + lanterna para entrar;
+quadro "Versículo da Lumi"; louvor original no ACE-Step; **sem legenda das falas**; capa com a turma inteira. Regras em
+`canais/lumi/POLITICAS.md`, técnica em `PROCESSO.md` seção 10, fila em `canais/lumi/temas/historias.json` (24 histórias).
+O `audio/gerar.py` corta a música no máximo 3,5 s depois da última palavra cantada.
+
 `canais/lumi`: Lumi (ep. 1), o sapinho Bubu (ep. 2) e a tartaruga Tuca (ep. 3) em mundo de blocos, 16:9, original (nada do Minecraft: nome, personagens ou texturas). Composições `Lumi`, `LumiBubu`, `LumiTuca`, `CapaEp1`, `CapaEp2`, `CapaEp3`, `Banner`, `Logo`, `LogoNome`. Não publicar sem pedido do usuário. O time cresce um personagem por episódio.
 - Canto: ACE-Step 1.5 (acestep.cpp), autorizado pelo usuário em 07/11/2026 e compilado em `C:\estudio-video\acestep`. Músicas: `python -I audio/ace/musicas.py` (5 min cada na CPU, mesma descrição e semente para a voz não mudar); depois `programas/legendas/.venv/Scripts/python audio/ace/alinhar.py` e `programas/voz/.venv/Scripts/python audio/gerar.py [ep2]`. Nome difícil ajuda com acento na letra ("Búbu"). Não afinar voz falada: ele reprovou por distorção.
 - `bash folha.sh NOME seg1 seg2 ...` (com `COMP=` e `REBUILD=1`) faz folha de contato. Render: uns 18 min por episódio.

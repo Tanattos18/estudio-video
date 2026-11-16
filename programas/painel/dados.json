@@ -927,6 +927,31 @@
           "caminho": "outros/predio-timelapse.txt"
         }
       ]
+    },
+    {
+      "id": "lumi-ep14",
+      "empresa": "pessoal",
+      "titulo": "Lumi EP 14: O Mar se Abriu! (piloto Lumi na Bíblia)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Edge (Thalita, Francisca, Antônio) + louvor no ACE-Step",
+      "roteiro": "canais/lumi/audio/ep14/historia.py",
+      "notas": "Piloto da série bíblica (Êxodo 14), 7min09, -14,9 LUFS, sem Shorts. Aguardando aprovação do formato antes de mudar as regras do canal.",
+      "atualizado": "2026-11-16",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep14-o-mar-se-abriu.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep14-o-mar-se-abriu.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep14.jpg"
+        }
+      ]
     }
   ]
 }
