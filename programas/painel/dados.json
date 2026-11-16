@@ -57,6 +57,18 @@
   ],
   "videos": [
     {
+      "id": "suspensao",
+      "empresa": "pessoal",
+      "titulo": "Como funciona a suspensão e o amortecedor",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "",
+      "notas": "Akylla 9:16, 1min08, -14,1 LUFS. Postar 17/11/2026 18h",
+      "atualizado": "2026-11-16",
+      "arquivos": []
+    },
+    {
       "id": "maquina-lavar",
       "empresa": "pessoal",
       "titulo": "Como funciona uma máquina de lavar por dentro",
