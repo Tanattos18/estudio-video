@@ -127,6 +127,10 @@ modelo `sonnet` (config em `canais/producao/config.json`); o usuário posta sozi
 Desde 14/11/2026 os atalhos chamam `programas/bat/produzir.bat` (menu: 1-10, V = ver próximo, C = conferir) e há
 `Verificar estudio.bat`. O motor confere os programas antes de gastar o plano (`-SoVerificar`), trava produção dupla
 por canal (`logs/producao-CANAL.trava`), só repete quando o limite do plano acaba e mantém o tema de episódio já começado.
+**Desde 16/11/2026 o git é a fonte da verdade** (o usuário apaga os MP4 já postados): o que já foi feito vem do status da fila
+(`pronto`/`agendado`/`publicado` em `temas.json`; Lumi: `feito` em `lumi/temas/historias.json`, via `scripts/historias.mjs`), nunca do MP4.
+No fim de cada vídeo o .bat marca o status e faz commit + push (só arquivos do canal, painel e `videos-prontos/CANAL`).
+Com 5 temas pendentes ou menos, ele pede ao Claude mais 25 (Lumi: histórias bíblicas) e envia ao git.
 
 ## Tamanho de Tudo (formato em teste, 14/11/2026)
 
