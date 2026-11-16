@@ -1,0 +1,98 @@
+################################################################################
+  TAMANHO DE TUDO (teste no AKYLLA STUDIO)  |  NAVIO x TANQUES DE CARRO
+  Postar em: terça-feira 17/11/2026 às 18h (Brasília), mesmo horário nas 3 redes
+  Canal: Akylla Studio (YouTube, TikTok @akylla.studio e Página do Facebook)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos	amanho
+avio-combustivel-dia.mp4
+Duração ......: 0min45  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 87 MB
+Volume .......: -14,2 LUFS (medido), pico -1,9 dB
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA E TESTE =============================================================
+Tema .........: Quanto combustível um navio gigante queima num dia?
+Tipo .........: volume/peso
+Nº na fila ...: 5  |  Vídeo de teste nº fora do teste
+Gancho (1º s) : Quanto combustível um navio gigante queima num dia?
+Degraus ......: 1 tanque de carro (50 L); 100 tanques; 1.000 tanques; 2.000 a 4.000 tanques
+Revelação ....: ≈ 4.000 tanques de carro em um dia: uma fila de carros do tamanho do próprio navio (400 m), visto de cima
+Loop .........: "E se fosse um mês inteiro?"
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Consumo do navio: 150 a 250 t/dia (usado 200) | fonte 1: SCDigest 2013 (150 t/dia, 18.000 TEU) https://www.scdigest.com/ontarget/13-09-12-1.php?cid=7401 ; gCaptain 2018 (250 t/dia, 20.000 TEU) https://gcaptain.com/cma-cgm-slashes-fuel-costs-new-flagship/ | fonte 2: MarineLink 2013 (164 t/dia) https://marinelink.com/news/container-economies358220 ; ShipUniverse 2026 https://www.shipuniverse.com/big-5-breakdown-size-fuel-burn-and-carrying-capacity/
+Densidade do óleo: ≈ 1 t/m³ (máx. 1.010 kg/m³) | fonte 1: Wikipedia, Heavy fuel oil (ISO 8217) https://en.wikipedia.org/wiki/Heavy_fuel_oil | fonte 2: Wikipedia, Fuel oil https://en.wikipedia.org/wiki/Fuel_oil
+Tanque de carro popular: ≈ 50 L | fonte 1: ficha técnica VW Polo Track 1.0 (50 L) | fonte 2: ficha técnica Fiat Mobi Drive (47 L); Webmotors/Localiza (44 a 48 L)
+Navio: 400 m, ~20.000 contêineres (TEU) | fonte 1: MAN Energy Solutions, Propulsion trends in container vessels | fonte 2: ShipUniverse (classe 18.000 a 24.000+ TEU)
+Contas .......: 200 t ≈ 200 m³ = 200.000 L; 200.000 ÷ 50 = 4.000 tanques (150 t → 3.000; 250 t → 5.000: "de três a cinco mil")
+Ressalvas ....: "estimativas variam" (dito no vídeo); fontes de 2013 e 2018 são estimativas de imprensa, não dados do armador; o estacionamento de 4.000 carros é só ilustração
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Quanto combustível um navio gigante queima num dia?
+
+DESCRIÇÃO:
+Quanto combustível um navio gigante queima num dia?
+Em um único dia, um navio assim queima o equivalente a milhares de tanques de carro. Veja até o fim.
+
+Sons: todos sintetizados (sem efeitos de terceiros). Animação própria.
+Fontes: SCDigest (12/09/2013) e MarineLink (03/09/2013): navios de ~18.000 TEU, 150 a 164 t/dia; gCaptain/The Loadstar (2018): ~250 t/dia em navio de 20.000 TEU; ShipUniverse (2026); Wikipedia Heavy fuel oil/Fuel oil (ISO 8217): densidade ≈ 1 t/m³; fichas técnicas Polo Track e Fiat Mobi: tanque ≈ 50 L
+
+#escala #comparacao #curiosidades #animacao3d #navio #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+navio, navio de carga, porta-contêineres, combustível, tanque de carro, escala, comparação, curiosidades, animação 3d, quanto combustível, transporte marítimo, logística, shorts
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 17/11/2026 às 18:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual coisa gigante você quer ver comparada no próximo vídeo?
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Quanto combustível um navio gigante queima num dia? ⛽
+#escala #comparacao #curiosidades #navio
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 17/11/2026 às 18:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+Quanto combustível um navio gigante queima num dia? Em um único dia, ele queima o equivalente a milhares de tanques de carro. Fontes: SCDigest, MarineLink, gCaptain, ShipUniverse, ISO 8217 (Wikipedia) #escala #comparacao #curiosidades
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com a pergunta  |  Remix: "Apenas o uso do áudio original"
+- Programar: 17/11/2026 às 18:00 (America/Sao_Paulo)
+
+== 7. CHECKLIST E MEDIÇÃO DO TESTE =============================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais	amanho\README.md, seção 3)
+
+== 8. NARRAÇÃO COMPLETA (para conferência) =====================================
+Quanto combustível um navio gigante queima num dia
+Isso mesmo: só um dia
+Este navio carrega vinte mil contêineres
+E navega dia e noite, sem parar
+Agora pense num carro popular, com tanque de cinquenta litros
+Um tanque cheio, só um
+Aí chega outro carro, e outro, e outro
+Cem tanques, e o navio nem esquentou
+Mil tanques, e ele ainda não terminou
+Dois mil, três mil
+Quatro mil tanques de carro
+É isso que ele queima em um único dia
+Estimativas variam, de três a cinco mil
+Uma fila de carros do tamanho do próprio navio
+E a viagem dura semanas
+E se fosse um mês inteiro

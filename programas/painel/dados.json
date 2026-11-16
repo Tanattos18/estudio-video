@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "navio-combustivel-dia",
+      "empresa": "pessoal",
+      "titulo": "Quanto combustível um navio gigante queima num dia?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/navio-combustivel-dia.mp4",
+      "notas": "Tamanho de Tudo, volume: ~4.000 tanques de carro = 1 dia do navio (estimativas variam). Postar 17/11 18h.",
+      "atualizado": "2026-11-16",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/navio-combustivel-dia.txt"
+        }
+      ]
+    },
+    {
       "id": "suspensao",
       "empresa": "pessoal",
       "titulo": "Como funciona a suspensão e o amortecedor",
