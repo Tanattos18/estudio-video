@@ -1,0 +1,83 @@
+################################################################################
+  AKYLLA STUDIO  |  COMO FUNCIONA A MÁQUINA DE LAVAR
+  Postar em: terça-feira 17/11/2026 às 13h (Brasília), mesmo horário nas 3 redes
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\akylla\maquina-lavar.mp4
+Duração ......: 1min20  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 38,7 MB
+Volume .......: -14,1 LUFS (medido; pico de amostra -1,3 dBFS)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como funciona uma máquina de lavar por dentro
+Categoria ....: casa   |  Nº na fila: 27
+Gancho (1º s) : Uma máquina de lavar gira a roupa a mais de mil voltas por minuto, e não sai andando pela casa
+Resumo .......: A máquina de carga frontal em raio-X. A água entra pela torneira, válvula e gaveta de sabão, e um sensor de nível avisa quando basta. O motor gira o tambor por uma correia e as pás levantam e derrubam a roupa. Na drenagem, a bomba com hélice e filtro manda a água ao ralo. Na centrifugação, a roupa gruda na parede, a água sai pelos furinhos, e as molas, os amortecedores e os blocos de concreto seguram a vibração do tambor desequilibrado.
+Fatos usados .: giro de mais de mil voltas por minuto na centrifugação (muitos modelos de carga frontal; alguns giram menos); força centrífuga de centenas de vezes a gravidade; sensor de nível por pressão do ar (pressostato); correia ligando motor e tambor; bomba de drenagem com hélice e filtro; cuba suspensa por molas e amortecedores, com contrapesos de concreto; detecção de roupa desequilibrada (conhecimento geral de engenharia, sem fonte única). A animação é ilustrativa: o balanço sem molas é exagerado para mostrar o efeito.
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Por que a máquina de lavar não sai andando? 🌀
+
+DESCRIÇÃO:
+Por que uma máquina de lavar que gira a roupa a mais de mil voltas por minuto não sai andando pela casa?
+Entre na máquina de lavar e veja o que acontece lá dentro: a válvula e o sensor de nível, o tambor e a correia, a bomba com filtro, e as molas, os amortecedores e os blocos de concreto que seguram a vibração.
+
+Sons: solenoide (shdwtek), água do chuveiro (Caitlin_100), água escorrendo (AGC66), respingo (deleted_user_2104797), clique de chave (deleted_user_2104797), blocos caindo (LiezelDippenaar), mola boing (pan14), todos CC0 na Openverse/Freesound + sons sintetizados. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #maquinadelavar #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+como funciona, máquina de lavar, por dentro, animação 3d, tambor, centrifugação, bomba de drenagem, amortecedor, vibração, eletrodoméstico, engenharia, curiosidades, como funciona por dentro, lavadora
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 17/11/2026 às 13:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Qual eletrodoméstico você quer ver por dentro no próximo vídeo?
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Por que a máquina de lavar não sai andando? 🌀 Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #maquinadelavar #casa
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 17/11/2026 às 13:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. FACEBOOK (Reels da Página Akylla Studio) =================================
+DESCRIÇÃO:
+Por que a máquina de lavar não sai andando? Por que uma máquina de lavar que gira a roupa a mais de mil voltas por minuto não sai andando pela casa? Entre na máquina de lavar e veja o que acontece lá dentro: a válvula e o sensor de nível, o tambor e a correia, a bomba com filtro, e as molas, os amortecedores e os blocos de concreto que seguram a vibração. #comofunciona #pordentro #animacao3d #maquinadelavar
+
+CONFIGURAÇÃO:
+- Postar como a Página Akylla Studio (Meta Business Suite > Criar reel)
+- Miniatura: a sugestão com o título  |  Remix: "Apenas o uso do áudio original"
+- Programar: 17/11/2026 às 13:00 (America/Sao_Paulo)
+
+== 6. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Facebook programado como a Página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+Uma máquina de lavar gira a roupa a mais de mil voltas por minuto, e não sai andando pela casa
+Tudo começa na torneira: uma válvula elétrica abre e deixa a água entrar
+Ela passa pela gaveta, leva o sabão e cai dentro da cuba
+Um sensor de nível mede a pressão do ar num tubinho e avisa quando a água já basta
+No meio da cuba fica o tambor, cheio de furinhos e com pás nas paredes
+O motor gira o tambor por uma correia, devagar, para um lado e para o outro
+As pás levantam a roupa até o alto, ela cai na água, e é essa queda que tira a sujeira
+Quando a lavagem acaba, entra em ação a bomba
+Dentro dela, uma hélice joga a água para fora e empurra tudo pelo cano até o ralo
+Na entrada da bomba tem um filtro que segura fiapos, moedas e meias
+Agora o tambor acelera, e a roupa gruda na parede
+A água escapa pelos furinhos, porque a força ali é centenas de vezes a da gravidade
+Só que roupa molhada nunca se espalha por igual, e o tambor desequilibrado balança
+Por isso a cuba fica pendurada em molas, com amortecedores por baixo
+E blocos de concreto deixam o conjunto pesado demais para sair do lugar
+Se a roupa se amontoa de um lado, a máquina percebe, gira devagar e tenta espalhar de novo
+Então: água que entra, tambor que gira, bomba que esvazia, e molas que seguram a vibração

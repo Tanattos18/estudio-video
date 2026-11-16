@@ -57,6 +57,44 @@
   ],
   "videos": [
     {
+      "id": "maquina-lavar",
+      "empresa": "pessoal",
+      "titulo": "Como funciona uma máquina de lavar por dentro",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/maquina-lavar/roteiro.txt",
+      "notas": "1min20, -14,1 LUFS medido; conferido por folha de quadros. Postar terça 17/11/2026 13h.",
+      "atualizado": "2026-11-16",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/maquina-lavar.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/maquina-lavar.txt"
+        }
+      ]
+    },
+    {
+      "id": "terra-bola-futebol-lua",
+      "empresa": "pessoal",
+      "titulo": "Se a Terra fosse uma bola de futebol, onde estaria a Lua?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/terra-bola-futebol-lua.mp4",
+      "notas": "Tamanho de Tudo: Terra=bola de futebol, Lua a 6,6 m (30 Terras). 44,7 s, -14 LUFS. Postar 17/11 13h.",
+      "atualizado": "2026-11-16",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/terra-bola-futebol-lua.txt"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep13",
       "empresa": "pessoal",
       "titulo": "A Torre da Montanha Colorida! | Lumi Bloquinhos | EP 13",
