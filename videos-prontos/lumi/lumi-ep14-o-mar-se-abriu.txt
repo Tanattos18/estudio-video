@@ -5,7 +5,7 @@
 
 == 1. ARQUIVOS =================================================================
 Vídeo ........: videos-prontos\lumi\lumi-ep14-o-mar-se-abriu.mp4
-Duração ......: 7 min 09 s  |  Formato: 16:9, 1920x1080
+Duração ......: 7 min 02 s  |  Formato: 16:9, 1920x1080
 Volume .......: cerca de -15 LUFS
 Capa .........: videos-prontos\lumi\capa-ep14.jpg  (frase da capa: "O MAR ABRIU!")
 Shorts .......: nenhum (só o episódio longo)
@@ -35,11 +35,11 @@ Uma história fiel a Êxodo 14, com o louvor "Deus Abre o Caminho" e o versícul
 
 00:00 Louvor: Deus Abre o Caminho
 00:40 O medo do Miguel
-01:37 O povo de Israel e Moisés
-03:13 O mar se abre
-04:51 De volta pra casa e o Versículo da Lumi
-05:39 Louvor: Deus Abre o Caminho
-06:52 Tchau, turminha!
+01:35 O povo de Israel e Moisés
+03:10 O mar se abre
+04:46 De volta pra casa e o Versículo da Lumi
+05:32 Louvor: Deus Abre o Caminho
+06:46 Tchau, turminha!
 
 Lumi Bloquinhos: histórias da Bíblia com a turma da Lumi, da Eloá e do Miguel num mundo de blocos, para crianças.
 Música original gerada com IA (ACE-Step). Efeitos sonoros CC0 (Openverse).
