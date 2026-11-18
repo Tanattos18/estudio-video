@@ -166,3 +166,9 @@ postados, mande-os para a Lixeira. Os que ainda não postou, copie para um pendr
 | --- | --- |
 | `Tanattos18/estudio-video` (privado) | este estúdio inteiro |
 | `Tanattos18/tik-tok_videos` (privado) | os canais Akylla e Lumi (pasta `canais\`) |
+
+## 8. Máquinas com o estúdio
+
+| Máquina | Pasta | Situação |
+| --- | --- | --- |
+| Notebook pessoal (`DESKTOP-JQJQ2K4`) | `C:\Users\Joás Santana\Documents\1-SaaS\Akylla_Studio\Vide_Macker` | Validado em 18/11/2026 com `prompt-nova-sessao.md`: atualizado pelo GitHub (backup em `backup-desktop-jqjq2k4-20261118-1710`), `instalar.ps1` ok (ACE-Step em `C:\estudio-video`), login do terminal pelo plano (claude.ai), os 3 canais "tudo certo", render de teste ok |
