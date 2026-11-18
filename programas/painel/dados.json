@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep15",
+      "empresa": "pessoal",
+      "titulo": "Lumi na Bíblia EP 15: Jonas e o Grande Peixe",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "",
+      "notas": "Jonas 1 a 3, 7 min 48 s, -15,3 LUFS. Postar quinta 19/11/2026 às 14:00.",
+      "atualizado": "2026-11-18",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep15-jonas-e-o-grande-peixe.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep15-jonas-e-o-grande-peixe.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep15.jpg"
+        }
+      ]
+    },
+    {
       "id": "contar-ate-um-bilhao",
       "empresa": "pessoal",
       "titulo": "Quanto tempo você levaria para contar até um bilhão?",
