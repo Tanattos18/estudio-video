@@ -5,6 +5,6 @@ title Atualizar estudio
 cd /d "%~dp0"
 git fetch -q origin
 git checkout -q origin/main -- programas/bat/atualizar-pasta.ps1
-powershell -NoProfile -ExecutionPolicy Bypass -File "programasattualizar-pasta.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File "programas\bat\atualizar-pasta.ps1"
 echo.
 pause
