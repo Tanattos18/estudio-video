@@ -1,6 +1,7 @@
 @echo off
 rem Deixa esta pasta igual ao GitHub: commits locais vao para um ramo de backup, o antigo vai para a Lixeira,
-rem baixa o atualizado (codigo, .bat, filas) e roda o instalar.ps1. MP4 prontos, node_modules e .venv ficam.
+rem baixa o atualizado (codigo, .bat, filas), conserta as pastas, instala o que falta e confere os 3 canais.
+rem Nao roda com producao em andamento. MP4 prontos, node_modules e .venv ficam.
 title Atualizar estudio
 cd /d "%~dp0"
 git fetch -q origin
