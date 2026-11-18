@@ -6,7 +6,7 @@ Produz hoje dois canais automaticamente, um vídeo por vez:
 | Canal | O que é | Formato |
 | --- | --- | --- |
 | **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 60 a 90 s, YouTube Shorts + TikTok + Reels do Facebook |
-| **Tamanho de Tudo** (teste) | comparação de escala com números exagerados ("quantos carros pesam um avião?"). Em teste: 3 vídeos postados no Akylla; se for bem, vira canal próprio | 9:16, 45 a 75 s, no Akylla Studio por enquanto |
+| **Tamanho de Tudo** | comparação de escala com números exagerados ("quantos carros pesam um avião?"). Em produção desde 18/11/2026, postado no Akylla | 9:16, 45 a 75 s, no Akylla Studio |
 | **Lumi Bloquinhos** | canal infantil (3 a 6 anos): a turma Lumi, Eloá e Miguel num mundo de blocos, com música e "Lumi ensina" (inglês) | 16:9, episódios de 6 a 8 min, YouTube |
 
 Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `projetos-avulsos\`.
@@ -21,7 +21,7 @@ Na pasta do estúdio, dê dois cliques em:
 | --- | --- |
 | **`Fazer video Akylla.bat`** | o próximo tema da fila do Akylla |
 | **`Fazer video Lumi.bat`** | o próximo episódio da Lumi |
-| **`Fazer video Tamanho.bat`** | o próximo vídeo do Tamanho de Tudo (no teste, no máximo 3: `limite_teste` em `canais\producao\config.json`) |
+| **`Fazer video Tamanho.bat`** | o próximo vídeo do Tamanho de Tudo (sem limite; com 5 temas ou menos na fila, entram mais 25) |
 | **`Verificar estudio.bat`** | confere se tudo está instalado (não gasta o plano). Use depois de instalar ou se algo falhar |
 | **`Abrir painel.bat`** | painel com todos os vídeos (http://127.0.0.1:4173) |
 

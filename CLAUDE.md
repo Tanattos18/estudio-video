@@ -135,10 +135,10 @@ Com 5 temas pendentes ou menos, ele pede ao Claude mais 25 (Lumi: histórias bí
 (o que só existe na máquina vai antes para um ramo `backup-MAQUINA-DATA` no GitHub e para a Lixeira), refaz as junções, roda o
 `instalar.ps1` (com `-Musica` se faltar o ACE-Step) e confere o login e os 3 canais. Não roda com produção em andamento (trava).
 
-## Tamanho de Tudo (formato em teste, 14/11/2026)
+## Tamanho de Tudo (em produção desde 18/11/2026)
 
-`canais/tamanho`: comparação de escala com números exagerados, 9:16, 45-75 s. Teste de 3 vídeos postados no Akylla
-(`limite_teste` em `canais/producao/config.json`); se for bem, vira canal próprio (`canais/tamanho/README.md`).
+`canais/tamanho`: comparação de escala com números exagerados, 9:16, 45-75 s. Começou como teste (14/11/2026) e virou
+produção sem limite de vídeos em 18/11/2026; posta no Akylla. Com 5 temas pendentes ou menos, o `.bat` pede mais 25.
 `Fazer video Tamanho.bat`; fila de 100 temas (`node scripts/fila.mjs --tamanho ...`), políticas (`politicas.mjs --tamanho`).
 Números com duas fontes antes do roteiro; tema sem graça vira `descartado`. Música de fundo sutil obrigatória (`trilhas/`),
 legendas animadas profissionais palavra a palavra e arte refinada (pedidos do usuário). `node_modules` é junção para o do
