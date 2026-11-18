@@ -3,6 +3,7 @@
 > Antes, no notebook novo: instale o Git (`winget install Git.Git`) e o Claude Code
 > (`winget install OpenJS.NodeJS.LTS` e depois `npm install -g @anthropic-ai/claude-code`).
 > Faça o login uma vez: rode `claude`, digite `/login` e escolha "Claude account with subscription".
+> Pasta do estúdio já existe neste notebook? Use `prompt-nova-sessao.md`.
 > Abra o Claude Code numa pasta vazia (ex.: `C:\Estudio`) e cole tudo abaixo da linha.
 
 ---
@@ -14,7 +15,7 @@ ele faz, sem produzir nem publicar nada por enquanto.
 ## 1. Baixar
 - Clone o repositório privado `https://github.com/Tanattos18/estudio-video` numa pasta `Vide_Macker` aqui.
   Se o Git pedir login do GitHub, abre uma janela no navegador: eu mesmo entro, você só espera.
-- O instalador clona o segundo repositório privado, `Tanattos18/tik-tok_videos` (os canais), dentro de `canal\`.
+- O instalador clona o segundo repositório privado, `Tanattos18/tik-tok_videos` (os canais), dentro de `canais\`.
 
 ## 2. Instalar
 - No PowerShell, dentro de `Vide_Macker`: `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` e depois
@@ -25,8 +26,8 @@ ele faz, sem produzir nem publicar nada por enquanto.
 ## 3. Entender (leia nesta ordem, em trechos, sem gastar à toa)
 1. `README.md`: visão geral, tamanhos, pastas.
 2. `CLAUDE.md`: regras do estúdio, ferramentas, armadilhas. **Ele vale como instrução para você.**
-3. `canal\COMO-USAR.md` e `canal\producao\` (config, regras, pedidos e modelos do `.txt` de postagem).
-4. `canal\POLITICAS.md` (Akylla) e `canal\lumi\POLITICAS.md` (Lumi).
+3. `canais\COMO-USAR.md` e `canais\producao\` (config, regras, pedidos e modelos do `.txt` de postagem).
+4. `canaiskylla\POLITICAS.md`, `canais\lumi\POLITICAS.md` e `canais	amanho\POLITICAS.md`.
 5. As skills em `.claude\skills\` (principalmente `canal-por-dentro`, `lumi-bloquinhos`, `sons-openverse`).
 
 ## 4. Regras que valem sempre
