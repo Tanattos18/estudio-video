@@ -42,7 +42,7 @@ ele faz, sem produzir nem publicar nada por enquanto.
   `Fazer video Lumi.bat`), cada um numa sessão curta. Conversa longa aqui gasta muito.
 
 ## 5. Conferir e me responder
-- Rode `.\canal\fazer-video.ps1 akylla -SoDecidir` e `.\canal\fazer-video.ps1 lumi -SoDecidir`
+- Rode `.\canais\fazer-video.ps1 akylla -SoDecidir` e `.\canais\fazer-video.ps1 lumi -SoDecidir`
   (só mostram qual vídeo seria o próximo, sem gastar limite).
 - Faça um teste rápido de render: `npx remotion still` de um quadro de um vídeo pronto do Akylla, para provar
   que o Node, o Remotion e o Chrome dele funcionam.
