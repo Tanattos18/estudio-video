@@ -20,3 +20,6 @@ logs/
 
 # painel: miniaturas geradas
 programas/painel/.cache/
+
+# predio-timelapse usa o node_modules do Akylla (junção); o npm install do instalar.ps1 cria este arquivo em outro notebook
+projetos-avulsos/remotion/predio-timelapse/package-lock.json

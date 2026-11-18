@@ -12,7 +12,8 @@ Set-Location $raiz
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 Add-Type -AssemblyName Microsoft.VisualBasic
 function Passo($t) { Write-Host "`n== $t" -ForegroundColor Cyan }
-function Git([string]$repo, [string]$args2) { $s = cmd /c "git -C `"$repo`" $args2 2>&1"; return @($s) }
+# A vírgula impede o PowerShell de desmanchar a lista de 1 item numa string (mostrava só a 1ª letra do commit)
+function Git([string]$repo, [string]$args2) { $s = cmd /c "git -C `"$repo`" $args2 2>&1"; return ,@($s) }
 function Lixeira($caminho) {
   if (Test-Path -LiteralPath $caminho -PathType Container) { [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteDirectory($caminho, 'OnlyErrorDialogs', 'SendToRecycleBin') }
   elseif (Test-Path -LiteralPath $caminho) { [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile($caminho, 'OnlyErrorDialogs', 'SendToRecycleBin') }
