@@ -27,7 +27,7 @@ ele faz, sem produzir nem publicar nada por enquanto.
 1. `README.md`: visão geral, tamanhos, pastas.
 2. `CLAUDE.md`: regras do estúdio, ferramentas, armadilhas. **Ele vale como instrução para você.**
 3. `canais\COMO-USAR.md` e `canais\producao\` (config, regras, pedidos e modelos do `.txt` de postagem).
-4. `canaiskylla\POLITICAS.md`, `canais\lumi\POLITICAS.md` e `canais	amanho\POLITICAS.md`.
+4. `canais\akylla\POLITICAS.md`, `canais\lumi\POLITICAS.md` e `canais\tamanho\POLITICAS.md`.
 5. As skills em `.claude\skills\` (principalmente `canal-por-dentro`, `lumi-bloquinhos`, `sons-openverse`).
 
 ## 4. Regras que valem sempre
