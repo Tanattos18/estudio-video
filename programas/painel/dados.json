@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "catalisador",
+      "empresa": "pessoal",
+      "titulo": "O que o catalisador faz com a fumaça do carro",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/catalisador/roteiro.txt",
+      "notas": "3D, 1min11, -14 LUFS. Colmeia de cerâmica, platina/paládio/ródio, 300 °C, sonda. Postar qua 18/11 21h.",
+      "atualizado": "2026-11-18",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/catalisador.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/catalisador.txt"
+        }
+      ]
+    },
+    {
       "id": "navio-combustivel-dia",
       "empresa": "pessoal",
       "titulo": "Quanto combustível um navio gigante queima num dia?",
