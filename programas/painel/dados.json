@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "contar-ate-um-bilhao",
+      "empresa": "pessoal",
+      "titulo": "Quanto tempo você levaria para contar até um bilhão?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/contar-ate-um-bilhao.mp4",
+      "notas": "Tamanho de Tudo, tipo tempo, 50 s, 9:16, -14 LUFS; 31 anos e 8 meses; trilha espaco-1; postar qua 18/11/2026 21h",
+      "atualizado": "2026-11-18",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/contar-ate-um-bilhao.txt"
+        }
+      ]
+    },
+    {
       "id": "catalisador",
       "empresa": "pessoal",
       "titulo": "O que o catalisador faz com a fumaça do carro",

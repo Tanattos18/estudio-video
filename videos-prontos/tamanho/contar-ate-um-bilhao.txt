@@ -1,0 +1,88 @@
+################################################################################
+  TAMANHO DE TUDO (no AKYLLA STUDIO)  |  CONTAR ATÉ UM BILHÃO
+  Postar em: quarta-feira 18/11/2026 às 21h (Brasília), mesmo horário no YouTube e no TikTok
+  Canal: Akylla Studio (YouTube e TikTok @akylla.studio). Facebook: não posta mais (16/11/2026)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\tamanho\contar-ate-um-bilhao.mp4
+Duração ......: 0min50  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 7,9 MB
+Volume .......: -14,0 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA ======================================================================
+Tema .........: Quanto tempo você levaria para contar até um bilhão?
+Tipo .........: tempo
+Nº na fila ...: 7
+Gancho (1º s) : Quanto tempo você levaria para contar até um bilhão?
+Degraus ......: até mil = 16 min 40 s; até um milhão = 11,5 dias; em um ano você chega a 31 milhões; um bebê que começa termina adulto
+Revelação ....: 31 anos e 8 meses (quase 48 anos se parar para dormir 8 h por dia)
+Loop .........: "E se fosse até um trilhão? Mais de trinta e um mil anos"
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Segundos num ano: 31.557.600 (365,25 dias x 86.400 s) | fonte 1: Wikipedia, Julian year (astronomy), https://en.wikipedia.org/wiki/Julian_year_(astronomy) | fonte 2: conversion.org, https://conversion.org/time/gigaseconds/year-julian
+1 bilhão de segundos: 31 anos e 8 meses (31,69 anos) | fonte 1: Forbes Brasil, https://forbes.com.br/forbes-money/2023/03/quanto-tempo-leva-para-atingir-r-1-bilhao/ | fonte 2: conversion.org (1 gigasegundo = 31,688 anos)
+1 milhão de segundos: 11,5 dias | fonte 1: conta 1.000.000 ÷ 86.400 | fonte 2: conversion.org (megasegundo = 11,574 dias)
+Contas .......: 1.000 s ÷ 60 = 16 min 40 s; 1.000.000 ÷ 86.400 = 11,57 dias; 1.000.000.000 ÷ 31.557.600 = 31,69 anos = 31 anos e 8 meses; acordado 16 h/dia: 1e9 ÷ 57.600 = 17.361 dias = 47,5 anos; 1 trilhão = 1.000 x 31,69 = 31.688 anos; 1 bilhão de segundos antes de 18/11/2026 = 12/03/1995
+Ressalvas ....: contagem a exatamente 1 número por segundo (números grandes demoram mais para falar, o vídeo diz "um número por segundo")
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Quanto tempo para contar até um bilhão?
+
+DESCRIÇÃO:
+Quanto tempo você levaria para contar até um bilhão?
+Até mil é um episódio de série. Até um milhão são 11 dias. E o bilhão?
+
+Sons: nenhum efeito de terceiros, só sons sintetizados no estúdio. Trilha instrumental própria (ACE-Step, local). Animação própria.
+Fontes: Wikipedia (ano juliano, 365,25 dias de 86.400 s); Forbes Brasil (1 bilhão de segundos = 31 anos e 8 meses); conversion.org (gigasegundo = 31,688 anos)
+
+#escala #comparacao #curiosidades #animacao3d #tempo #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+contar até um bilhão, quanto tempo leva, um bilhão de segundos, bilhão, milhão, escala, comparação, curiosidades, matemática, tempo, números grandes, trilhão
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 18/11/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual coisa gigante você quer ver comparada?
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Quanto tempo você levaria para contar até um bilhão? ⏱️
+#escala #comparacao #curiosidades #tempo
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 18/11/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. CHECKLIST E MEDIÇÃO ======================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+Quanto tempo você levaria para contar até um bilhão
+Um número por segundo, sem parar para nada
+Vamos começar de leve
+Até mil leva dezesseis minutos
+Dá para ver um episódio de série
+Agora até um milhão
+Onze dias e meio, sem comer e sem dormir
+Mas um bilhão é mil vezes isso
+Em um ano inteiro, contando dia e noite
+Você chegaria a trinta e um milhões
+E ainda faltaria quase tudo
+Um ano, dez anos, vinte anos
+Trinta e um anos e oito meses
+Um bebê começaria a contar e acabaria adulto
+Se parasse só para dormir, seriam quase quarenta e oito anos
+Um bilhão de segundos atrás era março de mil novecentos e noventa e cinco
+E se fosse até um trilhão
+Mais de trinta e um mil anos
