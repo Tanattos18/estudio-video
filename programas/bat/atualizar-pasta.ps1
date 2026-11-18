@@ -144,9 +144,7 @@ else {
 
 # ---------- 4. Conferência ----------
 Passo '4. Conferindo login do Claude e os três canais'
-if (-not (Test-Path (Join-Path $env:USERPROFILE '.claude\.credentials.json'))) {
-  $pendencias.Add('Login do Claude Code: no PowerShell rode  claude  , digite /login e escolha "Claude account with subscription".')
-}
+# (o login do Claude agora é conferido pelo -SoVerificar de cada canal, logo abaixo)
 foreach ($canal in 'akylla', 'lumi', 'tamanho') {
   $s = cmd /c "powershell -NoProfile -ExecutionPolicy Bypass -File canais\fazer-video.ps1 $canal -SoVerificar 2>&1"
   if ($s -match 'tudo certo') { Write-Host "   $($canal): tudo certo" }
