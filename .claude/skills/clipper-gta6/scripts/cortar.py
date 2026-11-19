@@ -175,11 +175,30 @@ def _par(v):
     return int(v) // 2 * 2
 
 
-def filtro(W, H, rosto):
+def _bump(intervalos):
+    """Expressão do ffmpeg que vale 1 dentro de cada intervalo (sobe e desce em 0,15 s) e 0 fora."""
+    partes = [f"clip((t-{a:.2f})/0.15,0,1)*clip(({b:.2f}-t)/0.15,0,1)" for a, b in intervalos]
+    return f"min(1,{'+'.join(partes)})" if partes else "0"
+
+
+def _zoom(w, h, expr):
+    """Zoom de 12% no centro enquanto a expressão vale 1 (a reação do streamer)."""
+    return f"scale=eval=frame:w='{w}*(1+0.12*({expr}))':h=-2,crop={w}:{h}" if expr != "0" else "null"
+
+
+def filtro(W, H, rosto, zoom="0", gancho=None):
+    """Monta o vídeo vertical. gancho=(a, b): esse pedaço do trecho entra primeiro (o clímax) e depois o corte inteiro."""
+    pre, v = "", "[0:v]"
+    if gancho:
+        pre = (f"[0:v]split[g1][g2];[g1]trim={gancho[0]:.3f}:{gancho[1]:.3f},setpts=PTS-STARTPTS[gv];"
+               "[g2]setpts=PTS-STARTPTS[rv];[gv][rv]concat=n=2:v=1:a=0[vin];")
+        v = "[vin]"
+    pre += f"{v}split[e1][e2];"
     if rosto is None:  # sem câmera: zoom no centro do jogo (grande no celular), faixas desfocadas pro título/legenda
         gw = min(W, H * L / SEM_CAM_H)
-        return ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3[bg];"
-                f"[0:v]crop={_par(gw)}:{_par(H)}:{_par((W - gw) / 2)}:0,scale={L}:{SEM_CAM_H},setsar=1[fg];"
+        return (pre + "[e1]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=30:3[bg];"
+                f"[e2]crop={_par(gw)}:{_par(H)}:{_par((W - gw) / 2)}:0,scale={L}:{SEM_CAM_H},setsar=1,"
+                f"{_zoom(L, SEM_CAM_H, zoom)}[fg];"
                 f"[bg][fg]overlay=0:{SEM_CAM_Y},setsar=1,format=yuv420p,ass=legenda.ass:fontsdir=fontes[v]")
     fx, fy, fw, fh = rosto
     # centrado no rosto e sem zoom demais: assim o recorte não pega a borda da caixinha da câmera
@@ -191,9 +210,41 @@ def filtro(W, H, rosto):
     cy = min(max(fy + fh * 0.5 - ch / 2, 0), H - ch)
     gw = min(W, H * L / JOGO_H)
     gx = (W - gw) / 2
-    return (f"[0:v]crop={_par(cw)}:{_par(ch)}:{_par(cx)}:{_par(cy)},scale={L}:{CAM_H},setsar=1[cam];"
-            f"[0:v]crop={_par(gw)}:{_par(H)}:{_par(gx)}:0,scale={L}:{JOGO_H},setsar=1[jogo];"
+    return (pre + f"[e1]crop={_par(cw)}:{_par(ch)}:{_par(cx)}:{_par(cy)},scale={L}:{CAM_H},setsar=1,"
+            f"{_zoom(L, CAM_H, zoom)}[cam];"
+            f"[e2]crop={_par(gw)}:{_par(H)}:{_par(gx)}:0,scale={L}:{JOGO_H},setsar=1[jogo];"
             f"[cam][jogo]vstack=inputs=2,format=yuv420p,ass=legenda.ass:fontsdir=fontes[v]")
+
+
+# volume no padrão das plataformas (-14 LUFS) e picos de grito domados, pra não estourar nem sumir no feed
+AUDIO = "acompressor=threshold=0.125:ratio=3:attack=5:release=120,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000"
+
+
+def filtro_audio(gancho=None):
+    if not gancho:
+        return f"[0:a]{AUDIO}[a]"
+    return (f"[0:a]asplit[h1][h2];[h1]atrim={gancho[0]:.3f}:{gancho[1]:.3f},asetpts=PTS-STARTPTS[ga];"
+            f"[h2]asetpts=PTS-STARTPTS[ra];[ga][ra]concat=n=2:v=0:a=1,{AUDIO}[a]")
+
+
+def momentos_fortes(pasta, s, e, dur):
+    """Pelos picos de volume da live: o gancho (1,5 s do maior grito, que abre o vídeo) e os trechos de zoom."""
+    vol = [(seg - s, exc) for seg, exc in ler_json(pasta / "volume.json", []) if s <= seg < e]
+    fortes = [(r, x) for r, x in vol if 3 <= r <= dur - 1 and x >= 10]
+    gancho = None
+    if fortes:  # só quando o pico não está já no começo do corte
+        p = max(fortes, key=lambda rx: rx[1])[0] + 0.5
+        gancho = (max(0.0, p - 0.9), min(dur, p + 0.6))
+    zooms = []
+    for r, x in sorted(vol):
+        if x < 12:
+            continue
+        if zooms and r - zooms[-1][1] <= 1:
+            zooms[-1][1] = r + 1
+        else:
+            zooms.append([r, r + 1])
+    zooms = [(a, min(b, dur)) for a, b in zooms if min(b, dur) - a >= 0.6][:5]
+    return gancho, zooms
 
 
 # ================================================================ legenda
@@ -298,7 +349,7 @@ def baixar_trecho(pasta, url, s, e, destino):
 
 
 # ================================================================ fazer
-VISUAL = "v3"  # suba ao mudar o visual/qualidade: os cortes feitos com a versão antiga são refeitos sozinhos
+VISUAL = "v4"  # suba ao mudar o visual/qualidade: os cortes feitos com a versão antiga são refeitos sozinhos
 
 
 def assinatura_do(m):
@@ -353,13 +404,23 @@ def fazer(pasta, modelo_legenda="small"):
               else "      sem caixinha de câmera: imagem inteira no meio com fundo desfocado", flush=True)
         print("      legenda palavra por palavra…")
         palavras = palavras_do_trecho(trecho, idioma, modelo_legenda)
-        escrever_ass(tdir / "legenda.ass", m.get("titulo", ""), palavras, dur, rosto is not None)
+        gancho, zooms = momentos_fortes(pasta, s, e, dur)
+        if gancho and dur + (gancho[1] - gancho[0]) > 60:
+            gancho = None  # com o gancho passaria de 60 s (limite do Short na nossa validação)
+        G = gancho[1] - gancho[0] if gancho else 0.0
+        if gancho:  # o clímax abre o vídeo: as palavras dele aparecem no começo e o resto anda G segundos
+            print(f"      gancho: abre com o pico de {hms(s + gancho[0])} ({G:.1f} s)", flush=True)
+            palavras = ([(a - gancho[0], b - gancho[0], w) for a, b, w in palavras if gancho[0] <= a < gancho[1]]
+                        + [(a + G, b + G, w) for a, b, w in palavras])
+        zoom = _bump(([(0.1, G)] if gancho else []) + [(a + G, b + G) for a, b in zooms])
+        escrever_ass(tdir / "legenda.ass", m.get("titulo", ""), palavras, dur + G, rosto is not None)
         (tdir / "fontes").mkdir(exist_ok=True)
         for fonte in FONTES.glob("*.ttf"):
             shutil.copy(fonte, tdir / "fontes" / fonte.name)
         rodar(["ffmpeg", "-y", "-loglevel", "error", "-i", "trecho.mp4", "-filter_complex",
+               filtro(W, H, rosto, zoom, gancho) + ";" + filtro_audio(gancho),
                # mantém os fps da live (60 quando ela é 60) e qualidade alta: TikTok/Shorts recomprimem depois
-               filtro(W, H, rosto), "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "medium",
+               "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium",
                "-profile:v", "high", "-crf", "16", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
                str(saida.resolve())], cwd=tdir)
         post = (f"{m.get('titulo', '')}\n\n{m.get('post', '').strip()}\n\n"

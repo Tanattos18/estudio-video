@@ -83,13 +83,17 @@ def baixar_audio(pasta):
                          "download:      baixado %(progress._percent_str)s", "--continue",
                          "-o", str(pasta / "audio.%(ext)s"), url])
     if (info.get("extractor_key") or "").lower().startswith("youtube") and not (pasta / "chat.feito").exists():
-        print("      pegando o replay do chat (se a live tiver)…", flush=True)
+        # o chat de live longa demora mais que a escuta inteira: baixa em paralelo e, quando a escuta acabar,
+        # usa o que tiver chegado (picos_do_chat). Antes era em série com limite de 15 min e vinha vazio.
+        print("      pegando o replay do chat em paralelo (se a live tiver)…", flush=True)
         try:
-            rodar(ytdlp() + ["--skip-download", "--write-subs", "--sub-langs", "live_chat", "--no-warnings", "-q",
-                             "-o", str(pasta / "chat"), url], timeout=900)
+            p = subprocess.Popen(ytdlp() + ["--skip-download", "--write-subs", "--sub-langs", "live_chat",
+                                            "--no-warnings", "-q", "-o", str(pasta / "chat"), url],
+                                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            (pasta / ".chat.pid").write_text(str(p.pid))
         except Exception as e:  # sem chat não é erro: só não tem a marca [CHAT]
             print(f"      sem replay de chat ({type(e).__name__})", flush=True)
-        (pasta / "chat.feito").write_text("ok")
+            (pasta / "chat.feito").write_text("ok")
 
 
 def wav16k(pasta):
@@ -189,9 +193,23 @@ def picos_de_volume(pasta):
 
 
 # ---------------------------------------------------------------- velocidade do chat
+def parar_chat(pasta):
+    """A escuta acabou: encerra o download do chat (se ainda estiver rodando) e fica com o que chegou."""
+    pidf = pasta / ".chat.pid"
+    if pidf.exists():
+        pid = pidf.read_text().strip()
+        if os.name == "nt":
+            subprocess.run(["taskkill", "/PID", pid, "/T", "/F"], capture_output=True)
+        else:
+            subprocess.run(["kill", pid], capture_output=True)
+        pidf.unlink(missing_ok=True)
+    (pasta / "chat.feito").write_text("ok")
+
+
 def picos_do_chat(pasta):
     import numpy as np
-    arq = next(iter(pasta.glob("chat*.live_chat.json")), None)
+    parar_chat(pasta)
+    arq = next(iter(sorted(pasta.glob("chat*.live_chat.json*"))), None)  # .json pronto ou .json.part pela metade
     if not arq:
         return []
     tempos = []

@@ -16,7 +16,8 @@ Nunca use nada pago ou que exija conta/chave de API, mesmo que uma skill sugira:
 
 **Exceção autorizada pelo usuário em 19/11/2026:** a YouTube Data API v3 (grátis), só para a postagem automática
 do canal de cortes DKS GAMES (@dksgames_clips), pela skill `postar-shorts` (`client_secret.json` e `token.json` em
-`~/clipper-gta6/postagens/`, nunca no git). Não vale para nenhum outro canal ou uso.
+`~/clipper-gta6/postagens/`, nunca no git). Também a YouTube Analytics API (só leitura, comando `metricas`),
+autorizada em 19/11/2026, para aprender quais cortes funcionam. Não vale para nenhum outro canal ou uso.
 
 Use no lugar: `programas/voz/falar.py` (Piper), `programas/legendas/legendar.py` (faster-whisper), render local.
 Telemetria do HyperFrames está desligada (`npx hyperframes telemetry disable`); mantenha assim.

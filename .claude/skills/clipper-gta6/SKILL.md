@@ -79,7 +79,7 @@ Marca sozinha não é momento. Confirme pela fala.
 **Nota de 0 a 100.** 90+ = qualquer pessoa para de rolar o feed. 70–89 = bom. Abaixo de 60, nem escreva.
 Nem todo trecho tem momento bom: não invente pra encher.
 
-**Duração:** de 20 a 60 segundos. Comece 1–2 segundos antes da frase ou do grito que prende (nunca no meio de uma
+**Duração:** de 20 a 35 segundos (até 45 só se a história não fechar antes). Comece 1–2 segundos antes da frase ou do grito que prende (nunca no meio de uma
 palavra) e termine logo depois da reação/conclusão.
 
 Formato de `momentos/candidatos.json`:

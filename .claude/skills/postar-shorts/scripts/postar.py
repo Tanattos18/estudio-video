@@ -10,6 +10,7 @@ Comandos:
   autorizar               liga o script ao canal (abre o navegador; a pessoa entra e aceita)
   enviar [--real]         sobe os Shorts dos próximos dias já agendados. Sem --real é só teste.
   conferir                pergunta ao YouTube o status dos enviados (agendado, publicado, recusado)
+  metricas                views, % assistida e inscritos por Short e por tipo de momento (YouTube Analytics)
   proximo [N]             (manual) mostra os próximos N Shorts com arquivo, horário, título e descrição
   postei live/corte_XX [LINK]  (manual) registra que esse corte foi agendado/postado no Studio
   aprovar live/corte_XX   libera um corte marcado pra revisão (spoiler, palavrão…)
@@ -29,7 +30,8 @@ CASA = Path.home() / "clipper-gta6"
 DADOS = CASA / "postagens"
 CONFIG, FILA, LOG = DADOS / "config.json", DADOS / "fila.json", DADOS / "log.txt"
 TOKEN, SEGREDO = DADOS / "token.json", DADOS / "client_secret.json"  # acesso ao canal: nunca vai pro git
-ESCOPOS = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
+ESCOPOS = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly",
+           "https://www.googleapis.com/auth/yt-analytics.readonly"]
 FEITOS = ("postado", "agendado", "publicado")  # já está no YouTube: nunca sobe de novo
 # shortcut: horário de Brasília fixo (UTC-3, sem horário de verão desde 2019); se voltar o horário de verão, trocar por zoneinfo
 BRT = timezone(timedelta(hours=-3))
@@ -311,7 +313,7 @@ def cmd_aprovar(cfg, nome):
 
 
 # ---------------------------------------------------------------- envio automático (YouTube Data API v3)
-def youtube():
+def youtube(api="youtube", versao="v3"):
     try:
         from google.auth.transport.requests import Request
         from google.oauth2.credentials import Credentials
@@ -320,7 +322,9 @@ def youtube():
     except ImportError:
         sys.exit(f"Faltam as bibliotecas do Google. Rode uma vez:\n  \"{sys.executable}\" -m pip install "
                  "google-api-python-client google-auth-oauthlib")
-    cred = Credentials.from_authorized_user_file(str(TOKEN), ESCOPOS) if TOKEN.exists() else None
+    cred = Credentials.from_authorized_user_file(str(TOKEN)) if TOKEN.exists() else None
+    if cred and not cred.has_scopes(ESCOPOS):  # pediu permissão nova (ex.: métricas): autoriza de novo
+        cred = None
     if cred and cred.expired and cred.refresh_token:
         try:
             cred.refresh(Request())
@@ -332,7 +336,7 @@ def youtube():
         cred = InstalledAppFlow.from_client_secrets_file(str(SEGREDO), ESCOPOS).run_local_server(port=0)
     DADOS.mkdir(parents=True, exist_ok=True)
     TOKEN.write_text(cred.to_json(), encoding="utf-8")
-    return build("youtube", "v3", credentials=cred)
+    return build(api, versao, credentials=cred)
 
 
 def handle_do_canal(yt):
@@ -427,6 +431,51 @@ def cmd_conferir(cfg):
     print("\nReivindicação de direitos autorais só aparece no YouTube Studio (Conteúdo → Restrições): confira lá.")
 
 
+def agrupar(linhas, chave):
+    """Soma views e inscritos e tira a média da % assistida por grupo (tipo de momento, live…)."""
+    g = {}
+    for l in linhas:
+        k = l.get(chave) or "?"
+        a = g.setdefault(k, {"shorts": 0, "views": 0, "inscritos": 0, "pct": []})
+        a["shorts"] += 1
+        a["views"] += l["views"]
+        a["inscritos"] += l["inscritos"]
+        a["pct"].append(l["pct_assistida"])
+    return sorted(((k, a["shorts"], a["views"], a["inscritos"], sum(a["pct"]) / len(a["pct"])) for k, a in g.items()),
+                  key=lambda r: -r[2] / r[1])
+
+
+def cmd_metricas(cfg):
+    """Views, % assistida e inscritos de cada Short enviado, e o resumo por tipo de momento (o que funciona)."""
+    fila = _fila_ou_sai()
+    por_id = {i["video_id"]: i for i in fila if i.get("video_id") and i["status"] in ("agendado", "publicado")}
+    if not por_id:
+        sys.exit("Nenhum Short enviado pelo script ainda.")
+    yta = youtube("youtubeAnalytics", "v2")
+    hoje = datetime.now(BRT).date()
+    r = yta.reports().query(ids="channel==MINE", startDate=str(hoje - timedelta(days=90)), endDate=str(hoje),
+                            metrics="views,averageViewPercentage,averageViewDuration,subscribersGained,likes,shares",
+                            dimensions="video", filters="video==" + ",".join(por_id), maxResults=200,
+                            sort="-views").execute()
+    linhas = []
+    for vid, views, pct, dur, inscritos, likes, shares in r.get("rows", []):
+        i = por_id[vid]
+        linhas.append({"corte": nome(i), "tipo": escolhido(i).get("tipo", ""), "live": Path(i["mp4"]).parent.name,
+                       "views": int(views), "pct_assistida": float(pct), "seg_assistidos": float(dur),
+                       "inscritos": int(inscritos), "likes": int(likes), "shares": int(shares)})
+    gravar(DADOS / "metricas.json", {"em": datetime.now(BRT).isoformat(), "shorts": linhas})
+    if not linhas:
+        print("Ainda sem números (o YouTube Analytics leva 1–2 dias para mostrar um Short publicado).")
+        return
+    print(f"{'views':>7} {'% assist.':>9} {'inscr.':>6}  corte")
+    for l in linhas:
+        print(f"{l['views']:>7} {l['pct_assistida']:>8.0f}% {l['inscritos']:>6}  {l['corte']}  ({l['tipo']})")
+    print("\nPor tipo de momento (média de views por Short):")
+    for k, n, v, ins, pct in agrupar(linhas, "tipo"):
+        print(f"  {k:<18} {n} Shorts | {v // n:>6} views/Short | {pct:.0f}% assistido | {ins} inscritos")
+    print("\nUse isso para ajustar as notas em canais/cortes/POLITICAS.md (o tipo que segura mais sobe).")
+
+
 def cmd_autoteste():
     cfg = {**PADRAO, "horarios": ["12:00", "19:00"], "por_dia": 2}
     agora = datetime(2026, 1, 1, 11, 30, tzinfo=BRT)
@@ -440,6 +489,10 @@ def cmd_autoteste():
     fila = [{"mp4": f"x/{l}/corte_0{k}.mp4", "nota": n} for l, k, n in (("a", 1, 90), ("a", 2, 80), ("b", 1, 70))]
     assert [nome(i) for i in intercalar(fila)] == ["a/corte_01", "b/corte_01", "a/corte_02"]
     assert publish_at(datetime(2026, 1, 1, 19, 0, tzinfo=BRT)) == "2026-01-01T22:00:00.000Z"
+    linhas = [{"tipo": "surto", "views": 100, "inscritos": 1, "pct_assistida": 80.0},
+              {"tipo": "surto", "views": 300, "inscritos": 3, "pct_assistida": 60.0},
+              {"tipo": "detalhe", "views": 50, "inscritos": 0, "pct_assistida": 40.0}]
+    assert agrupar(linhas, "tipo")[0] == ("surto", 2, 400, 4, 70.0)
     print("autoteste ok")
 
 
@@ -454,6 +507,7 @@ def main():
     arg = a[1] if len(a) > 1 else None
     cmds = {"fila": lambda: cmd_fila(cfg), "agenda": lambda: cmd_agenda(cfg), "validar": lambda: cmd_validar(cfg),
             "autorizar": lambda: cmd_autorizar(cfg), "conferir": lambda: cmd_conferir(cfg),
+            "metricas": lambda: cmd_metricas(cfg),
             "enviar": lambda: cmd_enviar(cfg, "--real" in a),
             "proximo": lambda: cmd_proximo(cfg, int(arg or 2)),
             "postei": lambda: cmd_postei(cfg, arg or sys.exit("Use: postei live/corte_XX [LINK]"), a[2] if len(a) > 2 else ""),
