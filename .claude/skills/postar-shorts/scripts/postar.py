@@ -11,6 +11,7 @@ Comandos:
   enviar [--real]         sobe os Shorts dos próximos dias já agendados. Sem --real é só teste.
   conferir                pergunta ao YouTube o status dos enviados (agendado, publicado, recusado)
   metricas                views, % assistida e inscritos por Short e por tipo de momento (YouTube Analytics)
+  reagendar [--real]      junta os já enviados nos primeiros horários da agenda atual (ex.: mudou para 10/dia)
   proximo [N]             (manual) mostra os próximos N Shorts com arquivo, horário, título e descrição
   postei live/corte_XX [LINK]  (manual) registra que esse corte foi agendado/postado no Studio
   aprovar live/corte_XX   libera um corte marcado pra revisão (spoiler, palavrão…)
@@ -30,7 +31,8 @@ CASA = Path.home() / "clipper-gta6"
 DADOS = CASA / "postagens"
 CONFIG, FILA, LOG = DADOS / "config.json", DADOS / "fila.json", DADOS / "log.txt"
 TOKEN, SEGREDO = DADOS / "token.json", DADOS / "client_secret.json"  # acesso ao canal: nunca vai pro git
-ESCOPOS = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly",
+# youtube = gerenciar os próprios vídeos (mudar a data de publicação dos já agendados: comando reagendar)
+ESCOPOS = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube",
            "https://www.googleapis.com/auth/yt-analytics.readonly"]
 FEITOS = ("postado", "agendado", "publicado")  # já está no YouTube: nunca sobe de novo
 # shortcut: horário de Brasília fixo (UTC-3, sem horário de verão desde 2019); se voltar o horário de verão, trocar por zoneinfo
@@ -42,6 +44,7 @@ PADRAO = {
     "horarios": ["12:00", "19:00"],
     "por_dia": 2,
     "dias_adiantados": 7,
+    "envios_por_dia": 10,  # o YouTube aceita ~10 envios a cada 24 h num canal novo; suba quando ele liberar mais
     "revisar": {},
 }
 
@@ -378,6 +381,9 @@ def cmd_enviar(cfg, real):
         from googleapiclient.http import MediaFileUpload
     enviados = 0
     for i in vez:
+        if real and enviados >= cfg["envios_por_dia"]:
+            print(f"Enviei {enviados} (limite de envios_por_dia): o resto vai na próxima vez.")
+            break
         p = problemas(i, cfg, postados)
         if p:
             log(f"PULADO {nome(i)}: " + "; ".join(p))
@@ -412,6 +418,33 @@ def cmd_enviar(cfg, real):
         print("\nIsso foi um TESTE: nada foi enviado. Pra enviar de verdade: enviar --real")
     else:
         print(f"\n{enviados} Short(s) enviados e agendados. O YouTube publica sozinho em cada horário.")
+
+
+def cmd_reagendar(cfg, real):
+    """Junta os Shorts já enviados (e ainda não publicados) nos primeiros horários da agenda atual (ex.: virou 10/dia)."""
+    fila = _fila_ou_sai()
+    agora = datetime.now(BRT)
+    mover = sorted([i for i in fila if i["status"] == "agendado" and i.get("quando")
+                    and datetime.fromisoformat(i["quando"]) > agora + timedelta(minutes=30)], key=lambda i: i["quando"])
+    fixos = {i["quando"] for i in fila if i["status"] in FEITOS and i.get("quando") and i not in mover}
+    novos = proximos_horarios(cfg, fixos, agora, len(mover))
+    yt = youtube() if real else None
+    for i, q in zip(mover, novos):
+        if q == i["quando"]:
+            continue
+        quando = datetime.fromisoformat(q)
+        if not real:
+            print(f"[TESTE] {datetime.fromisoformat(i['quando']):%d/%m %H:%M} → {quando:%d/%m %H:%M}  {nome(i)}")
+            continue
+        yt.videos().update(part="status", body={"id": i["video_id"], "status": {
+            "privacyStatus": "private", "publishAt": publish_at(quando), "selfDeclaredMadeForKids": False}}).execute()
+        log(f"REAGENDADO {nome(i)}: {datetime.fromisoformat(i['quando']):%d/%m %H:%M} → {quando:%d/%m %H:%M}")
+        i["quando"] = q
+        gravar(FILA, fila)
+    if real:
+        cmd_fila(cfg)  # os pendentes ganham os horários seguintes
+    else:
+        print("\nIsso foi um TESTE. Pra mudar de verdade no YouTube: reagendar --real")
 
 
 def cmd_conferir(cfg):
@@ -507,7 +540,7 @@ def main():
     arg = a[1] if len(a) > 1 else None
     cmds = {"fila": lambda: cmd_fila(cfg), "agenda": lambda: cmd_agenda(cfg), "validar": lambda: cmd_validar(cfg),
             "autorizar": lambda: cmd_autorizar(cfg), "conferir": lambda: cmd_conferir(cfg),
-            "metricas": lambda: cmd_metricas(cfg),
+            "metricas": lambda: cmd_metricas(cfg), "reagendar": lambda: cmd_reagendar(cfg, "--real" in a),
             "enviar": lambda: cmd_enviar(cfg, "--real" in a),
             "proximo": lambda: cmd_proximo(cfg, int(arg or 2)),
             "postei": lambda: cmd_postei(cfg, arg or sys.exit("Use: postei live/corte_XX [LINK]"), a[2] if len(a) > 2 else ""),
