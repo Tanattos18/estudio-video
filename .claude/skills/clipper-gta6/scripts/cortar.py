@@ -189,9 +189,9 @@ def _zoom(w, h, expr):
 def filtro(W, H, rosto, zoom="0", gancho=None):
     """Monta o vídeo vertical. gancho=(a, b): esse pedaço do trecho entra primeiro (o clímax) e depois o corte inteiro."""
     pre, v = "", "[0:v]"
-    if gancho:
-        pre = (f"[0:v]split[g1][g2];[g1]trim={gancho[0]:.3f}:{gancho[1]:.3f},setpts=PTS-STARTPTS[gv];"
-               "[g2]setpts=PTS-STARTPTS[rv];[gv][rv]concat=n=2:v=1:a=0[vin];")
+    if gancho:  # entrada 0 = só o gancho (já posicionada no clímax), entrada 1 = o trecho inteiro
+        # (com split+trim o ffmpeg guardava na memória todos os quadros até o clímax: estourava a RAM)
+        pre = "[0:v]setpts=PTS-STARTPTS[gv];[1:v]setpts=PTS-STARTPTS[rv];[gv][rv]concat=n=2:v=1:a=0[vin];"
         v = "[vin]"
     pre += f"{v}split[e1][e2];"
     if rosto is None:  # sem câmera: zoom no centro do jogo (grande no celular), faixas desfocadas pro título/legenda
@@ -223,8 +223,14 @@ AUDIO = "acompressor=threshold=0.125:ratio=3:attack=5:release=120,loudnorm=I=-14
 def filtro_audio(gancho=None):
     if not gancho:
         return f"[0:a]{AUDIO}[a]"
-    return (f"[0:a]asplit[h1][h2];[h1]atrim={gancho[0]:.3f}:{gancho[1]:.3f},asetpts=PTS-STARTPTS[ga];"
-            f"[h2]asetpts=PTS-STARTPTS[ra];[ga][ra]concat=n=2:v=0:a=1,{AUDIO}[a]")
+    return f"[0:a]asetpts=PTS-STARTPTS[ga];[1:a]asetpts=PTS-STARTPTS[ra];[ga][ra]concat=n=2:v=0:a=1,{AUDIO}[a]"
+
+
+def entradas(gancho=None):
+    """As entradas do ffmpeg: com gancho, o trecho entra 2 vezes (a 1ª já cortada no clímax)."""
+    if not gancho:
+        return ["-i", "trecho.mp4"]
+    return ["-ss", f"{gancho[0]:.3f}", "-t", f"{gancho[1] - gancho[0]:.3f}", "-i", "trecho.mp4", "-i", "trecho.mp4"]
 
 
 def momentos_fortes(pasta, s, e, dur):
@@ -417,7 +423,7 @@ def fazer(pasta, modelo_legenda="small"):
         (tdir / "fontes").mkdir(exist_ok=True)
         for fonte in FONTES.glob("*.ttf"):
             shutil.copy(fonte, tdir / "fontes" / fonte.name)
-        rodar(["ffmpeg", "-y", "-loglevel", "error", "-i", "trecho.mp4", "-filter_complex",
+        rodar(["ffmpeg", "-y", "-loglevel", "error", *entradas(gancho), "-filter_complex",
                filtro(W, H, rosto, zoom, gancho) + ";" + filtro_audio(gancho),
                # mantém os fps da live (60 quando ela é 60) e qualidade alta: TikTok/Shorts recomprimem depois
                "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium",
