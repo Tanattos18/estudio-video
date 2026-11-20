@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "navio-carros-cabem",
+      "empresa": "pessoal",
+      "titulo": "Quantos carros cabem no maior navio do mundo?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/navio-carros-cabem.mp4",
+      "notas": "Tamanho de Tudo: Höegh Aurora, 9.100 carros, fila de 40 km. Postar 20/11 09h",
+      "atualizado": "2026-11-20",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/navio-carros-cabem.txt"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep16",
       "empresa": "pessoal",
       "titulo": "A Arca de Noé (Lumi na Bíblia EP 16)",
