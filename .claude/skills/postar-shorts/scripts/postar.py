@@ -12,6 +12,7 @@ Comandos:
   conferir                pergunta ao YouTube o status dos enviados (agendado, publicado, recusado)
   metricas                views, % assistida e inscritos por Short e por tipo de momento (YouTube Analytics)
   reagendar [--real]      junta os já enviados nos primeiros horários da agenda atual (ex.: mudou para 10/dia)
+  limpar                  apaga .mp4 e trecho dos cortes que já estão no YouTube (o enviar já faz isso sozinho)
   proximo [N]             (manual) mostra os próximos N Shorts com arquivo, horário, título e descrição
   postei live/corte_XX [LINK]  (manual) registra que esse corte foi agendado/postado no Studio
   aprovar live/corte_XX   libera um corte marcado pra revisão (spoiler, palavrão…)
@@ -45,6 +46,7 @@ PADRAO = {
     "por_dia": 2,
     "dias_adiantados": 7,
     "envios_por_dia": 10,  # o YouTube aceita ~10 envios a cada 24 h num canal novo; suba quando ele liberar mais
+    "max_legendados_por_dia": 5,  # cortes de lives em inglês (legendados PT-BR) por dia; o resto é PT-BR
     "revisar": {},
 }
 
@@ -206,16 +208,43 @@ def intercalar(itens):
     return saida
 
 
+def idioma_da_live(i):
+    """'pt' (fala em PT-BR) ou 'en' (live em inglês, corte legendado em PT-BR)."""
+    return ler(CASA / "trabalho" / Path(i["mp4"]).parent.name / "transcricao.json", {}).get("idioma")
+
+
+def legendado(i):
+    return idioma_da_live(i) == "en"
+
+
+def distribuir(prontos, horarios, fixos_legendados, cap):
+    """Põe cada corte num horário, na ordem, sem passar de `cap` legendados por dia (o resto do dia fica PT-BR)."""
+    por_dia, resto, saida = dict(fixos_legendados), list(prontos), []
+    for h in horarios:
+        if not resto:
+            break
+        dia = h[:10]
+        k = next((n for n, i in enumerate(resto) if not i["_leg"] or por_dia.get(dia, 0) < cap), None)
+        if k is None:
+            continue  # só sobraram legendados e o dia já tem o máximo: esse horário fica para PT-BR de outra live
+        i = resto.pop(k)
+        por_dia[dia] = por_dia.get(dia, 0) + i["_leg"]
+        saida.append((i, h))
+    return saida
+
+
 def cmd_fila(cfg):
     por_mp4 = {i["mp4"]: i for i in ler(FILA, [])}
     for live in sorted(p for p in Path(cfg["pasta_cortes"]).iterdir() if p.is_dir()):
         idioma = ler(CASA / "trabalho" / live.name / "transcricao.json", {}).get("idioma")
-        if idioma != "pt":
-            print(f"(fora da fila: {live.name} não é PT-BR, idioma '{idioma}')")
+        if idioma not in ("pt", "en"):
+            print(f"(fora da fila: {live.name} é idioma '{idioma}')")
             continue
         for mp4 in sorted(live.glob("corte_*.mp4")):
             i = por_mp4.setdefault(str(mp4), {"mp4": str(mp4), "status": "pendente"})
             i["nota"] = escolhido(i).get("nota", 0)
+            if idioma == "en" and not escolhido(i).get("legendas"):
+                i["status"] = "sem_legenda"  # live em inglês sem tradução: não posta (ninguém entenderia)
     fila = list(por_mp4.values())
     # horários de quem ainda não foi postado são refeitos: os melhores primeiro, sem buracos na agenda
     pend = [i for i in fila if i["status"] == "pendente"]
@@ -223,8 +252,17 @@ def cmd_fila(cfg):
         i.pop("quando", None)
     ocupados = {i["quando"] for i in fila if i.get("quando")}
     prontos = intercalar([i for i in pend if Path(i["mp4"]).exists() and (not motivo_revisao(i, cfg) or i.get("aprovado"))])
-    for i, q in zip(prontos, proximos_horarios(cfg, ocupados, datetime.now(BRT), len(prontos))):
+    for i in prontos:
+        i["_leg"] = int(legendado(i))
+    fixos = {}
+    for i in fila:  # legendados já no YouTube contam no limite do dia
+        if i["status"] in FEITOS and i.get("quando") and legendado(i):
+            fixos[i["quando"][:10]] = fixos.get(i["quando"][:10], 0) + 1
+    horarios = proximos_horarios(cfg, ocupados, datetime.now(BRT), len(prontos) * 2)
+    for i, q in distribuir(prontos, horarios, fixos, cfg.get("max_legendados_por_dia", 5)):
         i["quando"] = q
+    for i in prontos:
+        i.pop("_leg", None)
     gravar(FILA, fila)
     print(f"Fila com {len(fila)} cortes ({len(prontos)} com horário). Veja com: agenda")
 
@@ -394,7 +432,8 @@ def cmd_enviar(cfg, real):
             print(f"[TESTE] {quando:%d/%m %H:%M}  {nome(i)}  {titulo}")
             continue
         corpo = {"snippet": {"title": titulo, "description": descricao, "tags": tags, "categoryId": "20",
-                             "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
+                             # título/descrição em PT-BR; o áudio é o da live (inglês nos legendados)
+                             "defaultLanguage": "pt-BR", "defaultAudioLanguage": "en" if legendado(i) else "pt-BR"},
                  "status": {"privacyStatus": "private", "publishAt": publish_at(quando),
                             "selfDeclaredMadeForKids": False}}
         print(f"Enviando {nome(i)} (publica {quando:%d/%m %H:%M})…", flush=True)
@@ -414,10 +453,33 @@ def cmd_enviar(cfg, real):
         gravar(FILA, fila)  # salva a cada envio: se cair no meio, nunca sobe o mesmo de novo
         enviados += 1
         log(f"AGENDADO {nome(i)} -> {i['link']} (publica {quando:%d/%m %H:%M})")
+        liberar_espaco(i)  # já está no YouTube: libera espaço para os próximos cortes
     if not real:
         print("\nIsso foi um TESTE: nada foi enviado. Pra enviar de verdade: enviar --real")
     else:
         print(f"\n{enviados} Short(s) enviados e agendados. O YouTube publica sozinho em cada horário.")
+
+
+def liberar_espaco(i):
+    """Já está no YouTube: apaga o .mp4 e o trecho baixado da live (o .txt fica, é pequeno e vai pro git) e deixa a
+    marca no_youtube.txt para o clipper nunca remontar esse corte."""
+    mp4 = Path(i["mp4"])
+    tdir = CASA / "trabalho" / mp4.parent.name / mp4.stem
+    livre = 0
+    for arq in (mp4, tdir / "trecho.mp4"):
+        if arq.exists():
+            livre += arq.stat().st_size
+            arq.unlink()
+    if tdir.exists():
+        (tdir / "no_youtube.txt").write_text(i.get("video_id", ""), encoding="utf-8")
+    return livre
+
+
+def cmd_limpar(cfg):
+    """Apaga os arquivos grandes de todos os cortes que já estão no YouTube."""
+    fila = _fila_ou_sai()
+    total = sum(liberar_espaco(i) for i in fila if i["status"] in FEITOS)
+    log(f"LIMPEZA: {total / 1024 ** 2:.0f} MB liberados (cortes já no YouTube)")
 
 
 def cmd_reagendar(cfg, real):
@@ -526,6 +588,10 @@ def cmd_autoteste():
               {"tipo": "surto", "views": 300, "inscritos": 3, "pct_assistida": 60.0},
               {"tipo": "detalhe", "views": 50, "inscritos": 0, "pct_assistida": 40.0}]
     assert agrupar(linhas, "tipo")[0] == ("surto", 2, 400, 4, 70.0)
+    itens = [{"n": k, "_leg": leg} for k, leg in enumerate([1, 1, 1, 0, 0])]
+    hs = ["2026-01-01T08:00", "2026-01-01T10:00", "2026-01-01T12:00", "2026-01-01T14:00", "2026-01-02T08:00"]
+    r = [(i["n"], h) for i, h in distribuir(itens, hs, {}, 2)]
+    assert r == [(0, hs[0]), (1, hs[1]), (3, hs[2]), (4, hs[3]), (2, hs[4])], r  # máx. 2 legendados por dia
     print("autoteste ok")
 
 
@@ -541,6 +607,7 @@ def main():
     cmds = {"fila": lambda: cmd_fila(cfg), "agenda": lambda: cmd_agenda(cfg), "validar": lambda: cmd_validar(cfg),
             "autorizar": lambda: cmd_autorizar(cfg), "conferir": lambda: cmd_conferir(cfg),
             "metricas": lambda: cmd_metricas(cfg), "reagendar": lambda: cmd_reagendar(cfg, "--real" in a),
+            "limpar": lambda: cmd_limpar(cfg),
             "enviar": lambda: cmd_enviar(cfg, "--real" in a),
             "proximo": lambda: cmd_proximo(cfg, int(arg or 2)),
             "postei": lambda: cmd_postei(cfg, arg or sys.exit("Use: postei live/corte_XX [LINK]"), a[2] if len(a) > 2 else ""),

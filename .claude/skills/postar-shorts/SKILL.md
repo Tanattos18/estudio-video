@@ -24,6 +24,9 @@ Os dados ficam em `~/clipper-gta6/postagens/`: `config.json` (a estratégia), `f
 - **Canal:** @dksgames6851. **Vídeos:** todas as lives em `videos-prontos/cortes/` do estúdio (`pasta_cortes` no config) cuja fala é PT-BR (as outras ficam fora sozinhas).
 - **Ritmo:** 2 Shorts por dia, **12:00 e 19:00** (horário de Brasília).
 - **Ordem:** os de nota maior primeiro, sem dois cortes da mesma live seguidos. Cortes novos do `Fazer cortes.bat` entram sozinhos.
+- **Legendados** (lives em inglês com legenda traduzida para PT-BR): no máximo `max_legendados_por_dia` (5) por dia;
+  sobem com áudio marcado como inglês. Corte de live em inglês sem tradução fica `sem_legenda` e não posta.
+- **Espaço:** depois de enviar, o script apaga o `.mp4` e o trecho baixado (`limpar` faz o mesmo para os antigos).
 - **Como sai:** a pessoa sobe no YouTube Studio e usa **Agendar** com a data/hora da fila. Dá pra subir vários de uma
   vez (ex.: a semana toda num domingo); o YouTube publica sozinho em cada horário.
 - **Título:** o gancho do corte + `#Shorts`. **Descrição:** legenda + crédito da live + `#Shorts`.

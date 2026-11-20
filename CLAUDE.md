@@ -203,6 +203,8 @@ Sistema desse canal: pasta `canais/akylla/` (repositório privado próprio `cana
   (`canais/producao/pedido-cortes.md`), monta em `videos-prontos/cortes/LIVE/` e põe na fila de postagem. Retoma a
   live que ficou pela metade. Motor: `canais/cortes/fazer_cortes.py` (Python do clipper). Não usa o painel.
 - Preparação do canal (nome, handle, descrição, conta separada, padrões de envio): checklist em `canais/cortes/CANAL.md`.
+- **Trilha legendada** (20/11/2026): o .bat alterna live PT-BR e live em inglês; na inglesa o Claude traduz as falas (campo `legendas` dos momentos, `canais/producao/pedido-cortes-legendado.md`) e a legenda sai em PT-BR por frase. Postagem: até 5 de 10 por dia legendados, áudio marcado como inglês. **Só live** (vídeo editado/postado fica fora).
+- **Espaço:** depois de subir para o YouTube, o `.mp4` e o trecho baixado são apagados (o `.txt` fica); a marca `no_youtube.txt` impede o clipper de remontar.
 - **Nunca repete live** (pedido do usuário, 19/11/2026): a live vai para `lives.json` e para o git assim que é
   escolhida (também quando descartada); a busca pula id já usado e a mesma live re-subida (mesmo canal + título).
 - Decisão do usuário (19/11/2026): corta qualquer canal grande sem checar permissão; canal que reclamar vai para

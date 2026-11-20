@@ -233,6 +233,29 @@ def entradas(gancho=None):
     return ["-ss", f"{gancho[0]:.3f}", "-t", f"{gancho[1] - gancho[0]:.3f}", "-i", "trecho.mp4", "-i", "trecho.mp4"]
 
 
+def frases_traduzidas(m, s, dur):
+    """O campo "legendas" do momento ([{inicio, texto}] em PT-BR, tempo da live) em frases com início/fim no corte.
+    None quando o momento não é legendado (live em PT-BR: legenda palavra por palavra)."""
+    leg = m.get("legendas")
+    if not isinstance(leg, list) or not leg:
+        return None
+    itens = []
+    for f in leg:
+        try:
+            a, t = segundos(f.get("inicio")) - s, str(f.get("texto") or "").strip()
+        except (TypeError, ValueError, AttributeError):
+            continue
+        if t and -1 < a < dur:
+            itens.append((max(0.0, a), t))
+    itens.sort()
+    # cada frase fica até a próxima começar (nunca duas juntas na tela) e no máximo 4 s
+    saida = []
+    for k, (a, t) in enumerate(itens):
+        fim = min(dur, a + 4.0, itens[k + 1][0] if k + 1 < len(itens) else dur)
+        saida.append((a, max(fim, a + 0.4), t))
+    return saida
+
+
 def momentos_fortes(pasta, s, e, dur):
     """Pelos picos de volume da live: o gancho (1,5 s do maior grito, que abre o vídeo) e os trechos de zoom."""
     vol = [(seg - s, exc) for seg, exc in ler_json(pasta / "volume.json", []) if s <= seg < e]
@@ -279,7 +302,8 @@ def palavras_do_trecho(video, idioma, modelo="small"):
     return [(w.start, w.end, w.word.strip()) for s in segs for w in (s.words or []) if w.word.strip()]
 
 
-def escrever_ass(caminho, titulo, palavras, dur, com_camera):
+def escrever_ass(caminho, titulo, palavras, dur, com_camera, frases=None):
+    """frases=[(inicio, fim, texto)]: legenda traduzida, uma frase inteira por vez (lives em inglês, legendado PT-BR)."""
     # título e legenda ficam fora do jogo (na faixa da câmera, ou no fundo desfocado) pra não tapar a ação
     # com câmera o título fica na divisória (não cobre rosto nem jogo) e a legenda logo acima dele
     y_titulo = CAM_H if com_camera else SEM_CAM_Y // 2 + 40
@@ -296,7 +320,10 @@ def escrever_ass(caminho, titulo, palavras, dur, com_camera):
         "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
         f"Dialogue: 1,{_ass_tempo(0)},{_ass_tempo(dur)},Gancho,,0,0,0,,{{\\pos(540,{y_titulo})}}{_limpo(titulo).upper()}",
     ]
-    grupos = [palavras[i:i + 3] for i in range(0, len(palavras), 3)]
+    for a, b, texto in frases or []:  # frase traduzida inteira, menor, quebrando em até 2 linhas
+        linhas.append(f"Dialogue: 0,{_ass_tempo(a)},{_ass_tempo(b)},Leg,,0,0,0,,"
+                      f"{{\\pos(540,{y_leg})\\fs60\\q0}}{_limpo(texto)}")
+    grupos = [] if frases is not None else [palavras[i:i + 3] for i in range(0, len(palavras), 3)]
     for g, grupo in enumerate(grupos):
         prox = grupos[g + 1][0][0] if g + 1 < len(grupos) else dur
         for k, (s, e, _) in enumerate(grupo):
@@ -368,6 +395,8 @@ def faltam(pasta):
     destino = CORTES / pasta.name
     n = 0
     for i, m in enumerate(escolhidos, 1):
+        if (pasta / f"corte_{i:02d}" / "no_youtube.txt").exists():
+            continue  # já subiu e o arquivo foi apagado para liberar espaço: não remonta
         feito = pasta / f"corte_{i:02d}" / "feito.txt"
         ok = (destino / f"corte_{i:02d}.mp4").exists() and feito.exists()
         n += not (ok and feito.read_text(encoding="utf-8") == assinatura_do(m))
@@ -389,6 +418,10 @@ def fazer(pasta, modelo_legenda="small"):
         tdir = pasta / f"corte_{i:02d}"
         tdir.mkdir(exist_ok=True)
         saida = destino / f"corte_{i:02d}.mp4"
+        if (tdir / "no_youtube.txt").exists():
+            print("      já está no YouTube (arquivo apagado para liberar espaço)", flush=True)
+            feitos.append(saida)
+            continue
         assinatura = assinatura_do(m)
         if saida.exists() and (tdir / "feito.txt").exists() and (tdir / "feito.txt").read_text(encoding="utf-8") == assinatura:
             print("      já estava pronto", flush=True)
@@ -408,8 +441,13 @@ def fazer(pasta, modelo_legenda="small"):
         W, H, rosto = achar_camera(trecho)
         print("      câmera do streamer achada: câmera em cima, jogo embaixo" if rosto is not None
               else "      sem caixinha de câmera: imagem inteira no meio com fundo desfocado", flush=True)
-        print("      legenda palavra por palavra…")
-        palavras = palavras_do_trecho(trecho, idioma, modelo_legenda)
+        frases = frases_traduzidas(m, s, dur)
+        if frases is not None:  # live em inglês: legenda em PT-BR por frase (a tradução veio do Claude)
+            print("      legenda traduzida (PT-BR) por frase…")
+            palavras = []
+        else:
+            print("      legenda palavra por palavra…")
+            palavras = palavras_do_trecho(trecho, idioma, modelo_legenda)
         gancho, zooms = momentos_fortes(pasta, s, e, dur)
         if gancho and dur + (gancho[1] - gancho[0]) > 60:
             gancho = None  # com o gancho passaria de 60 s (limite do Short na nossa validação)
@@ -418,8 +456,11 @@ def fazer(pasta, modelo_legenda="small"):
             print(f"      gancho: abre com o pico de {hms(s + gancho[0])} ({G:.1f} s)", flush=True)
             palavras = ([(a - gancho[0], b - gancho[0], w) for a, b, w in palavras if gancho[0] <= a < gancho[1]]
                         + [(a + G, b + G, w) for a, b, w in palavras])
+            if frases is not None:
+                frases = ([(max(a, gancho[0]) - gancho[0], min(b, gancho[1]) - gancho[0], t) for a, b, t in frases
+                           if a < gancho[1] and b > gancho[0]] + [(a + G, b + G, t) for a, b, t in frases])
         zoom = _bump(([(0.1, G)] if gancho else []) + [(a + G, b + G) for a, b in zooms])
-        escrever_ass(tdir / "legenda.ass", m.get("titulo", ""), palavras, dur + G, rosto is not None)
+        escrever_ass(tdir / "legenda.ass", m.get("titulo", ""), palavras, dur + G, rosto is not None, frases)
         (tdir / "fontes").mkdir(exist_ok=True)
         for fonte in FONTES.glob("*.ttf"):
             shutil.copy(fonte, tdir / "fontes" / fonte.name)
