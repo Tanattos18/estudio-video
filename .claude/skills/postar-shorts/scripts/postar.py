@@ -185,9 +185,9 @@ def problemas(item, cfg, postados, info=None):
         p.append("esse vídeo já foi postado")
     # montagem: só a nova (gancho no 1º segundo, zoom na reação, áudio -14 LUFS)
     feito = CASA / "trabalho" / mp4.parent.name / mp4.stem / "feito.txt"
-    versao = feito.read_text(encoding="utf-8").rsplit("-", 1)[-1] if feito.exists() else "?"
-    if not versao.startswith("v") or versao < cfg["visual_minimo"]:
-        p.append(f"montagem antiga ({versao}, sem gancho): remonte com o clipper (fazer)")
+    versao = feito.read_text(encoding="utf-8").rsplit("-", 1)[-1] if feito.exists() else ""
+    if not (versao[:1] == "v" and versao[1:].isdigit()) or int(versao[1:]) < int(cfg["visual_minimo"][1:]):
+        p.append("montagem antiga (sem gancho, zoom e áudio nivelado): remonte com o clipper (fazer)")
     # idioma: legendado só quando liberado (max_legendados_por_dia > 0)
     if legendado(item) and not cfg["max_legendados_por_dia"]:
         p.append("legendado (live em inglês): só depois que o canal pegar visualizações")
