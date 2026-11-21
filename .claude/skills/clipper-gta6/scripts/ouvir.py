@@ -277,7 +277,8 @@ def candidatos(pasta, trans, volume, chat, quantos=12, janela=150):
     fim = int(segs[-1][1]) + 1
     calor = np.zeros(fim + janela)
     for s, e in volume:
-        calor[int(s)] += e
+        if 0 <= int(s) < len(calor):  # grito depois da última fala (fim da live) ficava fora da conta: IndexError
+            calor[int(s)] += e
     for c, r in chat:
         calor[int(c):int(c) + 10] += r * 3
     for s, e, t in segs:
