@@ -46,7 +46,11 @@ PADRAO = {
     "por_dia": 2,
     "dias_adiantados": 7,
     "envios_por_dia": 10,  # o YouTube aceita ~10 envios a cada 24 h num canal novo; suba quando ele liberar mais
-    "max_legendados_por_dia": 5,  # cortes de lives em inglês (legendados PT-BR) por dia; o resto é PT-BR
+    "max_legendados_por_dia": 0,  # cortes de lives em inglês (legendados) por dia: 0 até o canal pegar visualizações
+    "visual_minimo": "v4",  # só posta corte montado com gancho, zoom e áudio nivelado
+    "tags_padrao": ["cortes de games", "cortes gamer", "shorts gamer", "gameplay", "games", "jogos", "clips gamer",
+                    "melhores momentos games", "cortes de lives", "streamer", "GTA 6", "GTA VI", "reações gamer",
+                    "momentos engraçados", "gaming shorts"],
     "revisar": {},
 }
 
@@ -108,11 +112,17 @@ def ler_post(txt):
     return titulo, legenda, credito, tags
 
 
-def montar(titulo, legenda, credito, tags):
-    """Título e descrição como vão pro YouTube."""
-    yt_titulo = titulo if len(titulo) + 8 > 100 else f"{titulo} #Shorts"
+def montar(titulo, legenda, credito, tags, padrao=()):
+    """Título e descrição como vão pro YouTube. O título fica só com o gancho (o YouTube reconhece o Short sozinho;
+    #Shorts vai na descrição). Tags = as do corte + as padrão do canal (o Studio NÃO aplica os "padrões de envio"
+    em vídeo enviado pela API), sem repetir e dentro dos 500 caracteres do YouTube."""
     descricao = f"{legenda}\n\n{credito}\n\n#Shorts"
-    return yt_titulo, descricao, [t for t in tags if t][:15]
+    todas, vistas = [], set()
+    for t in [t for t in tags if t] + list(padrao):
+        if t.lower() not in vistas and sum(len(x) + 3 for x in todas) + len(t) + 3 <= 480:
+            vistas.add(t.lower())
+            todas.append(t)
+    return titulo, descricao, todas
 
 
 def sonda(mp4):
@@ -173,6 +183,14 @@ def problemas(item, cfg, postados, info=None):
     # estado
     if hash_arquivo(mp4) in postados:
         p.append("esse vídeo já foi postado")
+    # montagem: só a nova (gancho no 1º segundo, zoom na reação, áudio -14 LUFS)
+    feito = CASA / "trabalho" / mp4.parent.name / mp4.stem / "feito.txt"
+    versao = feito.read_text(encoding="utf-8").rsplit("-", 1)[-1] if feito.exists() else "?"
+    if not versao.startswith("v") or versao < cfg["visual_minimo"]:
+        p.append(f"montagem antiga ({versao}, sem gancho): remonte com o clipper (fazer)")
+    # idioma: legendado só quando liberado (max_legendados_por_dia > 0)
+    if legendado(item) and not cfg["max_legendados_por_dia"]:
+        p.append("legendado (live em inglês): só depois que o canal pegar visualizações")
     # conteúdo
     motivo = motivo_revisao(item, cfg)
     if motivo and not item.get("aprovado"):
@@ -427,15 +445,17 @@ def cmd_enviar(cfg, real):
             log(f"PULADO {nome(i)}: " + "; ".join(p))
             continue
         quando = datetime.fromisoformat(i["quando"])
-        titulo, descricao, tags = montar(*ler_post(Path(i["mp4"]).with_suffix(".txt")))
+        titulo, descricao, tags = montar(*ler_post(Path(i["mp4"]).with_suffix(".txt")), padrao=cfg["tags_padrao"])
         if not real:
-            print(f"[TESTE] {quando:%d/%m %H:%M}  {nome(i)}  {titulo}")
+            print(f"[TESTE] {quando:%d/%m %H:%M}  {nome(i)}  {titulo}  ({len(tags)} tags)")
             continue
         corpo = {"snippet": {"title": titulo, "description": descricao, "tags": tags, "categoryId": "20",
                              # título/descrição em PT-BR; o áudio é o da live (inglês nos legendados)
                              "defaultLanguage": "pt-BR", "defaultAudioLanguage": "en" if legendado(i) else "pt-BR"},
+                 # incorporável e com estatísticas públicas (antes ficava desligado: o campo não era enviado)
                  "status": {"privacyStatus": "private", "publishAt": publish_at(quando),
-                            "selfDeclaredMadeForKids": False}}
+                            "selfDeclaredMadeForKids": False, "embeddable": True, "publicStatsViewable": True,
+                            "license": "youtube"}}
         print(f"Enviando {nome(i)} (publica {quando:%d/%m %H:%M})…", flush=True)
         try:
             r = yt.videos().insert(part="snippet,status", body=corpo, media_body=MediaFileUpload(
@@ -580,7 +600,9 @@ def cmd_autoteste():
     assert proximos_horarios(cfg, {h[0]}, agora, 1)[0] == h[1]
     t, d, _ = montar("X" * 95, "legenda #gta6", "Corte da live de Fulano: link", ["gta6"])
     assert len(t) <= 100 and "#Shorts" in d
-    assert montar("CURTO", "a #gta6", "Corte da live de F", ["gta6"])[0] == "CURTO #Shorts"
+    assert montar("CURTO", "a #gta6", "Corte da live de F", ["gta6"])[0] == "CURTO"  # sem #Shorts no título
+    _, _, tg = montar("T", "a", "c", ["gta6", "cortes"], padrao=PADRAO["tags_padrao"])
+    assert tg[:2] == ["gta6", "cortes"] and "GTA 6" in tg and sum(len(x) + 3 for x in tg) <= 480
     fila = [{"mp4": f"x/{l}/corte_0{k}.mp4", "nota": n} for l, k, n in (("a", 1, 90), ("a", 2, 80), ("b", 1, 70))]
     assert [nome(i) for i in intercalar(fila)] == ["a/corte_01", "b/corte_01", "a/corte_02"]
     assert publish_at(datetime(2026, 1, 1, 19, 0, tzinfo=BRT)) == "2026-01-01T22:00:00.000Z"
