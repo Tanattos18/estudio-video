@@ -4,7 +4,7 @@
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
-Vídeo ........: videos-prontoskylladirecao-eletrica.mp4
+Vídeo ........: videos-prontos\akylla\direcao-eletrica.mp4
 Duração ......: 1min20  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 34 MB
 Volume .......: -14,1 LUFS (medido)
 Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
