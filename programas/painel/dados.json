@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "direcao-eletrica",
+      "empresa": "pessoal",
+      "titulo": "Como funciona a direção elétrica",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/direcao-eletrica/roteiro.txt",
+      "notas": "80 s, 9:16, -14,1 LUFS; sensor de torque, central, motor, pinhão e cremalheira",
+      "atualizado": "2026-11-23",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/direcao-eletrica.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/direcao-eletrica.txt"
+        }
+      ]
+    },
+    {
       "id": "botijao-gas",
       "empresa": "pessoal",
       "titulo": "O que tem dentro do botijão de gás",
