@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "olho-humano",
+      "empresa": "pessoal",
+      "titulo": "Como funciona o olho humano por dentro",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/olho-humano/roteiro.txt",
+      "notas": "1min22, -14,2 LUFS, 26 MB; sons só sintetizados",
+      "atualizado": "2026-11-23",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/olho-humano.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/olho-humano.txt"
+        }
+      ]
+    },
+    {
       "id": "direcao-eletrica",
       "empresa": "pessoal",
       "titulo": "Como funciona a direção elétrica",

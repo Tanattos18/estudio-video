@@ -1,0 +1,84 @@
+################################################################################
+  AKYLLA STUDIO  |  OLHO HUMANO
+  Postar em: terça-feira 24/11/2026 às 13h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\akylla\olho-humano.mp4
+Duração ......: 1min22  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 26 MB
+Volume .......: -14,2 LUFS (medido; pico verdadeiro -1,5 dBTP)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como funciona o olho humano por dentro
+Categoria ....: teste (corpo humano)  |  Nº na fila: 32
+Gancho (1º s) : A imagem que chega no fundo do seu olho está de cabeça para baixo
+Resumo .......: Segue um raio de luz que sai de uma árvore e entra no olho em corte 3D: córnea, íris com a pupila abrindo e fechando,
+  cristalino que engorda para perto e afina para longe (com o músculo ciliar), humor vítreo e retina, onde os raios se cruzam e a imagem
+  fica invertida. Mostra bastonetes e cones, o nervo óptico levando sinais elétricos e o cérebro desvirando a imagem.
+Fatos usados .: Córnea faz cerca de dois terços do poder de foco; pupila abre e fecha conforme a luz; cristalino muda de forma (acomodação) pelo
+  músculo ciliar; imagem na retina é invertida; cerca de 120 milhões de bastonetes e 6 milhões de cones; cerca de 1 milhão de fibras no nervo
+  óptico; o cérebro corrige a inversão (conhecimento geral de fisiologia e oftalmologia; números aproximados)
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+A imagem no fundo do seu olho está de cabeça para baixo #shorts
+
+DESCRIÇÃO:
+Por que a imagem no fundo do seu olho está de cabeça para baixo?
+Entre no olho humano e veja o que acontece lá dentro: córnea, pupila, cristalino, retina e nervo óptico até o cérebro.
+
+Sons: todos sintetizados (sem arquivos de terceiros). Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #olhohumano #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+olho humano, como funciona o olho, como a gente enxerga, visão, córnea, pupila, cristalino, retina, nervo óptico, bastonetes e cones, corpo humano por dentro, como funciona, animação 3D, curiosidades
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 24/11/2026 às 13:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Você já tinha ouvido que a imagem no olho fica de cabeça para baixo?
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Por que a imagem no fundo do olho fica de cabeça para baixo? 👁️ Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #olhohumano #corpohumano
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 24/11/2026 às 13:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+A imagem que chega no fundo do seu olho está de cabeça para baixo
+E o seu cérebro desvira tudo, sem você notar
+Vamos seguir um raio de luz até lá dentro
+Ele sai desta árvore e bate primeiro na córnea
+A córnea é a janela transparente da frente
+Sozinha, ela faz cerca de dois terços do foco
+Depois vem a íris, a parte colorida do olho
+No meio dela fica a pupila, um buraco que abre e fecha
+Com muita luz, a pupila fecha, e no escuro, ela abre
+Atrás dela está o cristalino, uma lente de gel
+Para olhar de perto, ele engorda
+Para olhar de longe, ele estica e afina
+Quem muda a forma dele é um músculo minúsculo em volta
+Depois o raio atravessa o humor vítreo, um gel que enche o olho
+E chega na retina, a tela do fundo
+Os raios se cruzam no caminho, e por isso a imagem vira de cabeça para baixo
+Na retina vivem uns cento e vinte milhões de bastonetes, que enxergam no escuro
+E uns seis milhões de cones, que enxergam as cores
+Cada um transforma a luz em um sinal elétrico
+Um milhão de fibras do nervo óptico levam tudo para o cérebro
+O cérebro desvira a imagem, e você vê a árvore em pé
+Tudo isso leva uma fração de segundo
+Agora mesmo, a luz está fazendo esse caminho no seu olho
+E lá no fundo, a imagem continua de cabeça para baixo
