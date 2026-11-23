@@ -1,0 +1,77 @@
+################################################################################
+  AKYLLA STUDIO  |  O QUE TEM DENTRO DO BOTIJÃO DE GÁS
+  Postar em: segunda-feira 23/11/2026 às 21h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\akylla\botijao-gas.mp4
+Duração ......: 1min10  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 37 MB
+Volume .......: -14,1 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: O que tem dentro do botijão de gás
+Categoria ....: casa   |  Nº na fila: 30
+Gancho (1º s) : 13 quilos de gás cabem num botijão porque, lá dentro, ele não é gás
+Resumo .......: O botijão é aberto ao meio e mostra o líquido (propano e butano, uns 24 litros) embaixo e um pouco de gás em cima, tudo sob pressão.
+  Ao abrir o registro do fogão, o gás sai pela válvula, passa pelo regulador (mola e membrana) e vai pela mangueira até a chama.
+  Com a pressão caindo, o líquido ferve e vira gás de novo, esfriando o botijão até formar gelo por fora.
+  Termina com o cheiro colocado de propósito para avisar vazamentos e a volta ao começo: líquido embaixo, gás em cima, válvula no meio.
+Fatos usados .: 13 kg de GLP ≈ 24 litros de líquido (conhecimento geral de engenharia, densidade do GLP perto de 0,55 kg/L); GLP = propano + butano; 1 litro de líquido vira cerca de 250 litros de gás (ordem de grandeza usada pelo setor de GLP); pressão interna várias vezes a do ar; evaporação rouba calor e esfria o botijão; cheiro adicionado de propósito (mercaptana); regulador com mola e membrana.
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+O que tem dentro do botijão de gás? #shorts
+
+DESCRIÇÃO:
+Como 13 quilos de gás cabem num botijão?
+Entre no botijão de gás e veja o que acontece lá dentro: o líquido sob pressão, a válvula, o regulador com mola e membrana e a chama no fogão.
+
+Sons: fogão a gás (shelbyshark, CC0) e bolhas de panela de pressão (eduardogon, CC0), via Freesound/Openverse + sons sintetizados. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #botijaodegas #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+botijão de gás, como funciona, por dentro, animação 3d, gás de cozinha, GLP, propano, butano, regulador de gás, válvula, pressão, curiosidades, ciência, engenharia
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 23/11/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Qual máquina da sua casa você quer ver por dentro?
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Como 13 kg de gás cabem num botijão? 🔥 Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #botijaodegas #casa
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 23/11/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+13 quilos de gás cabem num botijão porque, lá dentro, ele não é gás
+É líquido, uns 24 litros, parados como água
+Vamos abrir esse botijão ao meio
+Embaixo fica o líquido, e em cima, só um pouco de gás
+Ele é líquido porque está espremido: lá dentro, a pressão é várias vezes a do ar
+O gás de cozinha é uma mistura de propano e butano, e os dois viram líquido com facilidade
+1 litro desse líquido vira uns 250 litros de gás
+Por isso cabe tanta coisa num recipiente tão pequeno
+Agora, abro o registro do fogão
+O gás que está em cima sai pela válvula e vai pela mangueira
+Com o gás saindo, a pressão, lá dentro, cai um pouquinho
+E o líquido responde na hora
+Ferve e vira gás de novo, para repor o que saiu
+Para ferver, ele rouba calor do próprio ferro, e o botijão esfria, até congela por fora
+Antes de chegar ao fogão, o gás passa pelo regulador, uma mola e uma membrana que seguram a pressão
+O gás de cozinha não tem cheiro, o cheiro é colocado de propósito, para você notar se vazar
+Líquido embaixo, gás em cima, e uma válvula no meio
+É assim que 13 quilos de gás cabem num botijão

@@ -57,6 +57,18 @@
   ],
   "videos": [
     {
+      "id": "botijao-gas",
+      "empresa": "pessoal",
+      "titulo": "O que tem dentro do botijão de gás",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "",
+      "notas": "1min10, -14,1 LUFS, 9:16. Postar 23/11/2026 21h (YouTube e TikTok)",
+      "atualizado": "2026-11-23",
+      "arquivos": []
+    },
+    {
       "id": "navio-carros-cabem",
       "empresa": "pessoal",
       "titulo": "Quantos carros cabem no maior navio do mundo?",
