@@ -259,6 +259,8 @@ def cmd_fila(cfg):
             print(f"(fora da fila: {live.name} é idioma '{idioma}')")
             continue
         for mp4 in sorted(live.glob("corte_*.mp4")):
+            if ".parcial" in mp4.name:
+                continue  # ainda sendo montado pelo clipper
             i = por_mp4.setdefault(str(mp4), {"mp4": str(mp4), "status": "pendente"})
             i["nota"] = escolhido(i).get("nota", 0)
             if idioma == "en" and not escolhido(i).get("legendas"):

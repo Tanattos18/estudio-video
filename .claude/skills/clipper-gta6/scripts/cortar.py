@@ -469,7 +469,9 @@ def fazer(pasta, modelo_legenda="small"):
                # mantém os fps da live (60 quando ela é 60) e qualidade alta: TikTok/Shorts recomprimem depois
                "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium",
                "-profile:v", "high", "-crf", "16", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart",
-               str(saida.resolve())], cwd=tdir)
+               str(saida.with_suffix(".parcial.mp4").resolve())], cwd=tdir)
+        # só vira corte_XX.mp4 quando termina: PC desligado no meio não deixa vídeo quebrado na pasta
+        saida.with_suffix(".parcial.mp4").replace(saida)
         post = (f"{m.get('titulo', '')}\n\n{m.get('post', '').strip()}\n\n"
                 f"Corte da live de {info.get('uploader') or info.get('channel')}: {info.get('webpage_url') or info['url']}\n")
         saida.with_suffix(".txt").write_text(post, encoding="utf-8")
