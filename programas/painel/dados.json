@@ -760,23 +760,6 @@
       "arquivos": []
     },
     {
-      "id": "recap-demo-kai",
-      "empresa": "pessoal",
-      "titulo": "Demo recap: Kai, o discípulo selado",
-      "etapa": "revisao",
-      "ferramenta": "Remotion",
-      "voz": "Antônio",
-      "roteiro": "remotion/recap-demo-kai/narracao.txt",
-      "notas": "Demo de 62 s no estilo manhwa recap, com história, personagens e desenhos originais (nada da obra de referência). Efeitos sonoros sintetizados.",
-      "atualizado": "2026-11-07",
-      "arquivos": [
-        {
-          "rotulo": "Demo 16:9",
-          "caminho": "outros/demos/recap-demo-kai.mp4"
-        }
-      ]
-    },
-    {
       "id": "lumi-ep03",
       "empresa": "pessoal",
       "titulo": "Lumi e a Tuca: A Torre Mais Alta (canal Lumi Bloquinhos, ep. 3)",

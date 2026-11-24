@@ -36,55 +36,6 @@
       "computedHash": "d8a3783564d7cc295b1e3307cb327f444a89814d506adad8602a43dc3b0fb433",
       "installMode": "copy"
     },
-    "ig-caption-writer": {
-      "source": "sergebulaev/instagram-skills",
-      "sourceType": "github",
-      "skillPath": "skills/ig-caption-writer/SKILL.md",
-      "computedHash": "13aab1ffff84436f273f3b133863b11e95929259bf013e2cb4acd084ced266e1",
-      "installMode": "copy"
-    },
-    "ig-carousel-planner": {
-      "source": "sergebulaev/instagram-skills",
-      "sourceType": "github",
-      "skillPath": "skills/ig-carousel-planner/SKILL.md",
-      "computedHash": "0c5c640ed318b2059632942d4f1d1ffe05822b8c90709485a2437c1a680597b3",
-      "installMode": "copy"
-    },
-    "ig-content-planner": {
-      "source": "sergebulaev/instagram-skills",
-      "sourceType": "github",
-      "skillPath": "skills/ig-content-planner/SKILL.md",
-      "computedHash": "9249542b0271b6989c28248ea2a1e3696b009a157191ead161c4dc992669226d",
-      "installMode": "copy"
-    },
-    "ig-hashtag-strategist": {
-      "source": "sergebulaev/instagram-skills",
-      "sourceType": "github",
-      "skillPath": "skills/ig-hashtag-strategist/SKILL.md",
-      "computedHash": "d375e1be6bfb39160eaea7263ef24e6626503916ed64b819e9a2eae912d890a9",
-      "installMode": "copy"
-    },
-    "ig-hook-extractor": {
-      "source": "sergebulaev/instagram-skills",
-      "sourceType": "github",
-      "skillPath": "skills/ig-hook-extractor/SKILL.md",
-      "computedHash": "8bcc950fff85533e78d14734da291d3586c58f99020b2ab2f185abb2c7929568",
-      "installMode": "copy"
-    },
-    "ig-humanizer": {
-      "source": "sergebulaev/instagram-skills",
-      "sourceType": "github",
-      "skillPath": "skills/ig-humanizer/SKILL.md",
-      "computedHash": "97932087a6f777ae6f1a99c178827e9e89231215a849f24fae49cbc7320493dd",
-      "installMode": "copy"
-    },
-    "ig-repurposer": {
-      "source": "sergebulaev/instagram-skills",
-      "sourceType": "github",
-      "skillPath": "skills/ig-repurposer/SKILL.md",
-      "computedHash": "d63afc01572569ebc1f11c3e9c4bd58493c847c326cca5bea61533bd71d902e5",
-      "installMode": "copy"
-    },
     "media-use": {
       "source": "heygen-com/hyperframes",
       "sourceType": "github",
