@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep17",
+      "empresa": "pessoal",
+      "titulo": "Lumi na Bíblia EP 17: Davi e Golias",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep17/historia.py",
+      "notas": "1 Samuel 17. Eloá acha que é pequena demais. Louvor Com Deus eu posso. Versículo Filipenses 4:13. Postar terça 24/11/2026 às 14:00.",
+      "atualizado": "2026-11-24",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep17-davi-e-golias.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep17-davi-e-golias.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep17.jpg"
+        }
+      ]
+    },
+    {
       "id": "olho-humano",
       "empresa": "pessoal",
       "titulo": "Como funciona o olho humano por dentro",
