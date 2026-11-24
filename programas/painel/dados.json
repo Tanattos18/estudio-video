@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep18",
+      "empresa": "pessoal",
+      "titulo": "Lumi na Bíblia EP 18: Daniel na Cova dos Leões",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep18/historia.py",
+      "notas": "Daniel 6. A turma esquece de orar antes de dormir. Louvor da oração. Versículo 1 Tessalonicenses 5:17. Postar terça 24/11/2026 às 14:00 (mesmo horário marcado no EP 17: conferir).",
+      "atualizado": "2026-11-24",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep18-daniel-na-cova-dos-leoes.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep18-daniel-na-cova-dos-leoes.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep18.jpg"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep17",
       "empresa": "pessoal",
       "titulo": "Lumi na Bíblia EP 17: Davi e Golias",
