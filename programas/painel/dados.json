@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "gastar-bilhao-mil-por-dia",
+      "empresa": "pessoal",
+      "titulo": "Quantos anos para gastar 1 bilhão a R$ 1.000 por dia?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/gastar-bilhao-mil-por-dia.mp4",
+      "notas": "Tamanho de Tudo, formato história com gente (Seu Zé, 2.738 anos). 56 s, -13,9 LUFS. Postar quarta 25/11/2026 09h.",
+      "atualizado": "2026-11-24",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/gastar-bilhao-mil-por-dia.txt"
+        }
+      ]
+    },
+    {
       "id": "velocidade-caracol-luz",
       "empresa": "pessoal",
       "titulo": "Do caracol à luz: a velocidade das coisas",
