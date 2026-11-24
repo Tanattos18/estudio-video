@@ -57,6 +57,18 @@
   ],
   "videos": [
     {
+      "id": "motor-moto",
+      "empresa": "pessoal",
+      "titulo": "Ele pediu uma moto de uma mão só: o motor da Honda por dentro",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "",
+      "notas": "Akylla, história Honda/Fujisawa, 1min19, -14,1 LUFS. Fatos sem checagem online: conferir fontes.md",
+      "atualizado": "2026-11-24",
+      "arquivos": []
+    },
+    {
       "id": "lumi-ep18",
       "empresa": "pessoal",
       "titulo": "Lumi na Bíblia EP 18: Daniel na Cova dos Leões",
