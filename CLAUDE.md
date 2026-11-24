@@ -140,6 +140,13 @@ Com 5 temas pendentes ou menos, ele pede ao Claude mais 25 (Lumi: histórias bí
 (o que só existe na máquina vai antes para um ramo `backup-MAQUINA-DATA` no GitHub e para a Lixeira), refaz as junções, roda o
 `instalar.ps1` (com `-Musica` se faltar o ACE-Step) e confere o login e os 3 canais. Não roda com produção em andamento (trava).
 
+## Formato "história com gente" (Akylla e Tamanho, padrão desde 24/11/2026)
+
+`canais/producao/FORMATO-HISTORIA.md` (aprovado pelo usuário no piloto `canais/akylla/videos/catalisador-historia`, o modelo):
+conflito com pessoa no 1º segundo, história verdadeira (2 fontes), o "por dentro" como reviravolta, comparação brasileira, final em loop;
+cena nova a cada 1-3 s, gente do kit `canais/akylla/base/kit/boneco3d.ts` (boneco próprio, multidão, quadros), legenda grande no
+centro (1-2 palavras), chicote nos cortes, trilha própria do ACE-Step e efeitos em cada ação. Os pedidos dos `.bat` já mandam seguir.
+
 ## Tamanho de Tudo (em produção desde 18/11/2026)
 
 `canais/tamanho`: comparação de escala com números exagerados, 9:16, 45-75 s. Começou como teste (14/11/2026) e virou
