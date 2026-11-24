@@ -1228,6 +1228,27 @@
           "caminho": "lumi/capa-ep14.jpg"
         }
       ]
+    },
+    {
+      "id": "catalisador-historia",
+      "empresa": "pessoal",
+      "titulo": "Roubam essa peça do seu carro em 2 minutos (catalisador, formato história)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/catalisador-historia/narracao.txt",
+      "notas": "PILOTO do formato novo (24/11/2026): história com gente (Eugene Houdry), conflito no 1º segundo, 15 cenas, legenda grande, chicote nos cortes, trilha ACE-Step. Pronto: 1min19, 41 MB, -14,3 LUFS.",
+      "atualizado": "2026-11-24",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/catalisador-historia.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/catalisador-historia.txt"
+        }
+      ]
     }
   ]
 }

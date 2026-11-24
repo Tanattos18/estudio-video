@@ -1,0 +1,84 @@
+################################################################################
+  AKYLLA STUDIO  |  ROUBAM ESSA PEÇA EM 2 MINUTOS (CATALISADOR, PILOTO DO FORMATO HISTÓRIA)
+  Postar em: quando você aprovar o piloto (sugestão: próximo horário livre, 9h, 13h, 18h ou 21h de Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\akylla\catalisador-historia.mp4
+Duração ......: 1min19  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 41 MB
+Volume .......: -14,3 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título "ROUBAM ESSA PEÇA EM 2 MINUTOS" já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: O que o catalisador faz com a fumaça do carro (refeito no formato "história com gente")
+Categoria ....: carro   |  Nº na fila: tema catalisador (piloto; a versão antiga teve 42 visualizações em 4 dias)
+Gancho (1º s) : "Ladrões roubam essa peça do seu carro em menos de dois minutos" + cronômetro na tela
+Resumo .......: Ladrão serra o catalisador de um carro à noite. Volta para Los Angeles nos anos 50: fumaça marrom, gente tossindo;
+                Eugene Houdry culpa o escapamento, inventa a caixa e patenteia em 1956. Ninguém consegue usar: o chumbo da gasolina
+                envenena a peça; quase 20 anos esperando. Por dentro: colmeia, platina, paládio e ródio, 300 °C, os gases virando
+                CO₂, água e nitrogênio. O ródio chegou a 16 vezes o preço do ouro: por isso virou alvo de ladrão. Brasil desde 1992.
+Fatos usados .: patente de Houdry US 2.742.437 (1956) e o smog de LA (Science History Institute; Environment & Society Portal);
+                chumbo envenenava o catalisador (Wikipedia; Science History Institute); roubo em 66 a 90 s (Carfax/Autoblog; ABC30);
+                ródio US$ 28.775 x ouro US$ 1.739 em mar/2021 = 16,5x (EarthDate; Mining.com); Brasil desde 1992 (Autopapo; Vrum).
+                Detalhes em canais\akylla\videos\catalisador-historia\fontes.md
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Roubam essa peça do seu carro em 2 minutos. O motivo começou em 1956
+
+DESCRIÇÃO:
+Por que ladrões serram o catalisador do carro em menos de dois minutos?
+Entre no catalisador e veja o que acontece lá dentro: a colmeia de cerâmica, a platina, o paládio e o ródio, e os gases sujos virando ar mais limpo. E conheça o engenheiro que inventou essa peça olhando para a fumaça de Los Angeles.
+
+Sons: todos sintetizados (sem sons de terceiros). Trilha instrumental gerada localmente com ACE-Step. Animação 3D própria.
+Fontes: Science History Institute; Environment & Society Portal; EarthDate; Mining.com; Autopapo; Vrum.
+
+#comofunciona #pordentro #animacao3d #catalisador #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+catalisador, roubo de catalisador, como funciona o catalisador, ródio, platina, paládio, Eugene Houdry, escapamento, poluição, carro por dentro, curiosidades de carro, animação 3d, akylla studio
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar no horário escolhido (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Você sabia que essa peça vale tanto? Qual outra peça do carro tem uma história assim?
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Roubam essa peça do seu carro em 2 minutos. Sabe por quê? ⏱️ Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #catalisador #carro
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar no horário escolhido (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] Piloto aprovado (formato novo)
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+[ ] Depois de 48 h: comparar visualizações e "% que escolheu assistir" com o catalisador antigo (42 visualizações)
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Ladrões roubam essa peça do seu carro em menos de dois minutos
+E o motivo começa com um engenheiro que tentou limpar o ar de Los Angeles
+Anos cinquenta: a cidade vivia debaixo de uma fumaça marrom que ardia nos olhos
+O francês Eugene Houdry olhou pros carros e apontou o culpado: o escapamento
+Ele inventou uma caixa pra ficar no meio do caminho da fumaça
+E em mil novecentos e cinquenta e seis, patenteou o conversor catalítico
+Só tinha um problema: ninguém conseguiu usar
+A gasolina da época tinha chumbo, e o chumbo envenenava a caixa por dentro
+Foram quase vinte anos esperando a gasolina sem chumbo
+Agora, vamos abrir essa caixa
+Dentro tem uma colmeia de cerâmica, com milhares de canais finos
+As paredes são cobertas com platina, paládio e ródio
+A fumaça passa quente, a uns trezentos graus, e os metais fazem a mágica
+O monóxido de carbono vira gás carbônico, o combustível que sobrou vira água, e o óxido de nitrogênio vira nitrogênio
+São só poucos gramas de metal, mas que metal
+Em dois mil e vinte e um, o ródio chegou a valer umas dezesseis vezes o preço do ouro
+Pronto: a peça que limpa o ar virou alvo de ladrão
+No Brasil, os carros saem de fábrica com catalisador desde mil novecentos e noventa e dois
+E é por isso que tem gente roubando essa peça em menos de dois minutos
