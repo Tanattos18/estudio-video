@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "velocidade-caracol-luz",
+      "empresa": "pessoal",
+      "titulo": "Do caracol à luz: a velocidade das coisas",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/velocidade-caracol-luz.mp4",
+      "notas": "Tamanho de Tudo, formato história com gente; 46 s, -14,1 LUFS; postar ter 24/11 21h",
+      "atualizado": "2026-11-24",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/velocidade-caracol-luz.txt"
+        }
+      ]
+    },
+    {
       "id": "disjuntor",
       "empresa": "pessoal",
       "titulo": "Ele cansou de trocar fusível e inventou o disjuntor",

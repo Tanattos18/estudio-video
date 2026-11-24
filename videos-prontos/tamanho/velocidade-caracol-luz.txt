@@ -1,0 +1,89 @@
+################################################################################
+  TAMANHO DE TUDO (no AKYLLA STUDIO)  |  Do caracol à luz
+  Postar em: terça-feira 24/11/2026 às 21h (Brasília), mesmo horário no YouTube e no TikTok
+  Canal: Akylla Studio (YouTube e TikTok @akylla.studio). Facebook: não posta mais (16/11/2026)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos	amanhoelocidade-caracol-luz.mp4
+Duração ......: 0min46  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 12,1 MB
+Volume .......: -14,1 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA ======================================================================
+Tema .........: Do caracol à luz: a velocidade das coisas
+Tipo .........: velocidade
+Nº na fila ...: 8
+Gancho (1º s) : Caracol sai de SP e chega no Rio em 1 ano
+Degraus ......: pessoa 5 km/h; carro 110 km/h; avião 840 km/h; foguete em órbita 28.000 km/h
+Revelação ....: a luz, 1,08 bilhão de km/h, vai de SP ao Rio 750 vezes por segundo
+Loop .........: "E o caracol ainda nem saiu de São Paulo" (volta à cena do começo)
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Caracol: ~47 m/h (dito "uns 50") | fonte 1: Wikipedia, Metre per hour https://en.wikipedia.org/wiki/Metre_per_hour | fonte 2: Phys.org, Univ. de Exeter 2013 https://phys.org/news296463879.html
+Carro: 110 km/h | fonte 1: Canaltech https://canaltech.com.br/veiculos/quais-os-limites-de-velocidade-no-brasil-227782/ | fonte 2: Garagem360 https://garagem360.com.br/?p=297392
+Avião (737): ~840 km/h | fonte 1: The Flying Engineer https://theflyingengineer.com/how-fast-does-a-boeing-737-fly/ | fonte 2: SlashGear https://www.slashgear.com/1946035/boeing-737-top-speed-why-pilots-rarely-go-that-fast
+Órbita baixa: ~7,8 km/s = 28.000 km/h | fonte 1: Space.com https://www.space.com/low-earth-orbit | fonte 2: Smithsonian https://howthingsfly.si.edu/media/how-fast-does-spacecraft-orbit
+Luz: 299.792.458 m/s = 1,08 bilhão km/h | fonte 1: NIST https://physics.nist.gov/cuu/Constants/Value/c.html | fonte 2: definição do metro no SI (CGPM 1983)
+Pessoa andando: 5 km/h | fonte 1: marcha adulta típica (conhecimento geral; sem link conferido) | fonte 2: idem
+Contas .......: 400.000 m / 47 m/h = 8.511 h = ~355 dias. Luz: 299.792 km/s / 400 km = ~750 vezes por segundo. 5.000 m/h / 50 m/h = 100x. 299.792,458 x 3600 = 1.079.252.849 km/h.
+Ressalvas ....: "estimativas variam" (o estudo de Exeter mediu ~1 m/h de topo no campo; usamos ~47 m/h); distância SP-RJ arredondada em 400 km; a cena do Dani é "na imaginação"; pessoa 5 km/h sem segunda fonte com link.
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Caracol sai de SP e chega no Rio em 1 ano. E a luz?
+
+DESCRIÇÃO:
+Um caracol sai de São Paulo agora e chega ao Rio daqui a quase um ano. E a luz?
+Do caracol ao foguete até a luz: veja o salto de velocidade que ninguém imagina.
+
+Sons: todos sintetizados (sem terceiros) + trilha instrumental original gerada com ACE-Step local. Animação própria.
+Fontes: Wikipedia (Metre per hour); Phys.org (Univ. de Exeter); Canaltech; Garagem360; The Flying Engineer; SlashGear; Space.com; Smithsonian; NIST (velocidade da luz)
+
+#escala #comparacao #curiosidades #animacao3d #velocidade #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+velocidade da luz, caracol, velocidade, curiosidades, comparação, escala, foguete, avião, São Paulo, Rio de Janeiro, ciência, animação 3D
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 24/11/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: "Qual coisa lenta você quer ver correndo contra a luz?"
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Caracol sai de SP e chega no Rio em 1 ano. A luz faz isso 750 vezes por segundo 🐌
+#escala #comparacao #curiosidades #velocidade
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 24/11/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. CHECKLIST E MEDIÇÃO ======================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais	amanho\README.md, seção 3)
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+Um caracol sai de São Paulo agora
+E chega ao Rio daqui a quase um ano
+Isso mesmo, quatrocentos quilômetros em trezentos e cinquenta dias
+Ele anda uns cinquenta metros por hora
+Uma pessoa caminhando faz cinco quilômetros por hora
+Cem vezes mais rápida que o caracol
+O carro na estrada chega a cento e dez
+O avião passa de oitocentos
+Em órbita, um foguete voa a vinte e oito mil quilômetros por hora
+Parece o limite, né
+E não é
+A luz faz um bilhão e oitenta milhões de quilômetros por hora
+Em um segundo, ela vai de São Paulo ao Rio setecentas e cinquenta vezes
+Enquanto o caracol dá um passinho
+a luz já foi ao Rio setecentas vezes
+E o caracol ainda nem saiu de São Paulo
