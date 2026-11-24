@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "disjuntor",
+      "empresa": "pessoal",
+      "titulo": "Ele cansou de trocar fusível e inventou o disjuntor",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/disjuntor/narracao.txt",
+      "notas": "Formato história com gente: Hugo Stotz 1924, lâmina + ímã por dentro, 1.186 incêndios (Abracopel 2024). 89 s, -14 LUFS. Postar 24/11/2026 18h.",
+      "atualizado": "2026-11-24",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/disjuntor.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/disjuntor.txt"
+        }
+      ]
+    },
+    {
       "id": "motor-moto",
       "empresa": "pessoal",
       "titulo": "Ele pediu uma moto de uma mão só: o motor da Honda por dentro",

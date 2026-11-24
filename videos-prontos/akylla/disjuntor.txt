@@ -1,0 +1,76 @@
+################################################################################
+  AKYLLA STUDIO  |  DISJUNTOR
+  Postar em: terça-feira 24/11/2026 às 18h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontoskylla\disjuntor.mp4
+Duração ......: 1min29  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 29 MB
+Volume .......: -14,0 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como o disjuntor desarma e salva a casa
+Categoria ....: casa   |  Nº na fila: 34
+Gancho (1º s) : Em 1924, um alemão cansou de trocar fusível queimado
+Resumo .......: Hugo Stotz, dono de uma fábrica em Mannheim, cansa de ver o fusível (um fio fino que derrete no curto) ir pro lixo depois de salvar a casa uma vez. Com o engenheiro Heinrich Schachtner, patenteia em novembro de 1924 o disjuntor religável. Por dentro: a lâmina de dois metais que entorta com a sobrecarga e a bobina que vira ímã no curto-circuito. Fecha com os 1.186 incêndios elétricos de 2024 no Brasil e a alavanca que só volta pra cima.
+Fatos usados .: Patente de 9/11/1924 de Hugo Stotz e Heinrich Schachtner, disjuntor com disparo térmico (bimetal) e magnético (bobina) religável (ABB, VDE, Meile der Innovationen); fusível é de uso único (ABB); 1.186 incêndios de origem elétrica em 2024 no Brasil (Abracopel, via Cenário Energia e Canal Solar); 1.186/366 = 3,2 por dia e um a cada 7,4 h (conta nossa); funcionamento do bimetal e da bobina: conhecimento geral de engenharia. Fontes completas em canais/akylla/videos/disjuntor/fontes.md
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Ele cansou de trocar fusível e inventou o disjuntor #shorts
+
+DESCRIÇÃO:
+Por que o disjuntor desarma, e por que isso é bom?
+Entre na história de 1924 e veja o que acontece lá dentro: a lâmina de dois metais que entorta com o calor, a bobina que vira ímã no curto-circuito e o número de incêndios elétricos no Brasil.
+
+Sons: sons sintetizados próprios (nenhum efeito de terceiros). Trilha original gerada com ACE-Step. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #disjuntor #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+disjuntor, como funciona o disjuntor, fusível, curto-circuito, sobrecarga, quadro de luz, instalação elétrica, segurança elétrica, incêndio elétrico, Hugo Stotz, história da eletricidade, animação 3D, como funciona, por dentro
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 24/11/2026 às 18:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Seu disjuntor já desarmou alguma vez? Foi no chuveiro, no forno ou no ferro?
+
+== 4. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Por que o disjuntor desarma sozinho? A história por trás dele 🔌 Entre e veja o que acontece lá dentro.
+#comofunciona #pordentro #animacao3d #disjuntor #casa
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 24/11/2026 às 18:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Em mil novecentos e vinte e quatro, um alemão cansou de trocar fusível queimado
+Hugo Stotz tinha uma fábrica de aparelhos elétricos em Mannheim, na Alemanha
+Naquela época, a casa era protegida por um fio fino de metal, o fusível
+Deu curto, o fio derretia, a luz apagava, e o fusível ia pro lixo
+Ele salvava a casa uma vez só, e depois morria
+Stotz e o engenheiro Heinrich Schachtner pensaram: e se a proteção pudesse voltar ao trabalho?
+Em novembro de mil novecentos e vinte e quatro, eles registraram a patente do disjuntor
+Agora, vamos abrir essa caixa
+Primeiro, a sobrecarga: chuveiro, forno e ferro ligados juntos no mesmo fio
+A corrente sobe e esquenta uma lâmina feita de dois metais colados
+Um metal dilata mais que o outro, a lâmina entorta e solta a trava, e a casa desarma
+Isso leva de segundos a minutos, o tempo que o fio ainda aguenta
+Agora o curto-circuito: a corrente explode e não dá tempo de esperar a lâmina esquentar
+Uma bobina vira um ímã forte, puxa a trava, e desarma em poucos milésimos de segundo
+Duas proteções numa caixinha só: o calor pro lento, o ímã pro rápido
+No Brasil, a Abracopel contou mil cento e oitenta e seis incêndios de origem elétrica em dois mil e vinte e quatro
+São quase três por dia, um a cada sete horas e meia
+Disjuntor que desarma toda hora não está com defeito, está trabalhando
+Trocar por um maior tira a proteção dos fios e deixa o fogo entrar
+Um fio que morria pra te salvar virou uma alavanca que só volta pra cima
