@@ -66,6 +66,24 @@ foreach ($repo in '.', 'canais') {
   Passo "1. $($nome): conferindo o git"
   $f = Git $repo 'fetch -q origin'
   if ($LASTEXITCODE) { Write-Host "   Sem acesso ao GitHub: $($f -join ' '). Nada foi mexido." -ForegroundColor Red; exit 1 }
+  # Regra do usuário (24/11/2026): vídeo já postado sai das pastas. O que foi apagado em videos-prontos é de propósito:
+  # o apagamento vai para o GitHub (não volta na atualização) e o outro notebook também fica limpo.
+  if ($repo -eq '.') {
+    $postados = @(Git $repo 'ls-files --deleted -- videos-prontos' | Where-Object { $_ -and $_ -notmatch '^(warning|fatal):' })
+    if ($postados.Count) {
+      Write-Host "   $($postados.Count) arquivo(s) de vídeos já postados foram apagados aqui: o apagamento vai para o GitHub"
+      if (-not $Simular) {
+        Git $repo 'add -u -- videos-prontos' | Out-Null
+        $msg = Join-Path $env:TEMP 'estudio-postados-msg.txt'
+        [IO.File]::WriteAllText($msg, "Remove vídeos já postados de videos-prontos ($env:COMPUTERNAME, $quando)", (New-Object Text.UTF8Encoding $false))
+        Git $repo "commit -q --no-verify -F `"$msg`"" | Out-Null
+        Git $repo 'pull -q --rebase origin main' | Out-Null
+        $saida = Git $repo 'push -q origin HEAD:main'
+        if ($LASTEXITCODE) { Write-Host "   Não consegui enviar o apagamento: $($saida -join ' '). Nada foi mexido." -ForegroundColor Red; exit 1 }
+      }
+      $resumo.Add("estúdio: $($postados.Count) arquivo(s) de vídeos postados apagados também no GitHub")
+    }
+  }
   $soAqui = @(Git $repo 'log --oneline origin/main..HEAD' | Where-Object { $_ })
   $mudados = @(Git $repo 'diff --name-only HEAD' | Where-Object { $_ -and $_ -notmatch '^(warning|fatal):' })
   $novos = @(Git $repo 'ls-files --others --exclude-standard' | Where-Object { $_ -and $_ -notmatch '^(warning|fatal):' })

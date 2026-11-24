@@ -139,6 +139,8 @@ Com 5 temas pendentes ou menos, ele pede ao Claude mais 25 (Lumi: histórias bí
 `Atualizar estudio.bat` (`programas/bat/atualizar-pasta.ps1`, `-Simular` só mostra): deixa a pasta igual ao GitHub nos dois repositórios
 (o que só existe na máquina vai antes para um ramo `backup-MAQUINA-DATA` no GitHub e para a Lixeira), refaz as junções, roda o
 `instalar.ps1` (com `-Musica` se faltar o ACE-Step) e confere o login e os 3 canais. Não roda com produção em andamento (trava).
+**Regra do usuário: vídeo já postado sai das pastas** (MP4, `.txt`, capa) e do git: arquivo apagado em `videos-prontos` é de
+propósito; o atualizador envia o apagamento ao GitHub em vez de restaurar. Toda atualização os `.bat` pegam do git.
 
 ## Formato "história com gente" (Akylla e Tamanho, padrão desde 24/11/2026)
 
