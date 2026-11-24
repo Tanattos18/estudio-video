@@ -1,6 +1,6 @@
 ---
 name: canal-por-dentro
-description: Produz e agenda sozinho os vídeos do canal "como funciona por dentro" (Akylla Studio) seguindo as políticas do canal, e guarda cada ideia ou correção nova do usuário nessas políticas. Use quando o usuário pedir o próximo vídeo do canal, passar um tema, pedir para agendar mais vídeos, mexer na lista de temas, ou der uma ideia, crítica ou regra nova sobre o Akylla (visual, nicho, tela, voz, horários).
+description: Produz os vídeos do canal "como funciona por dentro" (Akylla Studio) no formato "história com gente" seguindo as políticas do canal, e guarda cada ideia ou correção nova do usuário nessas políticas. Use quando o usuário pedir o próximo vídeo do canal, passar um tema, mexer na lista de temas, ou der uma ideia, crítica ou regra nova sobre o Akylla (visual, nicho, tela, voz, horários). O usuário posta sozinho: a skill não publica nem agenda.
 ---
 
 # Canal "como funciona por dentro" (Akylla Studio)
@@ -33,5 +33,11 @@ node scripts/politicas.mjs adicionar 3 "Peças girando sempre com desfoque de mo
 
 ## 3. Produzir
 
-Siga `canais/akylla/PROCESSO.md` do início ao fim, sem pedir aprovação, aplicando as políticas. Tema fora da lista:
+**Formato desde 24/11/2026: "história com gente"** (`canais/producao/FORMATO-HISTORIA.md`). Copie o modelo
+`canais/akylla/videos/catalisador-historia`: conflito com pessoa no 1º segundo, história verdadeira (2 fontes), o "por dentro"
+como reviravolta, cenas a cada 1-3 s com o kit `base/kit/boneco3d.ts`, legenda grande, trilha própria do ACE-Step.
+**Não publique nem agende**: o usuário posta pelo `.txt` de postagem (`canais/producao/modelo-postagem-akylla.txt`).
+
+
+Siga `canais/akylla/PROCESSO.md` até o render e a conferência (pule agendar e postar), sem pedir aprovação, aplicando as políticas. Tema fora da lista:
 `node scripts/fila.mjs adicionar` e produza esse. Na conferência, use a seção 6 das políticas como lista de checagem.

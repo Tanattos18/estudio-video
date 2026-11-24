@@ -1,13 +1,14 @@
 # Estúdio de Vídeo (custo zero)
 
 Estúdio local para criar vídeos com animação 3D, narração, músicas e legendas, sem assinatura e sem marca d'água.
-Produz hoje dois canais automaticamente, um vídeo por vez:
+Produz hoje estes canais automaticamente, um vídeo por vez (o GitHub é a fonte da verdade; vídeo já postado sai das pastas):
 
 | Canal | O que é | Formato |
 | --- | --- | --- |
-| **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 60 a 90 s, YouTube Shorts + TikTok + Reels do Facebook |
+| **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 60 a 90 s, YouTube Shorts + TikTok, formato "história com gente" |
 | **Tamanho de Tudo** | comparação de escala com números exagerados ("quantos carros pesam um avião?"). Em produção desde 18/11/2026, postado no Akylla | 9:16, 45 a 75 s, no Akylla Studio |
-| **Lumi Bloquinhos** | canal infantil (3 a 6 anos): a turma Lumi, Eloá e Miguel num mundo de blocos, com música e "Lumi ensina" (inglês) | 16:9, episódios de 6 a 8 min, YouTube |
+| **Lumi Bloquinhos** | canal infantil evangélico, série "Lumi na Bíblia": a turma Lumi, Eloá e Miguel visita as histórias da Bíblia como turista, com louvor e o "Versículo da Lumi" | 16:9, episódios de 6 a 8 min, YouTube |
+| **Cortes (DKS GAMES)** | cortes de lives de games em PT-BR viram Shorts, postados pelo `Postar shorts.bat` | 9:16, Shorts |
 
 Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `projetos-avulsos\`.
 
@@ -22,6 +23,8 @@ Na pasta do estúdio, dê dois cliques em:
 | **`Fazer video Akylla.bat`** | o próximo tema da fila do Akylla |
 | **`Fazer video Lumi.bat`** | o próximo episódio da Lumi |
 | **`Fazer video Tamanho.bat`** | o próximo vídeo do Tamanho de Tudo (sem limite; com 5 temas ou menos na fila, entram mais 25) |
+| **`Fazer cortes.bat`** / **`Postar shorts.bat`** | cortes de lives (DKS GAMES) e a postagem dos Shorts |
+| **`Atualizar estudio.bat`** | deixa a pasta igual ao GitHub (traz as atualizações, conserta as pastas, instala o que falta). Rode antes de produzir em outro notebook |
 | **`Verificar estudio.bat`** | confere se tudo está instalado (não gasta o plano). Use depois de instalar ou se algo falhar |
 | **`Abrir painel.bat`** | painel com todos os vídeos (http://127.0.0.1:4173) |
 
@@ -32,7 +35,7 @@ Os dois "Fazer video" mostram um menu:
 - **C**: só confere os programas.
 
 Nada é publicado: **você posta**. Cada vídeo sai com um **`.txt` de postagem** ao lado, com tudo pronto: data e hora
-sugeridas, título, descrição, tags, legenda do TikTok, texto do Facebook, cada configuração das redes e um checklist.
+sugeridas, título, descrição, tags, legenda do TikTok, cada configuração do YouTube e do TikTok e um checklist. Depois de postar, apague o MP4, o `.txt` e a capa: o git acompanha.
 Quando termina, a pasta dos vídeos abre sozinha.
 
 | Canal | Onde ficam o vídeo, o .txt e a capa |
@@ -51,7 +54,8 @@ Leva de 30 min a 2 h por vídeo, com o computador ligado. Os logs ficam em `logs
    com o que tem aqui.
 3. Escolhe o vídeo:
    - Akylla: termina o tema que ficou pela metade ou pega o próximo da fila, no próximo horário livre (9h, 13h, 18h, 21h).
-   - Lumi: o primeiro episódio ainda não feito. Episódio já começado continua **com o tema que já tem**.
+   - Lumi: a próxima história da fila (`canais\lumi\temas\historias.json`). Episódio já começado continua **com a história que já tem**.
+   - O que já foi feito vem do status da fila no git, nunca do MP4.
 4. Chama o Claude Code numa sessão nova e curta, com regras para gastar pouco.
 5. **Só tenta de novo se o limite do plano acabou** (espera 30 min e continua). Se a sessão parar por qualquer outro
    motivo, ele **para e mostra o motivo** (as últimas linhas do log) em vez de repetir o mesmo erro.
@@ -66,8 +70,9 @@ ou já tem outra janela produzindo.
 | --- | --- |
 | `config.json` | modelo do Claude (`sonnet` gasta menos; `opus` capricha mais), horários, esperas |
 | `regras-comuns.md` | regras para economizar o limite e o mapa das pastas para o Claude |
-| `pedido-akylla.md`, `pedido-lumi.md` | o pedido que vai para o Claude em cada vídeo |
-| `modelo-postagem-akylla.txt`, `modelo-postagem-lumi.txt` | o formato do `.txt` de postagem |
+| `pedido-*.md` | o pedido que vai para o Claude em cada vídeo |
+| `FORMATO-HISTORIA.md` | o formato "história com gente" do Akylla e do Tamanho (padrão desde 24/11/2026) |
+| `modelo-postagem-*.txt` | o formato do `.txt` de postagem |
 | `canais\akylla\POLITICAS.md`, `canais\lumi\POLITICAS.md`, `canais\tamanho\POLITICAS.md` | as regras de cada canal (nicho, visual, voz, música) |
 
 ---

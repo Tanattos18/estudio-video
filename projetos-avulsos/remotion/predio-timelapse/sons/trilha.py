@@ -14,5 +14,5 @@ pedido = {
 with tempfile.TemporaryDirectory(dir=r"C:\estudio-video") as d:
     (Path(d) / "trilha.json").write_text(json.dumps(pedido), encoding="utf-8")
     subprocess.run([str(BASE / "build" / "ace-synth.exe"), "--models", str(BASE / "models"), "--request", "trilha.json", "--device", "CPU"], cwd=d, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    shutil.copy(Path(d) / "trilha0.mp3", AQUI / "trilha.mp3")
+    shutil.copy(Path(d) / "trilha0.mp3", AQUI.parent / "public" / "trilha.mp3")  # direto onde o vídeo usa
 print("trilha pronta")

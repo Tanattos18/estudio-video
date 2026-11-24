@@ -23,7 +23,7 @@ não há o problema da IA de vídeo, que desenha "nove prédios diferentes".
   - A linha do tempo está em `atualizar(t)`, separada por etapa.
   - A câmera é `POS`/`ALVO`/`FOV`, com um ponto a cada 10 s.
 - `src/Root.tsx`: o título inicial, a frase final, a vinheta e o áudio.
-- `sons/trilha.py` gera a trilha orquestral crescente no ACE-Step (local, uns 15 min na CPU), em `sons/trilha.mp3`. Copie para `public/`.
+- `sons/trilha.py` gera a trilha orquestral crescente no ACE-Step (local, uns 15 min na CPU), direto em `public/trilha.mp3`.
 - `sons/obra.py` gera os sons da obra sintetizados em `public/sons.wav`. Rode com:
   `PYTHONPATH=../../../canais/akylla/base ../../../programas/voz/.venv/Scripts/python sons/obra.py`
 - `node_modules` é uma junção para `canais/akylla/node_modules`. Se faltar, recrie com:

@@ -39,8 +39,8 @@ A pasta do estúdio foi reorganizada em 14/11/2026. Leia antes de tudo:
 | Regras gerais do estúdio (custo zero, voz, armadilhas) | `CLAUDE.md` na raiz |
 | Políticas do canal Akylla (obrigatório ler) | `canais/akylla/POLITICAS.md` (ou `node scripts/politicas.mjs` a partir de `canais/`) |
 | Processo passo a passo de um vídeo Akylla | `canais/akylla/PROCESSO.md` |
-| Estratégia visual 3D | `canais/akylla/ESTRATEGIA-VISUAL.md` |
-| Nicho aprovado (60% carro e moto, 30% casa, **10% tema de teste**) | `canais/akylla/NICHO-AKYLLA.md` |
+| Estratégia visual 3D | `canais/akylla/estudos/ESTRATEGIA-VISUAL.md` |
+| Nicho aprovado (60% carro e moto, 30% casa, **10% tema de teste**) | `canais/akylla/estudos/NICHO-AKYLLA.md` |
 | Fila de temas | `node scripts/fila.mjs proximo` / `adicionar ARQUIVO.json` (a partir de `canais/`) |
 | Peças 3D prontas do Akylla | `canais/akylla/base/` (`visual3d.ts`, `tres.ts`, `camera.ts`, `mat.ts`, `tela.tsx`, `ui.tsx`, `sons.py`) e `base/biblioteca/carro.ts` |
 | Vídeos Akylla já feitos (modelos que dá para reaproveitar) | `canais/akylla/videos/` (ex.: `boeing-747`, `burj-khalifa`, `canal-do-panama`, `submarino`, `foguete`, `turbina-aviao`) |

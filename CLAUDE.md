@@ -43,7 +43,7 @@ comercial) aceita pelo usuário em 04/11/2026: não usar a voz clonada em anúnc
 | Verificar | `cd projetos-avulsos/hyperframes/NOME && npx --prefix ../../../programas/hyperframes hyperframes check --json` |
 | Fotos de conferência | `... hyperframes snapshot --at 1,3,5 --no-end --output <pasta temporária>` |
 | Renderizar | `... hyperframes render --fps 30 --quality delivery -o ../../../videos-prontos/outros/NOME.mp4` |
-| Efeitos sonoros reais (CC0) | skill `sons-openverse`: `cd canal && python scripts/sons_openverse.py buscar "whoosh"` / `baixar ID --nome x`; na mixagem `Mix.amostra()` e `Mix.fundo()` (créditos em `canais/sons/biblioteca/creditos.json`) |
+| Efeitos sonoros reais (CC0) | skill `sons-openverse`: `cd canais && python scripts/sons_openverse.py buscar "whoosh"` / `baixar ID --nome x`; na mixagem `Mix.amostra()` e `Mix.fundo()` (créditos em `canais/sons/biblioteca/creditos.json`) |
 | Assistir vídeo de referência | skill `watch`: `python .claude/skills/watch/scripts/watch.py URL-ou-arquivo --out-dir <pasta temporária>` (quadros + legendas, tudo local) |
 
 - Vozes PT-BR instaladas: `faber`, `cadu`, `jeff` (masculinas). Amostras em `programas/voz/amostras/`.
@@ -172,9 +172,10 @@ as empresas do usuário e para os clientes de TI dele. **Ao criar um vídeo, reg
 e atualize `etapa` (ideia, roteiro, producao, revisao, aprovado, publicado) enquanto avança: o painel atualiza
 sozinho a cada 5 s. Caminhos de `arquivos` são relativos a `videos-prontos/`; `roteiro` é relativo à raiz do estúdio.
 Vídeo pronto entra em `revisao`; só o usuário move para `aprovado`/`publicado`.
-Exceção autorizada pelo usuário em 06/11/2026: vídeos do canal "como funciona por dentro" (Akylla Studio) feitos a partir de um tema que ele passar são publicados direto, sem aprovação, e vão para `publicado`.
-Antes de publicar, conferir quadros, áudio e o canal ativo no navegador (o Chrome dele tem outros canais). Isso não vale para outros vídeos do estúdio.
-Sistema desse canal: pasta `canais/akylla/` (repositório privado próprio `canais/`, fora do Git do estúdio) e skill `canal-por-dentro`. Fila de temas em `canais/akylla/temas/temas.json`, 2 vídeos por dia agendados às 7h e 19h no YouTube e TikTok (Kwai fora do plano). Nada de voz ou imagem de terceiros nesse repositório.
+Desde 13/11/2026 **o usuário posta sozinho** pelo `.txt` de postagem (a antiga publicação direta do Akylla acabou); só os Shorts de
+cortes (DKS GAMES) são postados pelo `Postar shorts.bat`. Akylla: pasta `canais/akylla/` (repositório `canais/`, fora do Git do estúdio)
+e skill `canal-por-dentro`; fila em `canais/akylla/temas/temas.json`; horários sugeridos 9h, 13h, 18h e 21h, YouTube e TikTok
+(sem Facebook desde 16/11/2026). Nada de voz ou imagem de terceiros nesse repositório.
 
 ## Preferências do usuário
 
