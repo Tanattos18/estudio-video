@@ -1,0 +1,86 @@
+################################################################################
+  TAMANHO DE TUDO (no AKYLLA STUDIO)  |  LESMA DO OIAPOQUE AO CHUÍ
+  Postar em: quinta-feira 26/11/2026 às 09h (Brasília), mesmo horário no YouTube e no TikTok
+  Canal: Akylla Studio (YouTube e TikTok @akylla.studio). Facebook: não posta mais (16/11/2026)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\tamanho\lesma-oiapoque-chui.mp4
+Duração ......: 0min54  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 14,7 MB
+Volume .......: -14,0 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA ======================================================================
+Tema .........: Uma lesma saindo do Oiapoque: quanto tempo até o Chuí?
+Tipo .........: distância
+Nº na fila ...: 12
+Gancho (1º s) : Quanto tempo uma lesma leva do Oiapoque ao Chuí?
+Degraus ......: carro (pouco mais de 2 dias) → pessoa a pé (35 dias) → lesma (48 m/h: 1 km por dia, 420 km por ano) → metade do caminho em 5 anos
+Revelação ....: quase 10 anos sem parar; o Tito, que tinha 6 anos, chega aos 16
+Loop .........: "Quanto tempo leva uma lesma do Oiapoque ao Chuí? Quase dez anos. E o Tito, já sabe o que vai ser quando crescer?"
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Oiapoque–Chuí em linha reta: ~4.176 km (arredondado "cerca de 4.200 km") | fonte 1: distanciascidades.com/distancia-oiapoque-chui-36538.html | fonte 2: auditorioibirapuera.com.br/qual-a-distancia-em-linha-reta-do-oiapoque-ao-chui/
+Velocidade da lesma/caracol de jardim: 0,03 mph ≈ 48 m/h | fonte 1: World Almanac 1999 via hypertextbook.com/facts/1999/AngieYee.shtml | fonte 2: Olhar Digital, olhardigital.com.br/curiosidades/2026/07/03/a-que-velocidade-os-caracois-se-movem/ (~50 m/h)
+Contas .......: 48 m/h x 24 h = 1.152 m/dia (~1 km); x 365 = 420 km/ano; 4.176.000 m / 48 = 87.000 h = 3.625 dias = 9,9 anos; metade (2.100 km) em 5 anos; carro 4.176/80 = 52 h; a pé 4.176/5 = 835 h = 35 dias; Tito 6 + ~10 = 16 anos
+Ressalvas ....: "estimativas variam" e "só na imaginação" (lesma de verdade descansa e foge do sol, levaria bem mais); linha reta, não a estrada (~5.500 km)
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Lesma do Oiapoque ao Chuí: quanto tempo?
+
+DESCRIÇÃO:
+Quanto tempo uma lesma leva do Oiapoque ao Chuí?
+O Tito tinha 6 anos quando ela saiu. Quantos ele terá quando ela chegar?
+
+Sons: Sem efeitos de terceiros: todos os sons sintetizados; trilha instrumental própria (ACE-Step local). Animação própria.
+Fontes: distanciascidades.com; auditorioibirapuera.com.br; World Almanac 1999 (hypertextbook.com); Olhar Digital
+
+#escala #comparacao #curiosidades #animacao3d #lesma #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+lesma, oiapoque, chuí, brasil, distância, escala, comparação, curiosidades, animal mais lento, geografia, tamanho de tudo
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 26/11/2026 às 09:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: "E se a lesma fosse até a Lua? Comenta qual viagem você quer ver comparada!"
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Quanto tempo uma lesma leva do Oiapoque ao Chuí? 🐌
+#escala #comparacao #curiosidades #lesma
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 26/11/2026 às 09:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. CHECKLIST E MEDIÇÃO ======================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+Tito tem seis anos e acabou de entrar na escola
+No mesmo dia, uma lesma sai do Oiapoque
+O destino dela é o Chuí, lá no Rio Grande do Sul
+Em linha reta, são cerca de quatro mil e duzentos quilômetros
+Um carro faz isso em pouco mais de dois dias
+Uma pessoa andando sem parar leva trinta e cinco dias
+Já a lesma anda uns quarenta e oito metros por hora, e as estimativas variam
+Em um dia, pouco mais de um quilômetro
+Em um ano, quatrocentos e vinte
+Em cinco anos, metade do caminho
+Sem parar, sem dormir, quase dez anos
+Quando ela chega ao Chuí, o Tito já tem dezesseis anos
+Só na imaginação, claro
+Lesma de verdade descansa e foge do sol, então levaria bem mais
+Quanto tempo leva uma lesma do Oiapoque ao Chuí
+Quase dez anos
+E o Tito, já sabe o que vai ser quando crescer

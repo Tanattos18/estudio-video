@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "lesma-oiapoque-chui",
+      "empresa": "pessoal",
+      "titulo": "Uma lesma saindo do Oiapoque: quanto tempo até o Chuí?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/lesma-oiapoque-chui.mp4",
+      "notas": "Tamanho de Tudo, 54 s, -14 LUFS. Postar quinta 26/11/2026 09h.",
+      "atualizado": "2026-11-25",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/lesma-oiapoque-chui.txt"
+        }
+      ]
+    },
+    {
       "id": "chuveiro-agua-vida",
       "empresa": "pessoal",
       "titulo": "Quanta água um chuveiro gasta numa vida de banhos?",
