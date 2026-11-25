@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "radar-velocidade",
+      "empresa": "pessoal",
+      "titulo": "Ele inventou o radar pra correr mais rápido",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/radar-velocidade/narracao.txt",
+      "notas": "Formato história (Gatsonides + laços de cobre). 1min13, -14,2 LUFS. Postar quarta 25/11 13h.",
+      "atualizado": "2026-11-25",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/radar-velocidade.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/radar-velocidade.txt"
+        }
+      ]
+    },
+    {
       "id": "gastar-bilhao-mil-por-dia",
       "empresa": "pessoal",
       "titulo": "Quantos anos para gastar 1 bilhão a R$ 1.000 por dia?",
