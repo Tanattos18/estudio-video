@@ -5,7 +5,7 @@
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
-Vídeo ........: videos-prontos	amanho\geladeiras-empilhadas-ano.mp4
+Vídeo ........: videos-prontos\tamanho\geladeiras-empilhadas-ano.mp4
 Duração ......: 0min53  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 15 MB
 Volume .......: -14,1 LUFS (medido)
 Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
