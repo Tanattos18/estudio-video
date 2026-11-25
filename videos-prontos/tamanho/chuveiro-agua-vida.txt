@@ -1,0 +1,90 @@
+################################################################################
+  TAMANHO DE TUDO (no AKYLLA STUDIO)  |  QUANTA ÁGUA UM CHUVEIRO GASTA NUMA VIDA
+  Postar em: quarta-feira 25/11/2026 às 21h (Brasília), mesmo horário no YouTube e no TikTok
+  Canal: Akylla Studio (YouTube e TikTok @akylla.studio). Facebook: não posta mais (16/11/2026)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos	amanho\chuveiro-agua-vida.mp4
+Duração ......: 0min52  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 24,0 MB
+Volume .......: -14,0 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA ======================================================================
+Tema .........: Quanta água um chuveiro gasta numa vida inteira de banhos?
+Tipo .........: volume
+Nº na fila ...: 11
+Gancho (1º s) : Banho de 15 min, 75 anos: quanta água?
+Degraus ......: 1 banho = 135 litros; 1 caixa d'água de mil litros = 7 banhos; 1 ano = quase 50 caixas; 10 anos = quase 500; 40 anos = 2.000 caixas
+Revelação ....: 75 anos de banho = 3,7 milhões de litros = uma piscina olímpica e mais metade de outra (a história imaginária da Dona Cida)
+Loop .........: "Quanta água cabe numa vida de banhos? Uma piscina e meia. E o banho de hoje, quanto vai ser?"
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Banho de 15 min com chuveiro aberto: cerca de 135 litros (estimativas vão de 135 a 150) | fonte 1: Serasa, citando a Sabesp (serasa.com.br/blog/como-economizar-agua-confira-10-dicas-praticas/) | fonte 2: Band Jornalismo, 29/12/2025 (band.com.br/noticias/onda-de-calor-aumento-em-60-o-consumo-de-agua-em-sp-veja-como-economizar-202512291329)
+Banho de 5 min com registro fechado ao ensaboar: cerca de 45 litros (economiza 90 L) | fonte 1: Serasa, citando a Sabesp | fonte 2: Sindiconet, dicas de economia de água (sindiconet.com.br)
+Piscina olímpica: 50 m x 25 m x 2 m = 2.500 m³ = 2,5 milhões de litros | fonte 1: Wikipedia, Olympic-size swimming pool | fonte 2: Myrtha Pools / Guide-piscine.fr, dimensões e volume
+Caixa d'água residencial: 1.000 litros | fonte 1: Fortlev, caixa de polietileno 1000 L (ref. 02010007) | fonte 2: Acqualimp, caixa d'água 1000 L (Telhanorte)
+Expectativa de vida do brasileiro: 76,4 anos em 2023 (usamos 75 anos de banho) | fonte 1: IBGE, Tábuas Completas de Mortalidade 2023 (agenciadenoticias.ibge.gov.br) | fonte 2: Correio Braziliense, 29/11/2024
+Contas .......: 75 anos x 365,25 = 27.394 banhos; 27.394 x 135 L = 3.698.000 L (≈ 3,7 milhões) = 3.700 caixas de 1.000 L; 3.698.000 / 2.500.000 = 1,48 piscina olímpica. 1 ano = 365,25 x 135 = 49.309 L (≈ 49 caixas); 10 anos ≈ 493 caixas; 40 anos ≈ 1.972 caixas (≈ 2.000). 1 caixa / 135 L = 7,4 banhos. Cinco minutos com registro fechado: 27.394 x 45 L = 1.233.000 L = 0,49 piscina.
+Ressalvas ....: história imaginária ("só na imaginação"); a vazão varia com o modelo e a pressão (um estudo da USP mediu média de 4 L/min em chuveiro elétrico, bem menos que a conta usada), e o vídeo avisa "chuveiro fraco gasta menos, estimativas variam"; curiosidade, não recomendação.
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+Quanta água um chuveiro gasta numa vida de banhos?
+
+DESCRIÇÃO:
+Dona Cida toma um banho de 15 minutos por dia. Quanta água isso dá em 75 anos?
+Some as caixas d'água e compare com uma piscina olímpica. O resultado passa de uma piscina.
+
+Sons: sons sintetizados e trilha instrumental original (ACE-Step, local). Animação própria. Sem efeitos de terceiros.
+Fontes: Serasa (citando a Sabesp); Band Jornalismo; Wikipedia (Olympic-size swimming pool); Myrtha Pools; Fortlev; Acqualimp; IBGE (Tábuas Completas de Mortalidade 2023); Correio Braziliense
+
+#escala #comparacao #curiosidades #animacao3d #agua #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+tamanho de tudo, quanta água, chuveiro, banho, consumo de água, economizar água, piscina olímpica, caixa d'água, litros, comparação de tamanhos, curiosidades, animação 3d, uma vida inteira
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 25/11/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: qual coisa do dia a dia você quer ver somada numa vida inteira?
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+Quanta água um chuveiro gasta numa vida inteira de banhos? 🚿
+#escala #comparacao #curiosidades #agua
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 25/11/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. CHECKLIST E MEDIÇÃO ======================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais	amanho\README.md, seção 3)
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+Dona Cida toma um banho por dia
+Quinze minutinhos, nada demais, ela jura
+Mas um banho assim gasta uns cento e trinta e cinco litros
+Uma caixa d'água de mil litros dura só sete banhos
+Em um ano, quase cinquenta caixas
+Em dez anos, quase quinhentas
+Quando ela faz quarenta anos, já são duas mil caixas d'água
+E a conta não para
+Aos setenta e cinco anos de banho, são três milhões e setecentos mil litros
+Uma piscina olímpica tem dois milhões e meio
+Dona Cida enche uma piscina olímpica e mais metade de outra
+Só na imaginação, claro
+Chuveiro fraco gasta menos, e as estimativas variam
+Mas se ela fechar o registro e fizer banho de cinco minutos
+Cai para meia piscina
+Quanta água cabe numa vida de banhos
+Uma piscina e meia
+E o banho de hoje, quanto vai ser

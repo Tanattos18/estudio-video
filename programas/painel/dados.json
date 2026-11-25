@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "chuveiro-agua-vida",
+      "empresa": "pessoal",
+      "titulo": "Quanta água um chuveiro gasta numa vida de banhos?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/chuveiro-agua-vida.mp4",
+      "notas": "Tamanho de Tudo, formato história com gente (Dona Cida, 75 anos de banho = 1,5 piscina olímpica). 52 s, -14 LUFS. Postar quarta 25/11/2026 às 21h.",
+      "atualizado": "2026-11-25",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/chuveiro-agua-vida.txt"
+        }
+      ]
+    },
+    {
       "id": "grao-a-galaxia",
       "empresa": "pessoal",
       "titulo": "Do grão de areia à galáxia num zoom só",
