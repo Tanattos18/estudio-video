@@ -5,7 +5,7 @@
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
-Vídeo ........: videos-prontos	amanho\grao-a-galaxia.mp4
+Vídeo ........: videos-prontos\tamanho\grao-a-galaxia.mp4
 Duração ......: 0min59  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 24,6 MB
 Volume .......: -14,0 LUFS (medido)
 Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
@@ -69,7 +69,7 @@ CONFIGURAÇÃO:
 [ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
 [ ] Depois de 48 h: views ______  % continuou assistindo ______
 [ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
-    Comparar com a média dos vídeos normais do Akylla (canais	amanho\README.md, seção 3)
+    Comparar com a média dos vídeos normais do Akylla (canais\tamanho\README.md, seção 3)
 
 == 7. NARRAÇÃO COMPLETA (para conferência) =====================================
 Você pegou um grão de areia na praia
