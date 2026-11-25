@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "geladeiras-empilhadas-ano",
+      "empresa": "pessoal",
+      "titulo": "E se todas as geladeiras de um ano fossem empilhadas?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/geladeiras-empilhadas-ano.mp4",
+      "notas": "Tamanho de Tudo, 53 s, 9:16. Pilha de ~5 milhões de geladeiras = 9.000 km. Seu Nando (imaginário). Postar quinta 26/11 13h.",
+      "atualizado": "2026-11-25",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/geladeiras-empilhadas-ano.txt"
+        }
+      ]
+    },
+    {
       "id": "lesma-oiapoque-chui",
       "empresa": "pessoal",
       "titulo": "Uma lesma saindo do Oiapoque: quanto tempo até o Chuí?",

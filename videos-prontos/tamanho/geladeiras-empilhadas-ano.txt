@@ -1,0 +1,91 @@
+################################################################################
+  TAMANHO DE TUDO (no AKYLLA STUDIO)  |  GELADEIRAS DE UM ANO, EMPILHADAS
+  Postar em: quinta-feira 26/11/2026 às 13h (Brasília), mesmo horário no YouTube e no TikTok
+  Canal: Akylla Studio (YouTube e TikTok @akylla.studio). Facebook: não posta mais (16/11/2026)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos	amanho\geladeiras-empilhadas-ano.mp4
+Duração ......: 0min53  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 15 MB
+Volume .......: -14,1 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0)
+
+== 2. TEMA ======================================================================
+Tema .........: Todas as geladeiras vendidas no Brasil num ano, empilhadas
+Tipo .........: pilha
+Nº na fila ...: 13
+Gancho (1º s) : "O Brasil vende uma geladeira a cada seis segundos" + "Todas as geladeiras de um ano empilhadas"
+Degraus ......: 1 geladeira = 1,8 m; 2 passam do telhado; 1.000 = 2 Burj Khalifa; 5.000 passam o Everest; 55.000 chegam ao espaço (100 km); 220.000 passam a Estação Espacial (400 km)
+Revelação ....: cerca de 5 milhões de geladeiras = 9.000 km de altura = mais de mil Everests = 2 vezes o Brasil de norte a sul
+Loop .........: "E enquanto você assistiu, o Brasil vendeu mais umas dez" (volta à loja: uma geladeira a cada seis segundos)
+
+== 3. NÚMEROS E FONTES (conferidos em duas fontes cada) ========================
+Geladeiras vendidas por ano no Brasil: cerca de 5 milhões (estimativas de 4,8 a 5,5 milhões) | fonte 1: InfoMoney, LG nacionaliza produção de geladeiras (4,8 milhões/ano) https://www.infomoney.com.br/business/lg-investe-r-15-bilhao-e-nacionaliza-toda-a-producao-de-geladeiras-no-brasil/ | fonte 2: Revista do Frio (cerca de 5 milhões/ano) https://revistadofrio.com.br/mercado-de-geladeiras-intensifica-concorrencia-entre-fabricantes-no-brasil/
+Altura de uma geladeira: cerca de 1,8 m (modelos de 1,76 a 1,88 m) | fonte 1: Brastemp, fichas de BRM45JB, BRO85MB e BRH85AK https://www.brastemp.com.br | fonte 2: Buscapé, ficha da Brastemp BRO80A https://www.buscape.com.br/geladeira/conteudo/brastemp-bro80a-analise-de-ficha-tecnica-da-geladeira-french-door-inverse
+Pico do Everest: 8.849 m | fonte 1: governos do Nepal e da China (medição de 2020) | fonte 2: Encyclopaedia Britannica
+Burj Khalifa: 828 m | fonte 1: CTBUH (Council on Tall Buildings and Urban Habitat) | fonte 2: Emaar (construtora/dona)
+Limite do espaço (linha de Kármán): 100 km | fonte 1: FAI (Fédération Aéronautique Internationale) | fonte 2: Encyclopaedia Britannica
+Altitude da Estação Espacial Internacional: cerca de 400 km | fonte 1: NASA | fonte 2: ESA
+Brasil de norte a sul: cerca de 4.394 km (Monte Caburaí ao Chuí) | fonte 1: IBGE | fonte 2: pesquisa de distâncias (4.176 km em linha reta Oiapoque-Chuí)
+Contas .......: 365 x 24 x 3.600 = 31.536.000 s / 5.000.000 = 6,3 s (uma a cada seis segundos); 5.000.000 x 1,8 m = 9.000 km; 1.000 x 1,8 = 1.800 m = 2,2 Burj; 5.000 x 1,8 = 9.000 m > 8.849 m; 100.000 m / 1,8 = 55.556; 400.000 m / 1,8 = 222.222; 9.000 km / 8,849 km = 1.017 Everests; 9.000 / 4.394 = 2,05 vezes o Brasil; 65 s / 6,3 s = cerca de 10 geladeiras
+Ressalvas ....: "cerca de" (estimativas variam de 4,8 a 5,5 milhões por ano); "só na imaginação" (uma pilha assim desabaria); Seu Nando é um personagem ilustrativo (imaginário); nem todas as fontes de número foram reabertas uma a uma: conferir antes de postar se quiser
+
+== 4. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até ~60 caracteres, a pergunta exagerada, sem mentir):
+E se todas as geladeiras de um ano fossem empilhadas?
+
+DESCRIÇÃO:
+E se todas as geladeiras vendidas no Brasil em um ano fossem empilhadas?
+Uma geladeira é vendida a cada seis segundos, e a pilha vai muito além do que você imagina.
+
+Sons: todos sintetizados (sem terceiros) + trilha instrumental original gerada localmente (ACE-Step). Animação própria.
+Fontes: InfoMoney e Revista do Frio (vendas de geladeiras); Brastemp (altura); NASA e ESA (ISS); FAI (limite do espaço); CTBUH (Burj Khalifa); Nepal e China (Everest); IBGE (Brasil)
+
+#escala #comparacao #curiosidades #animacao3d #geladeira #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+geladeiras, geladeira empilhada, curiosidades, comparação de tamanho, escala, Everest, Estação Espacial, Burj Khalifa, Brasil, animação 3D, quanto mede, shorts
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 26/11/2026 às 13:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual coisa gigante você quer ver comparada no próximo vídeo?
+
+== 5. TIKTOK ===================================================================
+LEGENDA (até 150 caracteres antes das hashtags):
+E se todas as geladeiras de um ano fossem empilhadas? 🧊
+#escala #comparacao #curiosidades #geladeira
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 26/11/2026 às 13:00 (Horário local GMT-3)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 6. CHECKLIST E MEDIÇÃO ======================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--tamanho)
+[ ] Depois de 48 h: views ______  % continuou assistindo ______
+[ ] Depois de 7 dias: retenção média ______  repetição (>100%?) ______  inscritos ______  comentários ______
+    Comparar com a média dos vídeos normais do Akylla (canais	amanho\README.md, seção 3)
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+O Brasil vende uma geladeira a cada seis segundos
+Pensa no Seu Nando, que entrega geladeira todo dia
+Cada uma tem uns um metro e oitenta
+Empilha duas e já passa do telhado
+Em um ano, o país vende cerca de cinco milhões
+Agora empilha tudo, uma em cima da outra
+Com mil geladeiras, são dois Burj Khalifa
+Com cinco mil, a pilha passa o Everest
+Com cinquenta e cinco mil, chega ao espaço
+Com duzentas e vinte mil, passa a Estação Espacial
+E ainda faltam quase cinco milhões
+Tudo empilhado dá nove mil quilômetros
+São mais de mil Everests, um em cima do outro
+É duas vezes o Brasil de norte a sul
+Só na imaginação, claro, uma pilha dessas desabaria bem antes
+Cinco milhões de geladeiras num ano só
+E enquanto você assistiu, o Brasil vendeu mais umas dez
