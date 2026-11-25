@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "grao-a-galaxia",
+      "empresa": "pessoal",
+      "titulo": "Do grão de areia à galáxia num zoom só",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/grao-a-galaxia.mp4",
+      "notas": "Tamanho de Tudo, mergulho, 59 s, -14 LUFS; postar qua 25/11 18h",
+      "atualizado": "2026-11-25",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/grao-a-galaxia.txt"
+        }
+      ]
+    },
+    {
       "id": "radar-velocidade",
       "empresa": "pessoal",
       "titulo": "Ele inventou o radar pra correr mais rápido",
