@@ -149,8 +149,9 @@ conflito com pessoa no 1º segundo, história verdadeira (2 fontes), o "por dent
 cena nova a cada 1-3 s, gente do kit `canais/akylla/base/kit/boneco3d.ts` (boneco próprio, multidão, quadros), legenda grande no
 centro (1-2 palavras), chicote nos cortes, trilha própria do ACE-Step e efeitos em cada ação. Os pedidos dos `.bat` já mandam seguir.
 **Receita de retenção (26/11/2026, seção 0 do formato):** o canal travava em 1,2-1,8 mil views (59% continuavam; meta 80%) com
-~4 mudanças/10 s e ~12 buracos de som. Agora: 45-60 s, 13+ mudanças/10 s (`base/ritmo.ts`: soco de câmera, `volumeTrilha`), rosto
-em close, comentário de uma palavra no fim e loop. `python -I canais/scripts/medir_video.py VIDEO --conferir --max-dur 65` tem que dar
+~4 mudanças/10 s e ~12 buracos de som. Agora: 45-60 s, um corte a cada 1,5-2,5 s mostrando algo novo, rosto em close, trilha com
+`volumeTrilha` (`base/ritmo.ts`), comentário de uma palavra no fim e loop. **Zoom brusco e flash nos cortes foram reprovados**
+(26/11/2026, "não dá pra entender nada"): o ritmo vem de cortes com informação nova. `python -I canais/scripts/medir_video.py VIDEO --conferir --max-dur 65` tem que dar
 `ok`: o `.bat` só marca `pronto` assim. Vídeo impulsionado (pago, ex.: o airbag) não entra nas comparações.
 
 ## Tamanho de Tudo (em produção desde 18/11/2026)
