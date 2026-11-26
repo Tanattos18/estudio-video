@@ -5,7 +5,7 @@
 
 == 1. ARQUIVOS =================================================================
 Vídeo ........: videos-prontos\lumi\lumi-ep19-as-muralhas-de-jerico.mp4
-Duração ......: 7 min 10 s  |  Formato: 16:9, 1920x1080  |  Tamanho: 345 MB
+Duração ......: 7 min 10 s  |  Formato: 16:9, 1920x1080  |  Tamanho: 423 MB
 Volume .......: -14,9 LUFS (medido)
 Capa .........: videos-prontos\lumi\capa-ep19.jpg  (frase da capa: "Muralhas caíram!")
 Shorts .......: nenhum (só o episódio longo)
