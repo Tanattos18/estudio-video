@@ -1388,6 +1388,27 @@
           "caminho": "akylla/catalisador-historia.txt"
         }
       ]
+    },
+    {
+      "id": "jogos-vo-videogame",
+      "empresa": "pessoal",
+      "titulo": "E se sua vó começasse a jogar videogame? (piloto do canal de jogos)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (2D, desenho em código)",
+      "voz": "Antônio, Francisca (vó), Antônio afinado (neto e chefão)",
+      "roteiro": "canais/jogos/videos/vo-videogame/roteiro.json",
+      "notas": "PILOTO do canal novo de jogos (26/11/2026), receita do vídeo de referência: pergunta = título, 5 dias que escalam, virada, rosto grande, 19,6 mudanças/10 s, som sem buracos, enquete, ache o gato, comentário de 1 palavra e loop. 1min00, -14,3 LUFS.",
+      "atualizado": "2026-11-26",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "outros/jogos-vo-videogame.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "outros/jogos-vo-videogame.txt"
+        }
+      ]
     }
   ]
 }

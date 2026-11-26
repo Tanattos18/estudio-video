@@ -1,0 +1,59 @@
+################################################################################
+  CANAL NOVO DE JOGOS (piloto, nome ainda não escolhido)  |  E SE SUA VÓ JOGASSE VIDEOGAME?
+  Postar em: só depois de o canal existir (você cria a conta e escolhe o nome)
+  Onde: YouTube Shorts e TikTok (o mesmo arquivo nos dois, como Reels na referência)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\outros\jogos-vo-videogame.mp4
+Duração ......: 1min00  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: ~49 MB
+Volume .......: -14,3 LUFS, pico -1,5 dBTP (medido)
+Capa sugerida : 1º quadro do vídeo (a pergunta já aparece em t=0, com o rosto da vó grande)
+Projeto ......: canais\jogos\videos\vo-videogame (Remotion 2D, vozes do Edge, trilha ACE-Step)
+
+== 2. FORMATO (receita do vídeo de referência, 26/11/2026) ===================
+Gancho (1º s) : "E se sua vó começasse a jogar videogame?" (pergunta = título = 1ª frase)
+Escalada .....: 5 dias, cada um mais absurdo (controle ao contrário, crochê, chefão, nº 1 do servidor, 3 da manhã)
+Virada .......: quem fica de castigo é o neto
+Interação ....: aposta "ela passa do dia 1?" (enquete e resultado), desafio "ache o gato" com contagem 3-2-1,
+                troféu "você é fera", barra dos 5 dias no topo, comentário de 1 palavra no fim
+Final ........: "Comenta VÓ" e o último quadro emenda no primeiro (loop); nenhum pedido de inscrição
+Medido .......: 118 mudanças na tela (19,6 a cada 10 s; 11 a cada 10 s contando só cortes secos),
+                maior trecho parado 2,1 s, nenhum buraco de som entre as falas
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO:
+E se sua vó começasse a jogar videogame? 🎮
+
+DESCRIÇÃO:
+E se sua vó começasse a jogar videogame? Em 5 dias ela vira a número 1 do servidor.
+Achou o gato antes da contagem? Comenta VÓ!
+
+Personagens, jogo e história originais, animação própria. Vozes sintéticas.
+Sons: efeitos CC0 de greenvwbeetle, pan14, Sandermotions, Disarmenemyships, corkob, PearceWilsonKing e SamuelGremaud (Openverse) + sons sintetizados. Música própria.
+
+#vó #videogame #humor #animação #games #shorts
+
+TAGS:
+vó, avó, videogame, vó jogando, e se, humor, animação, games, gamer, família, comédia, desenho
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças (comédia de família para todas as idades; se marcar "para crianças",
+  o YouTube desliga os comentários e o "Comenta VÓ" deixa de funcionar). Classifique com honestidade.
+- Conteúdo alterado ou sintético: NÃO (desenho animado, não realista)
+- Categoria: Comédia  |  Idioma do vídeo e do título: Português (Brasil)
+- Comentário fixado: "Comenta VÓ 👵🎮 e conta: sua vó jogaria?"
+
+== 4. TIKTOK ===================================================================
+LEGENDA:
+E se sua vó começasse a jogar videogame? 👵🎮 Comenta VÓ!
+#vó #videogame #humor #games
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado (animação própria)
+- Capa: o quadro da pergunta (início do vídeo)
+
+== 5. DEPOIS DE 48 HORAS (os três números da referência) =======================
+- "Continuaram assistindo" (Shorts > Análise > Engajamento): meta acima de 80%. Baixo = problema no começo.
+- Duração média e curva de retenção: procure o degrau (o segundo exato em que a audiência cai).
+- Comentários com "VÓ": se a retenção está boa e as visualizações não sobem, falta motivo para comentar.
