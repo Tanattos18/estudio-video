@@ -148,10 +148,14 @@ propósito; o atualizador envia o apagamento ao GitHub em vez de restaurar. Toda
 conflito com pessoa no 1º segundo, história verdadeira (2 fontes), o "por dentro" como reviravolta, comparação brasileira, final em loop;
 cena nova a cada 1-3 s, gente do kit `canais/akylla/base/kit/boneco3d.ts` (boneco próprio, multidão, quadros), legenda grande no
 centro (1-2 palavras), chicote nos cortes, trilha própria do ACE-Step e efeitos em cada ação. Os pedidos dos `.bat` já mandam seguir.
+**Receita de retenção (26/11/2026, seção 0 do formato):** o canal travava em 1,2-1,8 mil views (59% continuavam; meta 80%) com
+~4 mudanças/10 s e ~12 buracos de som. Agora: 45-60 s, 13+ mudanças/10 s (`base/ritmo.ts`: soco de câmera, `volumeTrilha`), rosto
+em close, comentário de uma palavra no fim e loop. `python -I canais/scripts/medir_video.py VIDEO --conferir --max-dur 65` tem que dar
+`ok`: o `.bat` só marca `pronto` assim. Vídeo impulsionado (pago, ex.: o airbag) não entra nas comparações.
 
 ## Tamanho de Tudo (em produção desde 18/11/2026)
 
-`canais/tamanho`: comparação de escala com números exagerados, 9:16, 45-75 s. Começou como teste (14/11/2026) e virou
+`canais/tamanho`: comparação de escala com números exagerados, 9:16, 45-60 s. Começou como teste (14/11/2026) e virou
 produção sem limite de vídeos em 18/11/2026; posta no Akylla. Com 5 temas pendentes ou menos, o `.bat` pede mais 25.
 `Fazer video Tamanho.bat`; fila de 100 temas (`node scripts/fila.mjs --tamanho ...`), políticas (`politicas.mjs --tamanho`).
 Números com duas fontes antes do roteiro; tema sem graça vira `descartado`. Música de fundo sutil obrigatória (`trilhas/`),
