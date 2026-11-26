@@ -1,0 +1,73 @@
+################################################################################
+  LUMI BLOQUINHOS  |  EP 19: As Muralhas de Jericó
+  Postar em: quinta-feira 26/11/2026 às 14:00 (horários do canal: 06h, 10h, 14h ou 18h)
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\lumi\lumi-ep19-as-muralhas-de-jerico.mp4
+Duração ......: 7 min 10 s  |  Formato: 16:9, 1920x1080  |  Tamanho: 345 MB
+Volume .......: -14,9 LUFS (medido)
+Capa .........: videos-prontos\lumi\capa-ep19.jpg  (frase da capa: "Muralhas caíram!")
+Shorts .......: nenhum (só o episódio longo)
+
+== 2. EPISÓDIO =================================================================
+Série ........: Lumi na Bíblia
+História .....: As Muralhas de Jericó  |  Texto bíblico: Josué 6
+Roupa ........: boné de aventureiro e mochila
+Resumo .......: O Miguel quer colocar a torre do castelo de blocos antes de terminar a base, e a torre cai.
+                A Lumi lembra de uma história da Bíblia sobre esperar: Jericó. Com a Bíblia aberta e a lanterna acesa,
+                a turma vai até lá como turista e só observa. O povo de Israel obedece a Deus, dá seis dias de uma volta
+                em silêncio e, no sétimo dia, sete voltas; as trombetas tocam, todos gritam e as muralhas caem.
+                De volta ao quintal, o Miguel aprende a esperar e a turma reconstrói o castelo bloco por bloco.
+Aprendizado ..: Obedecer e esperar o tempo de Deus traz a vitória; paciência e passo a passo (o Miguel não pula mais as etapas).
+Música .......: "O Senhor é a minha força" (116 BPM, letra original, voz gerada por IA no ACE-Step)
+Versículo ....: "O Senhor é a minha força" (Êxodo 15:2)
+
+== 3. YOUTUBE ==================================================================
+TÍTULO (até 100 caracteres):
+As Muralhas de Jericó | Lumi na Bíblia | EP 19
+
+DESCRIÇÃO:
+As muralhas de Jericó eram enormes... e caíram! 🧱🎺 Venha com a Lumi, a Eloá e o Miguel ver de pertinho como o povo obedeceu a Deus e esperou.
+O Miguel tem pressa para tudo, mas nesta história ele descobre por que a paciência e a obediência valem a pena.
+
+A história vem de Josué 6 e o louvor "O Senhor é a minha força" é para cantar e bater palmas junto. 🎶
+Versículo da Lumi: "O Senhor é a minha força" (Êxodo 15:2)
+
+00:00 Louvor: O Senhor é a minha força
+00:40 A torre do Miguel cai
+01:30 A Bíblia abre e a lanterna acende
+01:50 A turma chega a Jericó (Josué 6)
+02:45 Seis dias de silêncio
+03:25 O sétimo dia: sete voltas
+04:12 As muralhas caem!
+04:52 De volta ao quintal
+05:18 Versículo da Lumi
+05:41 Louvor completo
+06:56 Tchau, turminha!
+
+Lumi Bloquinhos: histórias da Bíblia com a turma da Lumi, da Eloá e do Miguel num mundo de blocos, para crianças.
+Músicas originais geradas com IA (ACE-Step). Sem efeitos sonoros de terceiros neste episódio (sons sintetizados).
+
+TAGS (14 tags, até 500 caracteres; apague antes as tags padrão do canal, senão passa do limite):
+história bíblica infantil, muralhas de Jericó, Jericó, Josué 6, Lumi na Bíblia, Lumi Bloquinhos, louvor infantil, música gospel infantil, desenho evangélico, histórias da Bíblia para crianças, obedecer a Deus, paciência para crianças, Josué e as muralhas, desenho cristão infantil
+
+CONFIGURAÇÃO (Detalhes > Mostrar mais):
+- Miniatura: enviar a capa (capa-ep19.jpg)
+- Público: SIM, é conteúdo para crianças  |  Sem promoção paga
+- Conteúdo alterado ou sintético: SIM (músicas geradas por IA)
+- Definição automática de conceitos: DESLIGADA
+- Idioma do vídeo: Português (Brasil)
+- Licença padrão  |  Remix: "Permitir remixagem somente do áudio"
+- Categoria: Filme e animação
+- Visibilidade: Programar 26/11/2026 às 14:00 (GMT-3); conferir a hora antes de clicar em Programar
+- Depois de programar: abrir a página de edição do vídeo e pôr "Idioma do título e da descrição" = Português (Brasil), Salvar
+- Comentários ficam desativados (normal em conteúdo para crianças)
+
+== 4. CHECKLIST DE POSTAGEM ====================================================
+[ ] Canal ativo no Chrome é o Lumi Bloquinhos
+[ ] Vídeo, título, descrição, capa e tags
+[ ] Para crianças / IA sim / conceitos desligados / remix só áudio / Filme e animação
+[ ] Programado e hora conferida              Link: ______________________
+[ ] Idioma do título ajustado na página de edição
+[ ] Depois de postar: avisar o Claude para mudar o painel para "publicado"

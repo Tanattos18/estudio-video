@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep19",
+      "empresa": "pessoal",
+      "titulo": "Lumi EP 19: As Muralhas de Jericó",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "",
+      "notas": "Josué 6, 7 min 10 s, -14,9 LUFS; postar quinta 26/11/2026 14:00",
+      "atualizado": "2026-11-26",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep19-as-muralhas-de-jerico.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep19-as-muralhas-de-jerico.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep19.jpg"
+        }
+      ]
+    },
+    {
       "id": "bateria-carro",
       "empresa": "pessoal",
       "titulo": "Como a bateria do carro dá partida",
