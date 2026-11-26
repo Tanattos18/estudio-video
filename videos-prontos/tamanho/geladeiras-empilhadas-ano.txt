@@ -54,9 +54,14 @@ CONFIGURAÇÃO:
 - Comentário fixado: Qual coisa gigante você quer ver comparada no próximo vídeo?
 
 == 5. TIKTOK ===================================================================
-LEGENDA (até 150 caracteres antes das hashtags):
-E se todas as geladeiras de um ano fossem empilhadas? 🧊
-#escala #comparacao #curiosidades #geladeira
+LEGENDA (o TikTok aceita até 4.000 caracteres; esta tem ~700):
+E se todas as geladeiras vendidas no Brasil em um ano fossem empilhadas? 🧊
+O Brasil vende cerca de 5 milhões de geladeiras por ano. É uma a cada seis segundos, dia e noite, sem parar.
+Cada geladeira tem uns 1,8 metro de altura. Com mil delas, a pilha já passa duas vezes o Burj Khalifa, o prédio mais alto do mundo. Com cinco mil, passa o topo do Everest.
+Empilhando o ano inteiro, a torre chegaria a uns 9 mil quilômetros de altura: mais de mil Everests, ou duas vezes o Brasil de norte a sul. Só na imaginação, claro, porque uma pilha assim desabaria 😅
+Quantas geladeiras você acha que já teve na vida? Conta aqui 👇
+Fontes: InfoMoney, Brastemp, CTBUH, NASA, IBGE
+#curiosidades #escala #comparacao #geladeira #brasil
 
 CONFIGURAÇÃO:
 - Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
