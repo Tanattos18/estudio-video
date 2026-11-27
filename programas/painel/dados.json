@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "lampada-led",
+      "empresa": "pessoal",
+      "titulo": "Como a lâmpada LED acende sem esquentar",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "akylla/lampada-led.mp4",
+      "notas": "Medidor: ok (62,4 s; 34 cortes, 5,4/10 s; maior trecho parado 2,7 s; -13,5 LUFS; pico -2,7 dBTP; sem buracos de som). Postar sex 27/11/2026 13h.",
+      "atualizado": "2026-11-27",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/lampada-led.txt"
+        }
+      ]
+    },
+    {
       "id": "amazonia-paises",
       "empresa": "pessoal",
       "titulo": "Quantos países cabem dentro da Amazônia?",
