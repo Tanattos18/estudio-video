@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "coracao-batidas-vida",
+      "empresa": "pessoal",
+      "titulo": "Quantas vezes seu coração bate numa vida inteira?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "tamanho/coracao-batidas-vida.mp4",
+      "notas": "Medidor: ok (49,6 s; 8,5 mudanças/10 s; maior trecho parado 2,5 s; sem buracos de som; -14,9 LUFS, pico -3,4 dBTP). Trilha Séculos 1 reaproveitada (ACE-Step sem memória). Não conferido: áudio ouvido.",
+      "atualizado": "2026-11-27",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "tamanho/coracao-batidas-vida.txt"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep19",
       "empresa": "pessoal",
       "titulo": "Lumi EP 19: As Muralhas de Jericó",
