@@ -1,0 +1,73 @@
+################################################################################
+  AKYLLA STUDIO  |  CINTO DE SEGURANÇA
+  Postar em: sexta-feira 27/11/2026 às 21h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontoskylla\cinto-seguranca.mp4
+Duração ......: 0min54  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 22,5 MB
+Volume .......: -14,1 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como o cinto de segurança trava no tranco
+Categoria ....: carro   |  Nº na fila: 38
+Gancho (1º s) : Ele inventou o cinto de segurança e deu a patente de graça
+Resumo .......: Suécia, 1959: o engenheiro da Volvo Nils Bohlin troca a faixa única na barriga por uma faixa em V (peito e quadril) e a Volvo abre a patente para todas as marcas. Estima-se mais de 1 milhão de vidas salvas. Depois o vídeo abre o cinto: o carretel com roda dentada, a fita que solta num puxão lento e, na freada, a esfera de aço que rola, levanta a trava e prende a roda.
+Fatos usados .: Bohlin, engenheiro da Volvo, criou o cinto de 3 pontos em 1959 (Volvo Group Heritage; Lemelson-MIT); cinto antigo de 2 pontos podia causar lesões internas (Volvo Cars; History.com); patente aberta a todas as marcas (Volvo Group Heritage; Jalopnik); estimativa de pelo menos 1 milhão de vidas salvas (Volvo Group Heritage; Volvo Cars 2003); retrator com esfera/pêndulo, trava e roda dentada (patentes US 6216974 e US 4057200); Maracanã ~78 mil lugares. Detalhes em canais/akylla/videos/cinto-seguranca/fontes.md
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Ele inventou o cinto de segurança e deu a patente de graça
+
+DESCRIÇÃO:
+Por que a Volvo abriu mão de uma das invenções mais valiosas da história?
+Entre no cinto de segurança e veja o que acontece lá dentro: o carretel, a roda dentada, a esfera de aço e a trava que prende a fita na freada.
+
+Sons: sons sintetizados próprios (nenhum efeito de terceiros) + trilha original gerada localmente (ACE-Step). Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #cintodeseguranca #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+cinto de segurança, como funciona o cinto de segurança, Nils Bohlin, Volvo, patente, invenção, história do carro, segurança no trânsito, retrator do cinto, por dentro, animação 3D, curiosidades, como funciona
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 27/11/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Comenta TRAVA se você já sentiu o cinto prender numa freada!
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Ele inventou o cinto de segurança e deu a patente de graça 🚗
+Suécia, 1959: o engenheiro Nils Bohlin, da Volvo, criou o cinto de três pontos, a faixa em V no peito e no quadril, no lugar da faixa única na barriga. A Volvo podia cobrar de todas as marcas, mas abriu a patente para qualquer uma usar. Depois a gente abre o cinto: tem um carretel com roda dentada, uma esfera de aço e uma trava que prende a fita na freada.
+Estima-se mais de 1 milhão de vidas salvas, o equivalente a uns dez Maracanãs lotados.
+Você já sentiu o cinto travar numa freada? Comenta TRAVA 👇
+#comofunciona #pordentro #curiosidades #cintodeseguranca #volvo #carro
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 27/11/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Ele inventou o cinto de segurança e deu a patente de graça
+Suécia, 1959: Nils Bohlin era engenheiro da Volvo, vindo dos assentos ejetáveis de avião
+O cinto da época era uma faixa só, na barriga
+Na batida, o corpo dobrava por cima dela e se machucava por dentro
+Bohlin criou uma faixa em V: uma no peito e outra no quadril
+A Volvo podia cobrar de todas as marcas, mas abriu a patente pra qualquer uma usar
+Estima-se que ele já salvou mais de um milhão de vidas, dez Maracanãs lotados
+Agora vamos abrir o cinto
+Lá dentro tem um carretel com uma roda dentada
+Se você puxa devagar, a fita sai solta
+Na freada, uma esfera de aço rola pra frente
+Ela levanta uma trava, que prende a roda dentada
+Na hora, a fita vira uma barra firme, e o cinto segura você no banco
+Comenta TRAVA se você já sentiu o cinto prender

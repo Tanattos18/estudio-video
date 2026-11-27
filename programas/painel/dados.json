@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "cinto-seguranca",
+      "empresa": "pessoal",
+      "titulo": "Ele inventou o cinto de segurança e deu a patente de graça",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/cinto-seguranca/narracao.txt",
+      "notas": "Medidor: ok (30 mudanças, 5,6/10 s, maior trecho parado 2,5 s, sem buracos de som, -14,1 LUFS, pico -2,0 dBTP, 53,7 s). Ressalva: cena 'abrir o cinto' tem ~1 s de tampa lisa antes de revelar o mecanismo.",
+      "atualizado": "2026-11-27",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/cinto-seguranca.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/cinto-seguranca.txt"
+        }
+      ]
+    },
+    {
       "id": "lampada-led",
       "empresa": "pessoal",
       "titulo": "Como a lâmpada LED acende sem esquentar",
