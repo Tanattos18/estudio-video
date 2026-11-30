@@ -1561,6 +1561,27 @@
           "caminho": "outros/jogos-vo-videogame.txt"
         }
       ]
+    },
+    {
+      "id": "navio-nao-vira",
+      "empresa": "pessoal",
+      "titulo": "Um prédio de 20 andares no mar: por que o navio gigante não vira? (piloto \"você constrói\")",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/navio-nao-vira/narracao.txt",
+      "notas": "PILOTO do formato \"você constrói\" (30/11/2026), estrutura do Short do MASP: o espectador monta o navio resolvendo um problema por vez numa maquete só (bloco de mar transparente), câmera calma sem zoom brusco, voz na frente (trilha nivelada 20 dB abaixo). 1min22, -14,8 LUFS. Fora da fila: não é postado pelo agente.",
+      "atualizado": "2026-11-30",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/navio-nao-vira.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/navio-nao-vira.txt"
+        }
+      ]
     }
   ]
 }
