@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep20",
+      "empresa": "pessoal",
+      "titulo": "O Nascimento de Jesus (Lumi EP 20)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "lumi/lumi-ep20-o-nascimento-de-jesus.mp4",
+      "notas": "Lucas 2; louvor Hoje vos nasceu o Salvador; .txt feito depois (a sessão travou no fim do render)",
+      "atualizado": "2026-11-30",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep20-o-nascimento-de-jesus.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep20.jpg"
+        }
+      ]
+    },
+    {
       "id": "cinto-seguranca",
       "empresa": "pessoal",
       "titulo": "Ele inventou o cinto de segurança e deu a patente de graça",
