@@ -4,7 +4,7 @@
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
-Vídeo ........: videos-prontoskyllaateria-carro.mp4
+Vídeo ........: videos-prontos\akylla\bateria-carro.mp4
 Duração ......: 1min01  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 35 MB
 Volume .......: -14,2 LUFS, pico -3,0 dBTP (medido)
 Capa sugerida : 1º quadro do vídeo (título "PAROU PRA AJUDAR E MORREU" já aparece em t=0)
@@ -22,7 +22,7 @@ Fatos usados .: Byron Carter e o acidente da manivela (Wikipedia; cartercar.org)
                 Hagerty); Cadillac 1912 com partida elétrica, patente de 1911 (Automotive History Preservation Society; Wikipedia);
                 bateria de chumbo-ácido (Wikipedia; Haynes); partida de uns 300 A, ordem de grandeza (Tire Review; Power-Sonic);
                 chuveiro de 5.500 W em 220 V = 25 A, logo 300 A ≈ 12 chuveiros (conta simples; só em corrente).
-                Ano do acidente varia nas fontes, por isso "começo do século vinte". Detalhes em canaiskyllaideosateria-carroontes.md
+                Ano do acidente varia nas fontes, por isso "começo do século vinte". Detalhes em canais\akylla\videos\bateria-carro\fontes.md
 
 == 3. YOUTUBE (Shorts) =========================================================
 TÍTULO (até 100 caracteres):

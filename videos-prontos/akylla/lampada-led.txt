@@ -4,7 +4,7 @@
 ################################################################################
 
 == 1. ARQUIVOS =================================================================
-Vídeo ........: videos-prontoskylla\lampada-led.mp4
+Vídeo ........: videos-prontos\akylla\lampada-led.mp4
 Duração ......: 1min02  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 25 MB
 Volume .......: -13,5 LUFS, pico -2,7 dBTP (medido)
 Capa sugerida : 1º quadro do vídeo (título "INVENTOU A LUZ SÓ US$ 200" já aparece em t=0)
@@ -24,7 +24,7 @@ Fatos usados .: Nakamura, Nichia e o LED azul de 1993 (Wikipedia, Nichia e Shuji
                 The Register); Nobel de Física 2014 (nobelprize.org; Physics World); LED branco = chip azul + fósforo amarelo (IEEE Spectrum;
                 U.S. DOE); luz por queda de elétrons na junção (Wikipedia, LED; Nobel, informação popular 2014); filamento perde quase tudo
                 em calor e LED rende várias vezes mais lúmens por watt (Digi-Key; Wikipedia, LED lamp); 9 W equivale a 60 W (embalagem
-                padrão; 9 ÷ 60 = 15%). O valor do bônus varia pouco entre as fontes (US$ 180 a 200). Detalhes em canaiskyllaideos\lampada-ledontes.md
+                padrão; 9 ÷ 60 = 15%). O valor do bônus varia pouco entre as fontes (US$ 180 a 200). Detalhes em canais\akylla\videos\lampada-led\fontes.md
 
 == 3. YOUTUBE (Shorts) =========================================================
 TÍTULO (até 100 caracteres):
