@@ -1,0 +1,83 @@
+################################################################################
+  AKYLLA STUDIO  |  Como a máquina de café expresso funciona
+  Postar em: segunda-feira 30/11/2026 às 18h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos/akylla/cafeteira-expresso.mp4
+Duração ......: 0min59  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 26 MB
+Volume .......: -14,6 LUFS, pico -1,9 dBTP (medido)
+Capa sugerida : 1º quadro do vídeo (título "ESSE CAFÉ ERA QUEIMADO" já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como a máquina de café expresso funciona
+Categoria ....: casa   |  Nº na fila: 39
+Gancho (1º s) : Em 1901 o café expresso já existia, e era horrível
+Resumo .......: Milão, 1901: as máquinas a vapor davam só 1,5 bar e o café saía queimado e amargo. Décadas depois, o dono de bar
+                Achille Gaggia troca o vapor por uma mola presa a uma alavanca; ela empurra água quente pelo pó e nasce a crema.
+                A mola dava uns 9 bar e ninguém tinha calculado isso. Por dentro da máquina: água a uns 90 °C atravessa o pó fino e
+                socado, a pressão (9 vezes a do ar) espreme o óleo do grão e ele vira a crema. Em 1961 a Faema troca a mola por uma
+                bomba elétrica e mantém o número: por isso todo expresso do mundo tem uns 9 bar. Foi um acaso que virou padrão.
+Fatos usados .: máquina a vapor de 1901 (Bezzera, Milão) com só 1,5 bar e café queimado (Whole Latte Love; Coffeeness); Gaggia, pistão com
+                alavanca e mola, crema (gaggia.com; Wikipedia); mola dando 8 a 10 bar por acaso (Decent Espresso; Clive Coffee); Faema E61
+                de 1961 com bomba elétrica copiando a pressão (Clive Coffee; Counter Culture Coffee); 9 bar ≈ 9 vezes a pressão do ar
+                (física básica; Seattle Coffee Gear). Datas de Gaggia variam entre fontes, por isso o vídeo não cita o ano dele.
+                Detalhes em canais/akylla/videos/cafeteira-expresso/fontes.md
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Por que todo café expresso tem 9 bar? Foi um acaso
+
+DESCRIÇÃO:
+Por que o café expresso de 1901 era horrível, e como uma mola criou os 9 bar que todo expresso usa até hoje?
+Entre na máquina de café expresso e veja o que acontece lá dentro: a mola de Gaggia, a água a 90 °C atravessando o pó, o óleo virando crema e a bomba elétrica da Faema.
+
+Sons: todos sintetizados (sem amostras de terceiros); trilha instrumental original gerada localmente (ACE-Step). Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #cafeexpresso #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+café expresso, como funciona, máquina de café, 9 bar, crema, Gaggia, Faema, história do café, curiosidades, por dentro, animação 3D, cafeteira, barista
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 30/11/2026 às 18:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Você toma café expresso todo dia? Comenta CAFÉ 👇
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+O café expresso de 1901 era horrível, e uma mola mudou tudo ☕
+Em Milão, as primeiras máquinas usavam vapor e o café saía queimado e amargo. Até que o dono de bar Achille Gaggia trocou o vapor por uma mola presa a uma alavanca, e nasceu a crema dourada que ninguém tinha visto. Por dentro da máquina de café expresso, a água a 90 °C é espremida pelo pó fino e o óleo do grão vira espuma.
+A mola fazia uns 9 bar, nove vezes a pressão do ar, e ninguém tinha calculado: em 1961 a Faema pôs uma bomba elétrica e manteve o número, por isso todo expresso do mundo tem uns 9 bar.
+Você já tomou um desses hoje? Comenta CAFÉ 👇
+#comofunciona #pordentro #curiosidades #cafeexpresso #casa
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 30/11/2026 às 18:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Em mil novecentos e um, o café expresso já existia, e era horrível
+A máquina usava vapor, com só um bar e meio de pressão
+O café saía queimado e amargo
+Até que o italiano Achille Gaggia, dono de um bar em Milão, teve uma ideia
+Trocar o vapor por uma mola, presa numa alavanca
+Ele puxava a alavanca, e a mola empurrava a água quente no café
+E saiu uma espuma dourada que ninguém tinha visto: a crema
+A mola fazia uns nove bar, e ninguém tinha calculado isso
+Agora, vamos abrir essa máquina
+A água esquenta a uns noventa graus e encontra um pó moído bem fino e socado
+Pra atravessar, ela precisa de força: nove bar é nove vezes a pressão do ar
+A pressão espreme o óleo do grão, e o óleo vira a crema
+Em mil novecentos e sessenta e um, a Faema pôs uma bomba elétrica no lugar da mola, e manteve o número
+É por isso que todo expresso do mundo tem uns nove bar
+Foi um acaso que virou padrão
+Comenta CAFÉ se você já tomou um desses hoje

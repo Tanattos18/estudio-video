@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "cafeteira-expresso",
+      "empresa": "pessoal",
+      "titulo": "Por que todo café expresso tem 9 bar? Foi um acaso",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/cafeteira-expresso/narracao.txt",
+      "notas": "Medidor: ok (59,5 s; 11,9 mudanças/10 s; maior trecho parado 2,7 s; -14,6 LUFS; pico -1,9 dBTP). Trilha ACE-Step de 32 s repetida com emenda (62 s deu falta de memória no VAE). Postar seg 30/11/2026 18h.",
+      "atualizado": "2026-11-30",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/cafeteira-expresso.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/cafeteira-expresso.txt"
+        }
+      ]
+    },
+    {
       "id": "via-lactea-tamanho-brasil",
       "empresa": "pessoal",
       "titulo": "Via Láctea do tamanho do Brasil: e o Sistema Solar?",
