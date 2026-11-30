@@ -1,0 +1,80 @@
+################################################################################
+  AKYLLA STUDIO  |  Tatuzão do metrô: nasceu de um verme
+  Postar em: terça-feira 01/12/2026 às 21h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos/akylla/tatuzao-metro.mp4
+Duração ......: 0min56  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 27 MB
+Volume .......: -14,7 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como um tatuzão cava o túnel do metrô
+Categoria ....: teste   |  Nº na fila: 40
+Gancho (1º s) : Esse verme come navios, e um engenheiro copiou o bicho
+Resumo .......: Marc Brunel vê o verme Teredo furar madeira de navio e forrar o buraco com uma casca. Copia a ideia no escudo
+de túnel (patente de 1818) e começa o túnel sob o Tâmisa em 1825; o rio invade duas vezes e o filho Isambard quase morre, mas
+o túnel abre em 1843. Depois abrimos um tatuzão: roda de corte, 50 pistões e o anel de concreto montado pela própria máquina.
+Fecha com a roda do tatuzão de São Paulo (uns 11,5 m, um prédio de 4 andares) e o verme que deu a ideia.
+Fatos usados .: Escudo de Brunel patenteado em 1818, inspirado no verme Teredo navalis (tradição contada pelas fontes);
+Túnel do Tâmisa de 1825 a 1843, com inundações em 1827 e 1828 (Isambard gravemente ferido); tatuzão da Linha 2-Verde do
+Metrô de SP com roda de corte de ~11,65 m e ~50 pistões, que escava e monta anéis de concreto. Fontes em
+canais/akylla/videos/tatuzao-metro/fontes.md.
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Esse verme come navios e virou o tatuzão do metrô
+
+DESCRIÇÃO:
+Como um verme que come navios inspirou a máquina que cava o metrô?
+Entre no tatuzão e veja o que acontece lá dentro: a roda de corte, os 50 pistões e o anel de concreto que a máquina monta sozinha.
+
+Sons: sons sintetizados próprios. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #tatuzao #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+tatuzão, tuneladora, metrô, metrô de São Paulo, como funciona, por dentro, Brunel, Túnel do Tâmisa, verme que come navio, engenharia, curiosidades, animação 3D, linha 2 verde
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 01/12/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Qual máquina você quer ver por dentro? Comenta VERME se você nunca imaginou isso
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Esse verme come navios, e um engenheiro copiou o bicho 🐛
+Londres, começo dos anos 1800: Marc Brunel viu o verme Teredo furar a madeira de um navio e ir forrando o buraco com uma casca, cavando e protegendo a parede ao mesmo tempo. Ele copiou a ideia no escudo de túnel, patenteado em 1818, e usou na obra do túnel sob o rio Tâmisa. O rio invadiu o túnel duas vezes e o filho dele, Isambard, quase morreu, mas o túnel abriu em 1843.
+Hoje o tatuzão do metrô de São Paulo faz o mesmo: uma roda de corte de uns 11 metros e meio, a altura de um prédio de 4 andares, 50 pistões e anéis de concreto montados pela própria máquina.
+Você imaginava que o tatuzão veio de um verme? Comenta VERME 👇
+#comofunciona #pordentro #curiosidades #tatuzao #metro
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 01/12/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Esse verme come navios, e um engenheiro copiou o bicho
+Marc Brunel trabalhava num estaleiro em Londres
+O verme fura a madeira com a cabeça dura e vai forrando o buraco com uma casca
+Cavar e proteger a parede, tudo ao mesmo tempo
+Brunel patenteou o escudo em mil oitocentos e dezoito
+Em mil oitocentos e vinte e cinco, ele começou um túnel debaixo do rio Tâmisa
+Mas o rio invadiu o túnel duas vezes, e o filho dele, Isambard, quase morreu
+Mesmo assim, o túnel abriu em mil oitocentos e quarenta e três
+Agora, vamos abrir um tatuzão
+Na frente, uma roda gira e esmaga a terra
+Atrás, cinquenta pistões empurram a máquina contra os anéis de concreto
+E ela mesma monta o anel novo, igual ao verme
+A roda do tatuzão de São Paulo tem uns onze metros e meio, a altura de um prédio de quatro andares
+Tudo isso nasceu de um verme
+Comenta VERME se você nunca imaginou isso

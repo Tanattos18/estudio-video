@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "tatuzao-metro",
+      "empresa": "pessoal",
+      "titulo": "Esse verme come navios e virou o tatuzão do metrô",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "akylla/tatuzao-metro.mp4",
+      "notas": "Medidor: ok (55,6 s, 66 mudanças = 11,9/10s, maior trecho parado 2,7 s, -14,7 LUFS, pico -3,0 dBTP). Trilha reaproveitada do cinto-seguranca (ACE-Step travou 3x na decodificação). Postar 01/12/2026 21h.",
+      "atualizado": "2026-11-30",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/tatuzao-metro.txt"
+        }
+      ]
+    },
+    {
       "id": "cafeteira-expresso",
       "empresa": "pessoal",
       "titulo": "Por que todo café expresso tem 9 bar? Foi um acaso",
