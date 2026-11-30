@@ -1,1 +1,5 @@
 piper-tts==1.8.0
+
+# Postagem no YouTube do Akylla pela API oficial (autorizada pelo usuário em 30/11/2026): canais/scripts/postar_youtube.py
+google-api-python-client
+google-auth-oauthlib

@@ -14,6 +14,10 @@ Nunca use nada pago ou que exija conta/chave de API, mesmo que uma skill sugira:
   `WATCH_WHISPER_BACKEND=none` (`~/.config/watch/.env`); vídeo sem legenda se transcreve com `programas/legendas/legendar.py`
 - ElevenLabs, OpenAI/Groq Whisper API
 
+**Exceção autorizada pelo usuário em 30/11/2026:** a YouTube Data API v3 (grátis) para o agente postar no **YouTube do Akylla Studio**
+(vídeos do Akylla e do Tamanho de Tudo): `canais/scripts/postar_youtube.py` (passo a passo e a trava de projeto sem auditoria em
+`canais/producao/POSTAGEM-YOUTUBE.md`; acesso em `C:\estudio-video\youtube-akylla`, nunca no git). Não vale para outro canal ou uso.
+
 **Exceção ENCERRADA em 30/11/2026 (o usuário parou o canal DKS GAMES):** era assim: a YouTube Data API v3 (grátis), só para a postagem automática
 do canal de cortes DKS GAMES (@dksgames_clips), pela skill `postar-shorts` (`client_secret.json` e `token.json` em
 `~/clipper-gta6/postagens/`, nunca no git). Também a YouTube Analytics API (só leitura, comando `metricas`),
@@ -139,7 +143,8 @@ Com 5 temas pendentes ou menos, ele pede ao Claude mais 25 (Lumi: histórias bí
 **Agente diário (30/11/2026):** `Agente diario.bat` → `programas/bat/agente.ps1` (roda o plano do dia: Akylla, Tamanho e Lumi em sequência pelo
 `fazer-video.ps1`, um canal por vez, relatório em `logs/agente-DATA.txt` aberto no Bloco de Notas) e `agendar-agente.ps1` (tarefa
 "Estudio - Agente diario" no Agendador do Windows, com acordar da suspensão; `-Status`, `-Remover`). Plano em `canais/producao/config.json`,
-campo `agente` (hora, canais, quantidade, dias). Roda no notebook pessoal. Nada é publicado: os vídeos ficam em `revisao`.
+campo `agente` (hora, canais, quantidade, dias). Roda no notebook pessoal. Depois de produzir, envia ao YouTube do Akylla os prontos com data futura (privado + publicação na hora do `.txt`,
+`postar_youtube` no config) e confere os enviados; TikTok e comentário fixado continuam com o usuário.
 `Atualizar estudio.bat` (`programas/bat/atualizar-pasta.ps1`, `-Simular` só mostra): deixa a pasta igual ao GitHub nos dois repositórios
 (o que só existe na máquina vai antes para um ramo `backup-MAQUINA-DATA` no GitHub e para a Lixeira), refaz as junções, roda o
 `instalar.ps1` (com `-Musica` se faltar o ACE-Step) e confere o login e os 3 canais. Não roda com produção em andamento (trava).

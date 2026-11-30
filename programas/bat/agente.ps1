@@ -67,7 +67,19 @@ try {
   Remove-Item Env:\ESTUDIO_AGENTE -ErrorAction SilentlyContinue
 }
 
+# Postagem no YouTube do Akylla (API oficial, autorizada pelo usuário em 30/11/2026): envia os prontos já agendados e confere os enviados
+if ($cfg.agente.postar_youtube) {
+  $py = Join-Path $raiz 'programas\voz\.venv\Scripts\python.exe'
+  $postar = Join-Path $raiz 'canais\scripts\postar_youtube.py'
+  $env:ESTUDIO_AGENTE = '1'
+  Anotar '--- YouTube do Akylla: enviar os prontos e conferir os enviados ---'
+  foreach ($cmd in @('enviar --real', 'conferir')) {
+    & $py $postar ($cmd -split ' ') 2>&1 | ForEach-Object { "$_" } | Where-Object { $_ -match 'AGENDADO|PULADO|ERRO|TRAVADO|PARADO|NAO_AUTORIZADO|COMENTADO|ATENÇÃO|Nada para enviar|public|private|Limite' } | ForEach-Object { Anotar "   $_" }
+  }
+  Remove-Item Env:\ESTUDIO_AGENTE -ErrorAction SilentlyContinue
+}
+
 $total = ($resumo | Measure-Object prontos -Sum).Sum
-Anotar "===== Fim: $total vídeo(s) pronto(s) para revisar e postar (painel: Abrir painel.bat; .txt ao lado de cada MP4). Nada foi publicado. ====="
+Anotar "===== Fim: $total vídeo(s) pronto(s) para revisar e postar (painel: Abrir painel.bat; .txt ao lado de cada MP4). Nada foi publicado sem a data do .txt; TikTok e o comentário fixado continuam à mão. ====="
 # De manhã o relatório já está aberto na tela
 Start-Process notepad.exe "`"$relatorio`""
