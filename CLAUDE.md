@@ -14,7 +14,7 @@ Nunca use nada pago ou que exija conta/chave de API, mesmo que uma skill sugira:
   `WATCH_WHISPER_BACKEND=none` (`~/.config/watch/.env`); vídeo sem legenda se transcreve com `programas/legendas/legendar.py`
 - ElevenLabs, OpenAI/Groq Whisper API
 
-**Exceção autorizada pelo usuário em 19/11/2026:** a YouTube Data API v3 (grátis), só para a postagem automática
+**Exceção ENCERRADA em 30/11/2026 (o usuário parou o canal DKS GAMES):** era assim: a YouTube Data API v3 (grátis), só para a postagem automática
 do canal de cortes DKS GAMES (@dksgames_clips), pela skill `postar-shorts` (`client_secret.json` e `token.json` em
 `~/clipper-gta6/postagens/`, nunca no git). Também a YouTube Analytics API (só leitura, comando `metricas`),
 autorizada em 19/11/2026, para aprender quais cortes funcionam. Não vale para nenhum outro canal ou uso.
@@ -210,6 +210,10 @@ e skill `canal-por-dentro`; fila em `canais/akylla/temas/temas.json`; horários 
 - O primeiro quadro é a miniatura: título já visível em t=0.
 
 ## Cortes de lives de games (PT-BR) → Shorts do @dksgames6851
+
+**ENCERRADO pelo usuário em 30/11/2026** ("não vou mais postar"): o foco é só **Akylla Studio (com o Tamanho de Tudo) e Lumi**.
+Os atalhos `Fazer cortes.bat` e `Postar shorts.bat` foram para a Lixeira; `fazer_cortes.py` e `postar.py` param na entrada.
+O texto abaixo fica só como arquivo.
 
 - **`Fazer cortes.bat`** (sem menu: cada clique = uma live, cortada no máximo; para só ver ou conferir:`n  `fazer_cortes.py --so-decidir` / `--so-verificar`): faz `git pull` nos dois repositórios e
   segue o que está no git: `canais/cortes/POLITICAS.md` (regras), `config.json` (nota mínima 62, busca, bloqueados) e

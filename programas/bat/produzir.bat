@@ -46,6 +46,8 @@ if "%RC%"=="4" echo  Nada para fazer agora (motivo acima: fila vazia ou limite d
 goto :fim
 
 :cortes
+echo  Canal de cortes (DKS GAMES) encerrado pelo usuario em 30/11/2026: nada e cortado nem postado.
+goto :fim
 rem Cortes de lives: motor em Python (canais\cortes\fazer_cortes.py) com o Python do clipper
 set "PY=%USERPROFILE%\clipper-gta6\ambiente\Scripts\python.exe"
 set "MOTOR=%CD%\canais\cortes\fazer_cortes.py"

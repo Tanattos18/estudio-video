@@ -1,14 +1,13 @@
 # Estúdio de Vídeo (custo zero)
 
 Estúdio local para criar vídeos com animação 3D, narração, músicas e legendas, sem assinatura e sem marca d'água.
-Produz hoje estes canais automaticamente, um vídeo por vez (o GitHub é a fonte da verdade; vídeo já postado sai das pastas):
+Produz hoje **dois canais** (Akylla Studio, que também recebe o Tamanho de Tudo, e Lumi Bloquinhos) automaticamente, um vídeo por vez (o GitHub é a fonte da verdade; vídeo já postado sai das pastas):
 
 | Canal | O que é | Formato |
 | --- | --- | --- |
-| **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 60 a 90 s, YouTube Shorts + TikTok, formato "história com gente" |
-| **Tamanho de Tudo** | comparação de escala com números exagerados ("quantos carros pesam um avião?"). Em produção desde 18/11/2026, postado no Akylla | 9:16, 45 a 75 s, no Akylla Studio |
+| **Akylla Studio** | "como funciona por dentro": máquinas do dia a dia em 3D (60% carro, 30% casa, 10% teste) | 9:16, 45 a 60 s, YouTube Shorts + TikTok, formato "história com gente" |
+| **Tamanho de Tudo** | comparação de escala com números exagerados ("quantos carros pesam um avião?"). Em produção desde 18/11/2026, postado no Akylla | 9:16, 45 a 60 s, no Akylla Studio |
 | **Lumi Bloquinhos** | canal infantil evangélico, série "Lumi na Bíblia": a turma Lumi, Eloá e Miguel visita as histórias da Bíblia como turista, com louvor e o "Versículo da Lumi" | 16:9, episódios de 6 a 8 min, YouTube |
-| **Cortes (DKS GAMES)** | cortes de lives de games em PT-BR viram Shorts, postados pelo `Postar shorts.bat` | 9:16, Shorts |
 
 Também tem projetos avulsos (igreja, campanhas da Akylla Shop e da Akylla Studio, demos) em `projetos-avulsos\`.
 
@@ -23,7 +22,6 @@ Na pasta do estúdio, dê dois cliques em:
 | **`Fazer video Akylla.bat`** | o próximo tema da fila do Akylla |
 | **`Fazer video Lumi.bat`** | o próximo episódio da Lumi |
 | **`Fazer video Tamanho.bat`** | o próximo vídeo do Tamanho de Tudo (sem limite; com 5 temas ou menos na fila, entram mais 25) |
-| **`Fazer cortes.bat`** / **`Postar shorts.bat`** | cortes de lives (DKS GAMES) e a postagem dos Shorts |
 | **`Atualizar estudio.bat`** | deixa a pasta igual ao GitHub (traz as atualizações, conserta as pastas, instala o que falta). Rode antes de produzir em outro notebook |
 | **`Verificar estudio.bat`** | confere se tudo está instalado (não gasta o plano). Use depois de instalar ou se algo falhar |
 | **`Abrir painel.bat`** | painel com todos os vídeos (http://127.0.0.1:4173) |

@@ -620,6 +620,7 @@ def cmd_autoteste():
 
 
 def main():
+    sys.exit("Canal de cortes (DKS GAMES) encerrado pelo usuário em 30/11/2026: nada é cortado nem postado. O código fica só de arquivo.")
     a = sys.argv[1:]
     if not a or a[0] in ("-h", "--help", "ajuda"):
         print(__doc__)

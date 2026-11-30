@@ -1,6 +1,6 @@
 ---
 name: postar-shorts
-description: Prepara e controla a postagem dos cortes do Clipper do GTA 6 como YouTube Shorts no canal @dksgames6851 (modo manual, custo zero) — fila com horários fixos, validação de cada corte e registro do que já foi postado. Use quando a pessoa disser "posta os shorts", "qual o próximo short", "agenda os cortes", "como está a fila de postagem", "aprova o corte X", "já postei o corte X" ou quiser mudar a estratégia de postagem.
+description: ENCERRADO em 30/11/2026 (o usuário parou o canal DKS GAMES; não use para cortar nem postar). Prepara e controla a postagem dos cortes do Clipper do GTA 6 como YouTube Shorts no canal @dksgames6851 (modo manual, custo zero) — fila com horários fixos, validação de cada corte e registro do que já foi postado. Use quando a pessoa disser "posta os shorts", "qual o próximo short", "agenda os cortes", "como está a fila de postagem", "aprova o corte X", "já postei o corte X" ou quiser mudar a estratégia de postagem.
 ---
 
 # Postar Shorts (cortes do GTA 6)
