@@ -22,6 +22,7 @@ Na pasta do estúdio, dê dois cliques em:
 | **`Fazer video Akylla.bat`** | o próximo tema da fila do Akylla |
 | **`Fazer video Lumi.bat`** | o próximo episódio da Lumi |
 | **`Fazer video Tamanho.bat`** | o próximo vídeo do Tamanho de Tudo (sem limite; com 5 temas ou menos na fila, entram mais 25) |
+| **`Agente diario.bat`** | o **agente**: agenda no Windows para produzir sozinho, toda noite, os vídeos do dia (Akylla, Tamanho e Lumi, um por vez) e deixa o relatório aberto de manhã. Plano em `canais\producao\config.json` (`agente`) |
 | **`Atualizar estudio.bat`** | deixa a pasta igual ao GitHub (traz as atualizações, conserta as pastas, instala o que falta). Rode antes de produzir em outro notebook |
 | **`Verificar estudio.bat`** | confere se tudo está instalado (não gasta o plano). Use depois de instalar ou se algo falhar |
 | **`Abrir painel.bat`** | painel com todos os vídeos (http://127.0.0.1:4173) |

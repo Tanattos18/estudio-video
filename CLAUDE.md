@@ -136,6 +136,10 @@ por canal (`logs/producao-CANAL.trava`), só repete quando o limite do plano aca
 (`pronto`/`agendado`/`publicado` em `temas.json`; Lumi: `feito` em `lumi/temas/historias.json`, via `scripts/historias.mjs`), nunca do MP4.
 No fim de cada vídeo o .bat marca o status e faz commit + push (só arquivos do canal, painel e `videos-prontos/CANAL`).
 Com 5 temas pendentes ou menos, ele pede ao Claude mais 25 (Lumi: histórias bíblicas) e envia ao git.
+**Agente diário (30/11/2026):** `Agente diario.bat` → `programas/bat/agente.ps1` (roda o plano do dia: Akylla, Tamanho e Lumi em sequência pelo
+`fazer-video.ps1`, um canal por vez, relatório em `logs/agente-DATA.txt` aberto no Bloco de Notas) e `agendar-agente.ps1` (tarefa
+"Estudio - Agente diario" no Agendador do Windows, com acordar da suspensão; `-Status`, `-Remover`). Plano em `canais/producao/config.json`,
+campo `agente` (hora, canais, quantidade, dias). Roda no notebook pessoal. Nada é publicado: os vídeos ficam em `revisao`.
 `Atualizar estudio.bat` (`programas/bat/atualizar-pasta.ps1`, `-Simular` só mostra): deixa a pasta igual ao GitHub nos dois repositórios
 (o que só existe na máquina vai antes para um ramo `backup-MAQUINA-DATA` no GitHub e para a Lixeira), refaz as junções, roda o
 `instalar.ps1` (com `-Musica` se faltar o ACE-Step) e confere o login e os 3 canais. Não roda com produção em andamento (trava).
