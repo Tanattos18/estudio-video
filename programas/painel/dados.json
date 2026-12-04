@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "impressora-fila-travada",
+      "empresa": "pessoal",
+      "titulo": "Impressora não imprime? A fila travou",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "suporte/impressora-fila-travada.mp4",
+      "notas": "Medidor ok: 6,5 mudanças/10 s, maior trecho parado 2,6 s, -14,6 LUFS, 50,8 s. Postar sáb 05/12/2026 12h.",
+      "atualizado": "2026-12-04",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "suporte/impressora-fila-travada.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "suporte/impressora-fila-travada.jpg"
+        }
+      ]
+    },
+    {
       "id": "tatuzao-metro",
       "empresa": "pessoal",
       "titulo": "Esse verme come navios e virou o tatuzão do metrô",

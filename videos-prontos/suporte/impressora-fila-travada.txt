@@ -1,0 +1,96 @@
+################################################################################
+  AKYLLA STUDIO | SUPORTE DE TI  |  IMPRESSORA NÃO IMPRIME? A FILA TRAVOU
+  Postar em: sábado 05/12/2026 às 12h (Brasília), mesmo horário no Instagram, no Facebook e no YouTube
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\suporte\impressora-fila-travada.mp4
+Duração ......: 0min51  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 18 MB
+Volume .......: -14,6 LUFS (medido)
+Capa .........: videos-prontos\suporte\impressora-fila-travada.jpg (1º quadro; o problema já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Impressora não imprime? A fila travou
+Categoria ....: impressora   |  Nº na fila: 0
+Problema (1º s): Impressora não imprime? A fila travou
+Por dentro ...: Mostra o spooler do Windows como uma fila de documentos: um arquivo estragado (vermelho) fica parado na frente e todos os outros esperam atrás dele.
+Os 3 passos ..: 1) Cancelar todos os documentos da fila e desligar a impressora por 10 segundos  2) Parar o serviço "Spooler de Impressão" (Windows + R, services.msc)  3) Apagar só os arquivos da pasta spool\PRINTERS e clicar em Iniciar no serviço
+Fontes .......: Microsoft Suporte, "Fix print job stuck in queue errors in Windows" (https://support.microsoft.com/windows/fix-print-job-stuck-in-queue-errors-in-windows-9ee21bad-4488-45b5-b497-2d8299bd74aa); Dell Suporte, limpar a fila de impressão no Windows (https://www.dell.com/support/kbdoc/en-ca/000125904); Microsoft Q&A, "Print Queue won't clear Windows 10" (https://learn.microsoft.com/en-us/answers/questions/3797063); Ask Leo, "My Print Queue is Stuck" (https://askleo.com/print-queue-is-stuck/)
+Medidor ......: ok (33 mudanças de tela = 6,5 a cada 10 s; maior trecho sem mudança 2,6 s; sem tela estourada; integrado -14,6 LUFS, pico -3,1 dBTP; sem silêncio morto entre as falas)
+
+== 3. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até 100 caracteres):
+Impressora não imprime? A fila travou (resolva em 3 passos)
+
+DESCRIÇÃO:
+A impressora parou e o documento fica "na fila" sem sair? Um arquivo estragado trava a fila do Windows inteira.
+1) Cancele todos os documentos da fila e desligue a impressora por 10 segundos.
+2) Aperte Windows + R, digite services.msc e pare o "Spooler de Impressão".
+3) Abra a pasta spool\PRINTERS, apague só os arquivos de dentro (seus arquivos originais continuam no computador) e clique em Iniciar no serviço.
+Não resolveu? A Akylla Studio resolve pra você: WhatsApp (62) 99165-7619
+
+Sons: sons sintetizados (sem terceiros). Animação 3D própria.
+
+#suportedeti #dicasdeti #pequenasempresas #impressora #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+impressora não imprime, fila de impressão travada, spooler de impressão, impressora na fila, como limpar fila de impressão, suporte de TI, dicas de TI, pequenas empresas, Windows, impressora travada, Akylla Studio
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 05/12/2026 às 12:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual problema de TI mais atrapalha a sua empresa? Conta aqui que o próximo vídeo pode ser sobre ele.
+
+== 4. INSTAGRAM (Reels) ========================================================
+LEGENDA (até 2.200 caracteres; use 400 a 900; só a 1ª linha aparece antes do "mais"):
+Impressora não imprime? A fila travou 🖨️
+Isso acontece quando um único arquivo estragado trava a fila do Windows (o spooler) e todos os outros documentos ficam esperando atrás dele. Dá pra destravar sozinho, sem chamar ninguém:
+1️⃣ Cancele todos os documentos da fila e desligue a impressora por 10 segundos
+2️⃣ Aperte Windows + R, digite services.msc e pare o "Spooler de Impressão"
+3️⃣ Apague só os arquivos da pasta spool\PRINTERS e clique em Iniciar no serviço (seus arquivos originais continuam no computador)
+Não resolveu? A Akylla Studio resolve pra você 👉 WhatsApp (62) 99165-7619
+Qual problema de TI mais atrapalha a sua empresa? Conta aqui 👇
+#suportedeti #dicasdeti #pequenasempresas #empreendedorismo #tecnologia #impressora
+
+CONFIGURAÇÃO:
+- Capa: a capa do vídeo (o problema na tela); conferir o recorte quadrado do perfil
+- Compartilhar também no Feed: SIM
+- Rótulo de IA: NÃO (animação própria)  |  Local: cidade da empresa, se quiser
+- Programar: 05/12/2026 às 12:00
+
+== 5. FACEBOOK (Reels, página da Akylla Studio) ================================
+LEGENDA (aceita texto longo; use 300 a 700):
+Impressora não imprime? A fila travou 🖨️
+Um arquivo estragado trava a fila do Windows e todos os outros documentos esperam atrás dele.
+1) Cancele todos os documentos da fila e desligue a impressora por 10 segundos
+2) Aperte Windows + R, digite services.msc e pare o "Spooler de Impressão"
+3) Apague só os arquivos da pasta spool\PRINTERS e clique em Iniciar no serviço
+Não resolveu? Chame a Akylla Studio no WhatsApp: (62) 99165-7619
+#suportedeti #pequenasempresas #impressora
+
+CONFIGURAÇÃO:
+- Publicar como Reels na página da Akylla Studio (não no perfil pessoal)
+- Botão: "Enviar mensagem pelo WhatsApp", se a página tiver o WhatsApp ligado
+- Programar: 05/12/2026 às 12:00
+
+== 6. CHECKLIST =================================================================
+[ ] YouTube Shorts programado e hora conferida       Link: ______________________
+[ ] Instagram Reels programado (também no Feed)
+[ ] Facebook Reels programado na página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--suporte) e "publicado" no painel
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+A impressora parou de novo? O documento fica na fila e nada sai
+Por dentro, um único arquivo estragado trava a fila do Windows inteira
+Dá pra destravar sozinho, em três passos
+Passo um: abra a fila e cancele todos os documentos
+Depois desligue a impressora, espere dez segundos e ligue de novo
+Passo dois: aperte Windows mais R, digite services ponto msc e pare o Spooler de Impressão
+Passo três: abra a pasta spool, PRINTERS, e apague só os arquivos de dentro
+Isso tira só os trabalhos presos: seus arquivos originais continuam no computador
+Volte no serviço e clique em Iniciar
+Pronto, a fila voltou a andar
+Não resolveu? A Akylla Studio resolve pra você
+Chama no WhatsApp: seis dois, nove nove um seis cinco, sete seis um nove
