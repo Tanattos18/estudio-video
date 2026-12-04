@@ -136,6 +136,7 @@ foreach ($repo in '.', 'canais') {
 Passo '2. Conferindo a estrutura das pastas'
 $juncoes = @(
   @('canais\tamanho\node_modules', 'canais\akylla\node_modules'),               # Tamanho usa o React do Akylla
+  @('canais\suporte\node_modules', 'canais\akylla\node_modules'),               # Suporte de TI também (04/12/2026)
   @('projetos-avulsos\remotion\predio-timelapse\node_modules', 'canais\akylla\node_modules'),
   @('canais\jogos\videos\vo-videogame\node_modules', 'canais\akylla\node_modules')  # piloto do canal de jogos (26/11/2026)
 )
@@ -145,7 +146,7 @@ foreach ($j in $juncoes) {
     if (-not $Simular) { cmd /c "mklink /J `"$($j[0])`" `"$($j[1])`"" | Out-Null }
   }
 }
-foreach ($d in 'logs', 'videos-prontos\akylla', 'videos-prontos\lumi', 'videos-prontos\tamanho', 'videos-prontos\outros') {
+foreach ($d in 'logs', 'videos-prontos\akylla', 'videos-prontos\lumi', 'videos-prontos\tamanho', 'videos-prontos\suporte', 'videos-prontos\outros') {
   if (-not (Test-Path $d)) { Write-Host "   criando $d"; if (-not $Simular) { New-Item -ItemType Directory -Force $d | Out-Null } }
 }
 Write-Host '   ok'
@@ -164,7 +165,7 @@ else {
 # ---------- 4. Conferência ----------
 Passo '4. Conferindo login do Claude e os três canais'
 # (o login do Claude agora é conferido pelo -SoVerificar de cada canal, logo abaixo)
-foreach ($canal in 'akylla', 'lumi', 'tamanho') {
+foreach ($canal in 'akylla', 'lumi', 'tamanho', 'suporte') {
   $s = cmd /c "powershell -NoProfile -ExecutionPolicy Bypass -File canais\fazer-video.ps1 $canal -SoVerificar 2>&1"
   if ($s -match 'tudo certo') { Write-Host "   $($canal): tudo certo" }
   else { Aviso "$($canal): falta algo"; $s | Where-Object { $_ -match '^\s+- ' } | ForEach-Object { Aviso $_.Trim() }; $pendencias.Add("Canal $($canal): veja o que falta acima (Verificar estudio.bat).") }
