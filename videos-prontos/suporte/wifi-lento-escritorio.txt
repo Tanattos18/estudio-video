@@ -1,0 +1,96 @@
+################################################################################
+  AKYLLA STUDIO | SUPORTE DE TI  |  WI-FI LENTO NO ESCRITÓRIO
+  Postar em: segunda-feira 07/12/2026 às 12h (Brasília), mesmo horário no Instagram, no Facebook e no YouTube
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\suporte\wifi-lento-escritorio.mp4
+Duração ......: 0min52  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 22,7 MB
+Volume .......: -14,2 LUFS (medido)
+Capa .........: videos-prontos\suporte\wifi-lento-escritorio.jpg (1º quadro; o problema já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Por que o Wi-Fi do escritório fica lento
+Categoria ....: rede   |  Nº na fila: 2
+Problema (1º s): O Wi-Fi do escritório não para de travar? Calma, tem conserto
+Por dentro ...: O sinal sai do roteador e bate em paredes de concreto, no aquário e no micro-ondas (que usa a mesma faixa de 2,4 GHz), e chega fraco nas mesas do fundo.
+Os 3 passos ..: 1) Colocar o roteador no meio do escritório, num lugar alto e aberto (nunca no chão, atrás de armário ou no canto)  2) Afastar o roteador do micro-ondas (uns 3 metros), do aquário e de espelhos grandes  3) Se ainda não chega, instalar um segundo ponto de acesso ligado por cabo ao roteador (repetidor sem cabo ajuda, mas rende menos)
+Fontes .......: Catraca Livre https://catracalivre.com.br/noticias/colocar-o-roteador-wi-fi-em-um-local-elevado-e-longe-de-paredes-o-que-isso-faz-e-por-que-os-especialistas-recomendam/ | Carta Capital https://www.cartacapital.com.br/toquetec/onde-colocar-seu-roteador-para-ter-wi-fi-perfeito-em-toda-a-casa/ | Hardware.com.br https://www.hardware.com.br/artigos/dispositivos-que-prejudicam-wifi/ | Catraca Livre (lugares proibidos) https://catracalivre.com.br/entretenimento/os-lugares-proibidos-de-se-instalar-o-roteador-wi-fi | Tecnoblog https://tecnoblog.net/responde/qual-e-a-diferenca-entre-repetidor-e-access-point-entenda-os-detalhes-de-cada-um/ | Hardware.com.br (repetidores) https://www.hardware.com.br/guias/usando-repetidores/ | Cisco (extend radio coverage) https://bxin.cisco.com/c/pt_br/support/docs/wireless/aironet-340-series/66091-wlan-extend-radio-coverage.pdf
+Medidor ......: medir_video.py --conferir: ok (30 mudanças de tela, 5,7 a cada 10 s; maior trecho sem mudança 3,2 s; tela clara 0,0 s quase branca; integrado -14,2 LUFS; pico -1,4 dBTP)
+
+== 3. YOUTUBE (Shorts, canal Akylla Studio) ====================================
+TÍTULO (até 100 caracteres):
+Wi-Fi do escritório travando? Faça estes 3 ajustes
+
+DESCRIÇÃO:
+O sinal do Wi-Fi bate em paredes, aquário e micro-ondas e chega fraco nas mesas. Dá pra melhorar sem gastar muito.
+1) Coloque o roteador no meio do escritório, num lugar alto e aberto (nunca no chão ou no canto).
+2) Afaste o roteador do micro-ondas (uns 3 metros), do aquário e de espelhos grandes.
+3) Se ainda não chega, use um segundo ponto de acesso ligado por cabo ao roteador.
+Não resolveu? A Akylla Studio resolve pra você: WhatsApp (62) 99165-7619
+
+Sons: efeitos sintetizados. Animação 3D própria.
+
+#suportedeti #dicasdeti #pequenasempresas #wifi #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+wifi lento, wifi do escritório, como melhorar o wifi, posição do roteador, roteador wifi, sinal fraco wifi, access point, repetidor wifi, rede para empresas, pequenas empresas, suporte de TI, dicas de TI, Akylla Studio
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 07/12/2026 às 12:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual problema de TI mais atrapalha a sua empresa? Conta aqui que o próximo vídeo pode ser sobre ele
+
+== 4. INSTAGRAM (Reels) ========================================================
+LEGENDA (até 2.200 caracteres; use 400 a 900; só a 1ª linha aparece antes do "mais"):
+O Wi-Fi do escritório não para de travar? Tem conserto 📶
+O sinal sai do roteador e bate em parede grossa, aquário e micro-ondas, que usa a mesma faixa do Wi-Fi. Por isso as mesas do fundo ficam com sinal fraco e a reunião online cai na hora errada.
+1️⃣ Coloque o roteador no meio do escritório, num lugar alto e aberto (nunca no chão, atrás de armário ou no canto)
+2️⃣ Afaste ele do micro-ondas (uns 3 metros), do aquário e de espelhos grandes
+3️⃣ Se ainda não chega, instale um segundo ponto de acesso ligado por cabo ao roteador (repetidor sem cabo ajuda, mas rende menos)
+Não resolveu? A Akylla Studio resolve pra você 👉 WhatsApp (62) 99165-7619
+Onde está o roteador da sua empresa? Conta aqui 👇
+#suportedeti #dicasdeti #pequenasempresas #empreendedorismo #tecnologia #wifi #roteador
+
+CONFIGURAÇÃO:
+- Capa: a capa do vídeo (o problema na tela); conferir o recorte quadrado do perfil
+- Compartilhar também no Feed: SIM
+- Rótulo de IA: NÃO (animação própria)  |  Local: Goiânia, GO (opcional)
+- Programar: 07/12/2026 às 12:00
+
+== 5. FACEBOOK (Reels, página da Akylla Studio) ================================
+LEGENDA (aceita texto longo; use 300 a 700):
+O Wi-Fi do escritório não para de travar? Tem conserto 📶
+O sinal bate em parede, aquário e micro-ondas e chega fraco nas mesas do fundo.
+1) Roteador no meio do escritório, num lugar alto e aberto.
+2) Longe do micro-ondas (uns 3 metros), do aquário e de espelhos grandes.
+3) Se ainda não chega, um segundo ponto de acesso ligado por cabo ao roteador.
+Não resolveu? Chame a Akylla Studio no WhatsApp: (62) 99165-7619
+#suportedeti #pequenasempresas #wifi
+
+CONFIGURAÇÃO:
+- Publicar como Reels na página da Akylla Studio (não no perfil pessoal)
+- Botão: "Enviar mensagem pelo WhatsApp", se a página tiver o WhatsApp ligado
+- Programar: 07/12/2026 às 12:00
+
+== 6. CHECKLIST =================================================================
+[ ] YouTube Shorts programado e hora conferida       Link: ______________________
+[ ] Instagram Reels programado (também no Feed)
+[ ] Facebook Reels programado na página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--suporte) e "publicado" no painel
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+O Wi-Fi do escritório não para de travar? Calma, tem conserto
+Por dentro, o sinal sai do roteador, bate nas paredes, e o micro-ondas e o aquário ainda atrapalham
+Dá pra melhorar em três passos
+Passo um: coloque o roteador no meio do escritório, num lugar alto e aberto
+Nunca no chão, atrás de armário ou no canto
+Passo dois: afaste ele do micro-ondas, do aquário e de espelhos grandes
+Pelo menos três metros do micro-ondas
+Passo três: se ainda não chega, ponha um segundo ponto de acesso, ligado por cabo ao roteador
+Sem cabo, um repetidor ajuda, mas rende menos
+Pronto, o sinal chega forte em todas as mesas
+Não resolveu? A Akylla Studio resolve pra você
+Chama no WhatsApp: seis dois, nove nove um seis cinco, sete seis um nove

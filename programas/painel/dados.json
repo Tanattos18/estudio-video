@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "wifi-lento-escritorio",
+      "empresa": "pessoal",
+      "titulo": "Por que o Wi-Fi do escritório fica lento",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "suporte/wifi-lento-escritorio.mp4",
+      "notas": "Medidor ok: 52,7 s, 5,7 mudanças/10 s, maior trecho 3,2 s, -14,2 LUFS, pico -1,4 dBTP",
+      "atualizado": "2026-12-05",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "suporte/wifi-lento-escritorio.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "suporte/wifi-lento-escritorio.jpg"
+        }
+      ]
+    },
+    {
       "id": "golpe-boleto-falso",
       "empresa": "pessoal",
       "titulo": "O golpe do boleto falso que pega empresas",
