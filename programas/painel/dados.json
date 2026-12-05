@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "golpe-boleto-falso",
+      "empresa": "pessoal",
+      "titulo": "O golpe do boleto falso que pega empresas",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "suporte/golpe-boleto-falso.mp4",
+      "notas": "Medidor ok: 6,0 mudanças/10 s, maior trecho parado 2,7 s, -14,4 LUFS, 50,3 s. Postar dom 06/12/2026 12h",
+      "atualizado": "2026-12-05",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "suporte/golpe-boleto-falso.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "suporte/golpe-boleto-falso.jpg"
+        }
+      ]
+    },
+    {
       "id": "impressora-fila-travada",
       "empresa": "pessoal",
       "titulo": "Impressora não imprime? A fila travou",
