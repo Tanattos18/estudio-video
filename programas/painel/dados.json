@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "pulmao",
+      "empresa": "pessoal",
+      "titulo": "Ela parou de respirar: o pulmão por dentro",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "akylla/pulmao.mp4",
+      "notas": "Medidor ok: 48,4 s, 6,0 mudanças/10 s, maior trecho parado 3,0 s, sem tela clara, -14,8 LUFS, pico -2,7 dBTP. Postar 08/12/2026 21h.",
+      "atualizado": "2026-12-07",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/pulmao.txt"
+        }
+      ]
+    },
+    {
       "id": "plataforma-petroleo",
       "empresa": "pessoal",
       "titulo": "Como funciona uma plataforma de petróleo por dentro",

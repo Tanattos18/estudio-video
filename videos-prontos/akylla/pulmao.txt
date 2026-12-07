@@ -1,0 +1,72 @@
+################################################################################
+  AKYLLA STUDIO  |  PULMÃO
+  Postar em: terça-feira 08/12/2026 às 21h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos/akylla/pulmao.mp4
+Duração ......: 0min48  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 18 MB
+Volume .......: -14,8 LUFS (medido), pico -2,7 dBTP
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como funciona o pulmão por dentro
+Categoria ....: teste   |  Nº na fila: 46
+Gancho (1º s) : Ela parou de respirar
+Resumo .......: Em 1928, uma menina de 8 anos com pólio parou de respirar no hospital infantil de Boston. Os engenheiros Philip Drinker e Louis Shaw ligaram o pulmão de aço, que puxava o ar por ela, e ela voltou a respirar. Depois o vídeo mostra como o pulmão de verdade faz isso: o ar entra, desce pela traqueia e se divide em tubos cada vez menores até os alvéolos, uns 300 milhões por pulmão. Na parede finíssima deles o oxigênio passa para o sangue e o gás carbônico sai. Abertos, daria uns 70 metros quadrados, um apartamento. Fecha voltando à menina, com o pedido de comentário AR.
+Fatos usados .: primeiro uso clínico do pulmão de aço de Drinker e Shaw em 12/10/1928, no Boston Children's Hospital, numa menina de 8 anos com pólio (Harvard T.H. Chan, MassMoments, Wikipedia); ~300 milhões de alvéolos por pulmão (OpenStax Biology 2e, Univ. of Illinois); ~70 m² de superfície (US Army Medical Museum 70 m², OpenStax 75 m²; o vídeo diz "uns setenta"). O desfecho da menina varia entre as fontes, por isso o vídeo só diz que ela voltou a respirar. Detalhes em canais/akylla/videos/pulmao/fontes.md.
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Ela parou de respirar, e uma caixa de metal a salvou
+
+DESCRIÇÃO:
+Como o ar vira oxigênio no seu sangue?
+Entre no pulmão e veja o que acontece lá dentro: a traqueia, os tubos que se dividem, os alvéolos e a troca de oxigênio por gás carbônico, além da história do pulmão de aço de 1928.
+
+Sons: sons sintetizados e trilha original (ACE-Step), sem efeitos de terceiros. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #pulmao #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+pulmão, como funciona o pulmão, alvéolos, respiração, pulmão de aço, iron lung, pólio, poliomielite, Philip Drinker, troca de gases, oxigênio, corpo humano, animação 3D, curiosidades, como funciona
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 08/12/2026 às 21:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Você respirou fundo agora? Comenta AR
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Ela parou de respirar, e uma caixa de metal a salvou 🫁
+Em 1928, no hospital infantil de Boston, uma menina de 8 anos com pólio não conseguia mais puxar o ar. Os engenheiros Philip Drinker e Louis Shaw ligaram o pulmão de aço, uma máquina que puxava o ar por ela. No vídeo você vê por dentro como o pulmão de verdade faz isso: a traqueia, os tubos que se dividem, os alvéolos e a troca do oxigênio pelo gás carbônico no sangue.
+Cada pulmão tem uns 300 milhões de alvéolos, e abertos eles cobririam uns 70 metros quadrados: um apartamento.
+Você respirou fundo agora? Comenta AR 👇
+#comofunciona #pordentro #curiosidades #pulmao #corpohumano
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 08/12/2026 às 21:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Em mil novecentos e vinte e oito, uma menina de oito anos parou de respirar
+Era pólio, e o corpo dela não conseguia mais puxar o ar
+No hospital infantil de Boston, dois engenheiros ligaram uma caixa de metal
+Philip Drinker e Louis Shaw tinham feito o pulmão de aço
+Ele puxava o ar pra dentro dela, e ela voltou a respirar
+Mas como o pulmão de verdade faz isso
+O ar entra, desce pela traqueia e se divide em tubos cada vez menores
+No fim de cada um tem um saquinho, o alvéolo
+Cada pulmão tem uns trezentos milhões deles
+Na parede finíssima deles, o oxigênio passa pro sangue e o gás carbônico sai
+Abertos, daria uns setenta metros quadrados: um apartamento
+Cada respiração é uma troca que você nem percebe
+Comenta AR se você respirou fundo agora
