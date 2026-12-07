@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "pc-lento-inicializacao",
+      "empresa": "pessoal",
+      "titulo": "PC lento ao ligar? Culpa dos programas escondidos",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "suporte/pc-lento-inicializacao.mp4",
+      "notas": "Medidor ok: 60,4 s, 3,6 mudanças/10 s, -14,2 LUFS. Post 08/12/2026 12h.",
+      "atualizado": "2026-12-07",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "suporte/pc-lento-inicializacao.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "suporte/pc-lento-inicializacao.jpg"
+        }
+      ]
+    },
+    {
       "id": "wifi-lento-escritorio",
       "empresa": "pessoal",
       "titulo": "Por que o Wi-Fi do escritório fica lento",
