@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep22",
+      "empresa": "pessoal",
+      "titulo": "Lumi EP 22: Jesus Acalma a Tempestade",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep22/historia.py",
+      "notas": "Marcos 4:35-41; colete salva-vidas; 6:08; -15,1 LUFS; postar 08/12/2026 14h",
+      "atualizado": "2026-12-07",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep22-jesus-acalma-a-tempestade.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep22-jesus-acalma-a-tempestade.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep22.jpg"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep21",
       "empresa": "pessoal",
       "titulo": "Lumi na Bíblia EP 21: Deus Criou Tudo!",
