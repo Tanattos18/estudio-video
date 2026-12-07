@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "elevador",
+      "empresa": "pessoal",
+      "titulo": "Elevador: ele mandou cortar o cabo debaixo dos próprios pés",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/akylla/videos/elevador/narracao.txt",
+      "notas": "História de Elisha Otis (1854) + elevador por dentro (contrapeso, limitador, garras). 55 s. Medidor: ok (9,4 cortes/10 s, maior trecho parado 2,4 s, -14,9 LUFS, pico -2,4 dBTP). Postar terça 08/12/2026 às 13h.",
+      "atualizado": "2026-12-07",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "akylla/elevador.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/elevador.txt"
+        }
+      ]
+    },
+    {
       "id": "airbus-a380",
       "empresa": "pessoal",
       "titulo": "A estrada que existe só pra um avião (Airbus A380)",
