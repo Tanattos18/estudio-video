@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "relogio-mecanico",
+      "empresa": "pessoal",
+      "titulo": "Ele era carpinteiro e criou o relógio que salvou navios",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "akylla/relogio-mecanico.mp4",
+      "notas": "Medidor ok: 62,3 s, 12,7 mudanças/10 s, maior trecho parado 2,5 s, -14,9 LUFS, pico -3,0 dBTP. Postar seg 07/12/2026 18h.",
+      "atualizado": "2026-12-07",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/relogio-mecanico.txt"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep22",
       "empresa": "pessoal",
       "titulo": "Lumi EP 22: Jesus Acalma a Tempestade",

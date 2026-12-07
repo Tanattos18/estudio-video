@@ -1,0 +1,76 @@
+################################################################################
+  AKYLLA STUDIO  |  RELÓGIO MECÂNICO
+  Postar em: segunda-feira 07/12/2026 às 18h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\akylla\relogio-mecanico.mp4
+elogio-mecanico.mp4
+Duração ......: 1min02  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 45 MB
+Volume .......: -14,9 LUFS (medido), pico -3,0 dBTP
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: Como funciona um relógio mecânico por dentro
+Categoria ....: casa   |  Nº na fila: 41
+Gancho (1º s) : Um navio perdido no mar custou quase dois mil marinheiros em uma noite
+Resumo .......: O naufrágio da frota inglesa nas ilhas Scilly em 1707 mostra o problema: ninguém sabia a posição no mar. O governo promete £ 20.000 e o carpinteiro John Harrison passa décadas montando um relógio sem bateria; em 1761 ele cruza o Atlântico com erro de uns cinco segundos. Depois o vídeo abre o relógio: a mola guarda a força, o escape libera um dente por vez e o balanço dita o ritmo. Fecha com 432 mil batidas por dia, mais que cinco Maracanãs lotados.
+Fatos usados .: Scilly 1707, quase 2.000 mortos (Wikipedia, Royal Museums Greenwich); Longitude Act e prêmio de £ 20.000 (Wikipedia, RMG); John Harrison carpinteiro, H4 em 1761 com erro de ~5 s (Britannica, RMG); mola, escape e balanço, 18.000 a 28.800 batidas por hora (Wikipedia, Britannica). Detalhes em canais/akylla/videos/relogio-mecanico/fontes.md.
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 100 caracteres):
+Ele era carpinteiro e criou o relógio que salvou navios
+
+DESCRIÇÃO:
+Como um relógio sem bateria ajudou marinheiros perdidos no mar?
+Entre no relógio mecânico e veja o que acontece lá dentro: a mola, as engrenagens, o escape e o balanço.
+
+Sons: sons sintetizados e trilha original (ACE-Step), sem efeitos de terceiros. Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #relogio #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+relógio mecânico, como funciona um relógio, por dentro do relógio, John Harrison, longitude, cronômetro marítimo, escape de relógio, mola real, engrenagens, naufrágio 1707, animação 3D, curiosidades, como funciona
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 07/12/2026 às 18:00 (GMT-3) e conferir a hora salva
+- Comentário fixado (opcional): Você já ouviu o tic-tac de um relógio de perto? Comenta TEMPO
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Um navio perdido no mar custou quase 2.000 vidas em uma noite ⚓
+Em 1707 uma frota inglesa bateu nas pedras porque ninguém sabia a posição no mar. O governo prometeu 20 mil libras a quem criasse um relógio que não errasse com as ondas, e quem venceu foi um carpinteiro, John Harrison. Ele passou décadas montando um relógio mecânico sem bateria, e em 1761 o relógio cruzou o Atlântico errando só uns cinco segundos. No vídeo você vê por dentro: a mola de aço, as engrenagens, o escape que deixa a roda andar um dente por vez e o balanço que dita o ritmo.
+São mais de 400 mil batidas por dia, mais que cinco Maracanãs lotados, e tudo sem bateria.
+Você já ouviu o tic-tac de um relógio de perto? Comenta TEMPO 👇
+#comofunciona #pordentro #curiosidades #relogio #historia
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 07/12/2026 às 18:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Um navio perdido no mar custou quase dois mil marinheiros em uma noite
+Foi em mil setecentos e sete: a frota inglesa bateu nas pedras porque ninguém sabia onde estava
+Faltava um relógio que não errasse com o balanço das ondas
+O governo prometeu vinte mil libras a quem resolvesse
+E quem venceu foi um carpinteiro, John Harrison
+Ele passou décadas montando o relógio, sem nenhuma bateria
+Em mil setecentos e sessenta e um, o relógio cruzou o Atlântico e errou só uns cinco segundos
+Agora, vamos abrir esse relógio
+Primeiro, a mola: uma fita de aço enrolada que guarda a força
+Ela solta aos poucos e empurra as engrenagens
+Mas sozinha ela se soltaria de uma vez
+Aí entra o escape: ele deixa a roda andar um dente por vez, e faz o tic-tac
+O balanço vai e volta, cinco a oito vezes por segundo, e dita o ritmo
+Em um dia, são mais de quatrocentas mil batidas
+Mais que cinco Maracanãs lotados, e tudo sem bateria
+Comenta TEMPO se você já ouviu esse tic-tac de perto
