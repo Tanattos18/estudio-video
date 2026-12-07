@@ -57,6 +57,23 @@
   ],
   "videos": [
     {
+      "id": "airbus-a380",
+      "empresa": "pessoal",
+      "titulo": "A estrada que existe só pra um avião (Airbus A380)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "akylla/airbus-a380.mp4",
+      "notas": "57,4 s; medidor ok (39 mudanças, 6,8/10 s, maior trecho parado 3,4 s, -14,5 LUFS, pico -2,1 dBTP). Postar 08/12/2026 09h.",
+      "atualizado": "2026-12-07",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/airbus-a380.txt"
+        }
+      ]
+    },
+    {
       "id": "vulcao",
       "empresa": "pessoal",
       "titulo": "Ele tinha 83 anos e não saiu da frente do vulcão",
