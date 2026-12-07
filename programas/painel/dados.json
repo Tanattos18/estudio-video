@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep21",
+      "empresa": "pessoal",
+      "titulo": "Lumi na Bíblia EP 21: Deus Criou Tudo!",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "",
+      "notas": "7 min 36 s, -15,1 LUFS; Gênesis 1 e 2; postar seg 07/12/2026 14:00",
+      "atualizado": "2026-12-07",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep21-a-criacao.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep21-a-criacao.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep21.jpg"
+        }
+      ]
+    },
+    {
       "id": "pc-lento-inicializacao",
       "empresa": "pessoal",
       "titulo": "PC lento ao ligar? Culpa dos programas escondidos",
