@@ -172,14 +172,15 @@ Números com duas fontes antes do roteiro; tema sem graça vira `descartado`. M�
 legendas animadas profissionais palavra a palavra e arte refinada (pedidos do usuário). `node_modules` é junção para o do
 Akylla (um React só); as peças 3D vêm de `../akylla/base`. Divide os horários de postagem com o Akylla.
 
-## Suporte de TI (Akylla Studio, desde 04/12/2026)
+## Suporte de TI (desde 04/12/2026)
 
-`canais/suporte`: dicas rápidas de TI para **pequenas empresas** (impressora, Wi-Fi, PC lento, golpes, senhas, backup), 9:16, 35-55 s,
+`canais/suporte`: dicas rápidas de TI para **pequenas empresas** (impressora, Wi-Fi, PC lento, golpes, senhas, backup), 9:16, **55-65 s**,
 o mesmo vídeo para **Instagram Reels, Facebook Reels e YouTube Shorts** (o usuário posta), 1 por dia às 12h (fora dos horários do Akylla).
 Formato "dica que resolve": problema com gente no 1º segundo, o "por dentro" em 3D, solução em 3 passos numerados (cada passo em 2 fontes)
-e fecho com o WhatsApp da Akylla Studio (62) 99165-7619. `Fazer video Suporte.bat`; fila `node scripts/fila.mjs --suporte ...`, políticas
+e fecho neutro. **Desde 07/12/2026 (pedido do usuário): sem marca e sem número** (nem no vídeo nem no `.txt`), ritmo calmo (corte a cada
+2,5-3,5 s, chicote só na troca de bloco) e voz `+5%`; o medidor usa o perfil do canal (`--min-dur 55 --ritmo-min 2.6 --ritmo-max 4.2 --parado-max 4.5`). `Fazer video Suporte.bat`; fila `node scripts/fila.mjs --suporte ...`, políticas
 `politicas.mjs --suporte`, pedido `producao/pedido-suporte.md`, `.txt` com legenda de cada rede (`producao/modelo-postagem-suporte.txt`).
-Usa o modelo catalisador, a base e o `node_modules` do Akylla; passa pelo mesmo medidor de retenção.
+Usa o modelo catalisador, a base e o `node_modules` do Akylla.
 
 ## Mapa das pastas (reorganizado em 14/11/2026)
 
