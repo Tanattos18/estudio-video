@@ -48,31 +48,6 @@ goto :fim
 :cortes
 echo  Canal de cortes (DKS GAMES) encerrado pelo usuario em 30/11/2026: nada e cortado nem postado.
 goto :fim
-rem Cortes de lives: motor em Python (canais\cortes\fazer_cortes.py) com o Python do clipper
-set "PY=%USERPROFILE%\clipper-gta6\ambiente\Scripts\python.exe"
-set "MOTOR=%CD%\canais\cortes\fazer_cortes.py"
-if not exist "%MOTOR%" ( echo  [ERRO] Nao achei canais\cortes\fazer_cortes.py. Atualize o git dos canais. & goto :fim )
-if not exist "%PY%" (
-  echo  [ERRO] O clipper nao esta instalado. Rode no PowerShell, nesta pasta:
-  echo    powershell -ExecutionPolicy Bypass -File .claude\skills\clipper-gta6\instalar.ps1
-  goto :fim
-)
-set "PYTHONUTF8=1"
-chcp 65001 >nul
-echo ============================================================
-echo   FAZER CORTES  (lives de games em PT-BR, nada e publicado)
-echo   Pega a maior live do dia (GTA 6 primeiro), escuta inteira e
-echo   corta TODOS os bons momentos dela em videos-prontos\cortes\
-echo   Uma live longa leva horas. Pode fechar: na proxima vez ele retoma.
-echo ============================================================
-"%PY%" "%MOTOR%"
-set "RC=%ERRORLEVEL%"
-echo.
-if "%RC%"=="0" echo  Terminou. A pasta videos-prontos\cortes foi aberta e os cortes estao na fila de postagem.
-if "%RC%"=="1" echo  Parou sem terminar. O motivo esta acima e no log da pasta logs\. Rode de novo: ele retoma.
-if "%RC%"=="2" echo  Falta instalar algo (lista acima).
-if "%RC%"=="3" echo  Ja tem outra janela fazendo cortes. Espere ela acabar.
-if "%RC%"=="4" echo  Nenhuma live nova em PT-BR passou nas politicas agora. Tente mais tarde.
 :fim
 echo.
 pause

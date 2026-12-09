@@ -138,7 +138,7 @@ $juncoes = @(
   @('canais\tamanho\node_modules', 'canais\akylla\node_modules'),               # Tamanho usa o React do Akylla
   @('canais\suporte\node_modules', 'canais\akylla\node_modules'),               # Suporte de TI também (04/12/2026)
   @('projetos-avulsos\remotion\predio-timelapse\node_modules', 'canais\akylla\node_modules'),
-  @('canais\jogos\videos\vo-videogame\node_modules', 'canais\akylla\node_modules')  # piloto do canal de jogos (26/11/2026)
+  @('canais\arquivo\jogos\videos\vo-videogame\node_modules', 'canais\akylla\node_modules')  # piloto do canal de jogos (26/11/2026, arquivado)
 )
 foreach ($j in $juncoes) {
   if ((Test-Path $j[1]) -and -not (Test-Path $j[0]) -and (Test-Path (Split-Path $j[0] -Parent))) {
