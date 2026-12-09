@@ -1881,6 +1881,27 @@
           "caminho": "akylla/navio-nao-vira.txt"
         }
       ]
+    },
+    {
+      "id": "arquivo-sombrio-ep01",
+      "empresa": "pessoal",
+      "titulo": "Arquivo Sombrio · Arquivo Nº 01 · A Casa da Rua 9 (Parte 1/5) — piloto",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (silhuetas por código) + cenários por IA local (stable-diffusion.cpp)",
+      "voz": "Francisca (Clara), Antônio (Arquivista, Rafael, Vulto), Thalita (Dona Odete, Lia)",
+      "roteiro": "canais/arquivo-sombrio/videos/ep01-casa-rua-9/narracao.txt",
+      "notas": "PILOTO do canal dark Arquivo Sombrio (09/12/2026): 2:47, 9:16, Short no limite de 3 min. Série de 5 partes, cliffhanger + 'comente PARTE 2'. Canal @arquivosombrio73, só YouTube por enquanto.",
+      "atualizado": "2026-12-09",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "arquivo-sombrio/ep01-casa-rua-9-parte1.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "arquivo-sombrio/ep01-casa-rua-9-parte1.txt"
+        }
+      ]
     }
   ]
 }
