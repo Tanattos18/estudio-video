@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep23",
+      "empresa": "pessoal",
+      "titulo": "Lumi EP 23: Cinco Pães e Dois Peixinhos",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep23/historia.py",
+      "notas": "João 6:1-14; chapéu de piquenique e cesta; 6:33; -14,2 LUFS; postar 11/12/2026 14h",
+      "atualizado": "2026-12-11",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep23-a-multiplicacao-dos-paes.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep23-a-multiplicacao-dos-paes.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep23.jpg"
+        }
+      ]
+    },
+    {
       "id": "pulmao",
       "empresa": "pessoal",
       "titulo": "Ela parou de respirar: o pulmão por dentro",
