@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep25",
+      "empresa": "pessoal",
+      "titulo": "Lumi EP 25: José e a Túnica Colorida",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep25/historia.py",
+      "notas": "Gênesis 37 e 45; 6:42, -15,1 LUFS; louvor José, Perdoou!; postar sáb 12/12/2026 14h",
+      "atualizado": "2026-12-11",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep25-jose-e-a-tunica-colorida.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep25-jose-e-a-tunica-colorida.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep25.jpg"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep24",
       "empresa": "pessoal",
       "titulo": "Lumi EP 24: Zaqueu na Árvore",
