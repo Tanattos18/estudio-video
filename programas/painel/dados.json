@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep24",
+      "empresa": "pessoal",
+      "titulo": "Lumi EP 24: Zaqueu na Árvore",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep24/historia.py",
+      "notas": "Lucas 19:1-10; boné virado e binóculo; 6:06; -14,3 LUFS; postar 11/12/2026 14h",
+      "atualizado": "2026-12-11",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep24-zaqueu-na-arvore.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep24-zaqueu-na-arvore.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep24.jpg"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep23",
       "empresa": "pessoal",
       "titulo": "Lumi EP 23: Cinco Pães e Dois Peixinhos",
