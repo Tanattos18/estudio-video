@@ -57,6 +57,31 @@
   ],
   "videos": [
     {
+      "id": "lumi-ep26",
+      "empresa": "pessoal",
+      "titulo": "Lumi EP 26: O Bom Samaritano",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "canais/lumi/audio/ep26/historia.py",
+      "notas": "Lucas 10:25-37; 6 min 09 s; -15,2 LUFS; postar sáb 12/12/2026 às 14h",
+      "atualizado": "2026-12-12",
+      "arquivos": [
+        {
+          "rotulo": "Vídeo",
+          "caminho": "lumi/lumi-ep26-o-bom-samaritano.mp4"
+        },
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "lumi/lumi-ep26-o-bom-samaritano.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "lumi/capa-ep26.jpg"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep25",
       "empresa": "pessoal",
       "titulo": "Lumi EP 25: José e a Túnica Colorida",
