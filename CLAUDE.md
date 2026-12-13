@@ -173,6 +173,16 @@ Números com duas fontes antes do roteiro; tema sem graça vira `descartado`. M�
 legendas animadas profissionais palavra a palavra e arte refinada (pedidos do usuário). `node_modules` é junção para o do
 Akylla (um React só); as peças 3D vêm de `../akylla/base`. Divide os horários de postagem com o Akylla.
 
+## Formato "Por que?" (desde 13/12/2026, posta no Akylla)
+
+`canais/porque`: Shorts de 35-50 s com **bonecos 2D de cabeça grande** (SVG no Remotion, renderiza em ~2 min na CPU) respondendo
+"Por que [coisa do dia a dia] é assim?" com história verdadeira, o porquê em desenho simples e a ligação com hoje. Inspirado num Short
+de curiosidade com 427 mil views em canal de 578 inscritos (estudar o ritmo, nunca copiar personagens). Legenda dupla (frase no topo +
+uma palavra grande no centro), fundos em tons médios, fundo de som contínuo. Piloto e modelo: `canais/porque/videos/janela-aviao-redonda`
+(`src/gente.tsx` bonecos, `src/arte.tsx` peças). `Fazer video PorQue.bat`; fila `node scripts/fila.mjs --porque ...`, políticas
+`politicas.mjs --porque`, pedido `producao/pedido-porque.md`, vídeos em `videos-prontos/porque/`. Divide os horários com Akylla e Tamanho.
+O motor usa `DecidirFila` (o mesmo do Suporte) e o `ProximoSlotAkylla`.
+
 ## Suporte de TI (desde 04/12/2026)
 
 `canais/suporte`: dicas rápidas de TI para **pequenas empresas** (impressora, Wi-Fi, PC lento, golpes, senhas, backup), 9:16, **55-65 s**,

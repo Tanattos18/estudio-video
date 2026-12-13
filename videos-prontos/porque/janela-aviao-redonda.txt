@@ -1,0 +1,90 @@
+################################################################################
+  AKYLLA STUDIO  |  POR QUE?  |  JANELA DO AVIÃO REDONDA (PILOTO)
+  Postar em: segunda-feira 14/12/2026 às 19h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\porque\janela-aviao-redonda.mp4
+Duração ......: 0min50  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 16 MB
+Volume .......: -14,3 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+Legenda .....: videos-prontos\porque\janela-aviao-redonda.srt
+
+== 2. TEMA =====================================================================
+Tema .........: Por que a janela do avião é redonda?
+Categoria ....: aviacao   |  Nº na fila: 0   |  Formato: Por que? (bonecos 2D)
+Gancho (1º s) : POR QUE A JANELA É REDONDA? (fórmula: pergunta do dia a dia)
+Resumo .......: Passageira olhando a janela oval de hoje; 1952, o Comet, primeiro jato de passageiros, com janelas quadradas e festa na pista;
+                1954, dois Comets se partem no ar; engenheiros sem resposta põem um Comet inteiro num tanque de água e enchem e esvaziam a
+                cabine até o metal rasgar; nos destroços, a rachadura começa no canto de uma janela quadrada; a cabine incha como balão,
+                na curva a força se espalha e no canto se concentra; o metal cansa como um clipe; hoje toda janela e até a porta têm
+                cantos curvos; fecho com dois passageiros brigando pela janela (loop com a primeira cena).
+Fatos usados .: Comet, primeiro jato de passageiros (1952): FAA (faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV) e Smithsonian (smithsonianmag.com/history/comets-tale-63573615)
+                Dois Comets partidos no ar em 1954 e frota parada: FAA e Smithsonian
+                Teste de pressão num tanque de água até romper: FAA e Engineers Ireland (engineersireland.ie, "beyond the limits of imagination")
+                Fratura começando no canto de uma janela quadrada do teto: FAA e Science Museum (peça da fuselagem do G-ALYP)
+                Canto vivo concentra a tensão, curva espalha; fadiga do metal: Engineers Ireland e UNC Charlotte (estudo de caso Comet)
+Medidor ......: ok | 49,6 s | 6,9 mudanças a cada 10 s | maior trecho parado 3,1 s | 0 s de tela quase branca | sem silêncio morto | -14,3 LUFS, pico -1,4 dBTP
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 50 caracteres, palavra-chave no começo, SEM hashtag):
+Por que a janela do avião é redonda?
+
+DESCRIÇÃO (50 palavras ou mais antes dos créditos):
+Por que a janela do avião é redonda e não quadrada?
+Em 1952 o Comet, o primeiro avião a jato de passageiros do mundo, voava com janelas grandes e quadradas. Em 1954 dois deles se partiram no ar e ninguém sabia o motivo.
+Os engenheiros testaram um Comet inteiro dentro de um tanque de água e descobriram a fadiga do metal: a pressão da cabine se concentra nos cantos.
+Veja como um detalhe da janela mudou a segurança de todos os aviões e por que até a porta do avião tem cantos arredondados.
+
+Sons: efeitos CC0 da Freesound (Disarmenemyships, Rogga55, Sandermotions, TheBuilder15, WannyManny, amholma, eduardogon, greenvwbeetle, klangkonserve, kyles, unfa e um usuário removido) + sons sintetizados. Animação 2D própria.
+
+#porque #curiosidades #historia #aviao #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+janela do avião, por que a janela do avião é redonda, de havilland comet, primeiro avião a jato, fadiga do metal, acidente aéreo 1954, curiosidades de avião, engenharia aeronáutica, segurança de voo, avião por dentro, história da aviação, por que
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 2D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 14/12/2026 às 19:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Janela ou corredor: qual é o seu lugar no avião?
+- Playlist (série): Por quê?
+- Vídeo relacionado (campo do Short no Studio): nenhum ainda
+- Legenda: enviar videos-prontos/porque/janela-aviao-redonda.srt em Legendas, Português (Brasil)
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Por que a janela do avião é redonda? ✈️
+Em 1952 o Comet virou o primeiro avião a jato de passageiros do mundo: rápido, moderno e com janelas grandes e quadradas. Dois anos depois, dois Comets se partiram no ar e a frota inteira ficou no chão. Os engenheiros colocaram um Comet inteiro num tanque de água e encheram e esvaziaram a cabine milhares de vezes até descobrir o culpado.
+A resposta estava num cantinho, e é por isso que até a porta do avião que você pega hoje tem cantos curvos.
+Janela ou corredor: qual é o seu lugar? 👇
+#porque #curiosidades #historia #aviao #aviacao
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 14/12/2026 às 19:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--porque)
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Por que a janela do avião é redonda?
+Em 1952 nasceu o Comet, o primeiro jato de passageiros do mundo
+Rápido, moderno, e com janelas grandes e quadradas
+Até que, em 1954, dois Comets se partiram no ar
+Ninguém sabia o porquê
+Então os engenheiros colocaram um Comet inteiro num tanque de água
+Encheram e esvaziaram a cabine milhares de vezes, como se fossem voos
+Até que o metal rasgou
+E nos destroços, a rachadura começava no canto de uma janela quadrada
+A cada voo, a cabine incha como um balão
+Na curva, essa força se espalha
+No canto, ela se concentra num ponto só
+E o metal cansa, como um clipe dobrado até quebrar
+Desde então, janela de avião tem cantos arredondados
+Até a porta tem
+Comenta JANELA se você sempre briga por esse lugar

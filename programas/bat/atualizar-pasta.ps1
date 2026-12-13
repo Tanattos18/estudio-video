@@ -135,6 +135,7 @@ foreach ($repo in '.', 'canais') {
 # ---------- 2. Estrutura: atalhos de pasta (junções) que o git não guarda ----------
 Passo '2. Conferindo a estrutura das pastas'
 $juncoes = @(
+  @('canais\porque\node_modules', 'canais\akylla\node_modules'),                # 'Por que?' (2D) usa o React do Akylla
   @('canais\tamanho\node_modules', 'canais\akylla\node_modules'),               # Tamanho usa o React do Akylla
   @('canais\suporte\node_modules', 'canais\akylla\node_modules'),               # Suporte de TI também (04/12/2026)
   @('projetos-avulsos\remotion\predio-timelapse\node_modules', 'canais\akylla\node_modules'),
@@ -165,7 +166,7 @@ else {
 # ---------- 4. Conferência ----------
 Passo '4. Conferindo login do Claude e os três canais'
 # (o login do Claude agora é conferido pelo -SoVerificar de cada canal, logo abaixo)
-foreach ($canal in 'akylla', 'lumi', 'tamanho', 'suporte') {
+foreach ($canal in 'akylla', 'lumi', 'tamanho', 'suporte', 'porque') {
   $s = cmd /c "powershell -NoProfile -ExecutionPolicy Bypass -File canais\fazer-video.ps1 $canal -SoVerificar 2>&1"
   if ($s -match 'tudo certo') { Write-Host "   $($canal): tudo certo" }
   else { Aviso "$($canal): falta algo"; $s | Where-Object { $_ -match '^\s+- ' } | ForEach-Object { Aviso $_.Trim() }; $pendencias.Add("Canal $($canal): veja o que falta acima (Verificar estudio.bat).") }

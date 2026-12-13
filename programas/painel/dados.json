@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "janela-aviao-redonda",
+      "empresa": "pessoal",
+      "titulo": "Por que a janela do avião é redonda? (piloto Por que?)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "porque/janela-aviao-redonda.mp4",
+      "notas": "Piloto do formato Por que? (bonecos 2D). Medidor ok: 49,6 s, 6,9 mudanças/10 s, sem tela clara, sem silêncio morto, -14,3 LUFS.",
+      "atualizado": "2026-12-13",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "porque/janela-aviao-redonda.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "porque/janela-aviao-redonda.jpg"
+        }
+      ]
+    },
+    {
       "id": "caixa-preta",
       "empresa": "pessoal",
       "titulo": "Caixa-preta de avião: como ela sobrevive",
