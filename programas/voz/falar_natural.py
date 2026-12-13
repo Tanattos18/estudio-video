@@ -22,7 +22,8 @@ from pathlib import Path
 
 import edge_tts
 
-VOZES = {"antonio": "pt-BR-AntonioNeural", "francisca": "pt-BR-FranciscaNeural", "thalita": "pt-BR-ThalitaMultilingualNeural"}
+VOZES = {"antonio": "pt-BR-AntonioNeural", "francisca": "pt-BR-FranciscaNeural", "thalita": "pt-BR-ThalitaMultilingualNeural",
+         "brian": "en-US-BrianMultilingualNeural"}  # brian: fala português com sotaque inglês (personagem estrangeiro, 13/12/2026)
 TAXA = 24000
 
 
