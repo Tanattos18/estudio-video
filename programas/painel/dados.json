@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "pneu",
+      "empresa": "pessoal",
+      "titulo": "Por que o pneu não derrete? (Goodyear e a vulcanização)",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "akylla/pneu.mp4",
+      "notas": "40,6 s, 9:16. Medidor: ok (37 mudanças, 9,1/10 s, maior trecho parado 2,3 s, -14,6 LUFS, pico -2,2 dBTP). Trilha reaproveitada do vídeo pulmão (ACE-Step novo falhou por memória). Série: Como é feito.",
+      "atualizado": "2026-12-13",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "akylla/pneu.txt"
+        },
+        {
+          "rotulo": "Arquivo",
+          "caminho": "akylla/pneu.srt"
+        }
+      ]
+    },
+    {
       "id": "lumi-ep26",
       "empresa": "pessoal",
       "titulo": "Lumi EP 26: O Bom Samaritano",

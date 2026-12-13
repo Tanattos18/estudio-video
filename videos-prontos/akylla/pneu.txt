@@ -1,0 +1,74 @@
+################################################################################
+  AKYLLA STUDIO  |  POR QUE O PNEU NÃO DERRETE
+  Postar em: domingo 13/12/2026 às 19h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos/akylla/pneu.mp4
+Duração ......: 0min41  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 18,4 MB
+Volume .......: -14,7 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+Legenda .....: videos-prontos/akylla/pneu.srt
+
+== 2. TEMA =====================================================================
+Tema .........: Como um pneu é fabricado
+Categoria ....: fabricação  |  Nº na fila: 49
+Gancho (1º s) : POR QUE O PNEU NÃO DERRETE? (fórmula: pergunta do dia a dia)
+Resumo .......: Um curioso olha o pneu no asfalto quente. Em 1839 a borracha virava gosma no calor; Charles Goodyear gastou tudo, foi preso por dívidas e, diz a lenda, derrubou borracha com enxofre num fogão quente: ela endureceu e ficou elástica. Abre o pneu: banda, cintas de aço, lonas e forro. Assado a mais de 150 °C, o enxofre amarra a borracha numa teia que não derrete. Goodyear morreu devendo US$ 200 mil.
+Fatos usados .: Vulcanização (borracha + enxofre + calor), 1839-1841 (Lemelson-MIT, Encyclopedia.com); fogão é lenda (American Heritage); preso por dívidas e dívida de cerca de US$ 200 mil em 1860 (Today I Found Out, Grace's Guide); camadas do pneu radial (Wikipedia, patentes US 9259969 e 10894447); cura a ~160-180 °C (patentes US 4446093 e 11077634). Detalhes em canais/akylla/videos/pneu/fontes.md.
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 50 caracteres, palavra-chave no começo, SEM hashtag):
+Por que o pneu não derrete? A história
+
+DESCRIÇÃO (50 palavras ou mais antes dos créditos):
+Por que o pneu não derrete no asfalto quente?
+A resposta começa em 1839, com Charles Goodyear, um inventor falido que descobriu a vulcanização da borracha. Veja como o pneu é fabricado, quais camadas existem por baixo da borracha (cintas de aço, lonas de tecido e forro) e o que o enxofre faz dentro do molde quente. Uma curiosidade de como é feito, em 41 segundos.
+
+Sons: sons sintetizados próprios. Música de fundo instrumental gerada localmente (ACE-Step). Animação 3D própria.
+
+#comofunciona #pordentro #animacao3d #pneu #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+pneu, como é feito, como um pneu é fabricado, vulcanização, Charles Goodyear, borracha, por que o pneu não derrete, camadas do pneu, cinta de aço, curiosidades, como funciona por dentro, animação 3D, história da invenção
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 13/12/2026 às 19:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Pneu liso ou pneu com desenho profundo: qual você troca primeiro?
+- Playlist (série): Como é feito
+- Vídeo relacionado (campo do Short no Studio): nenhum ainda
+- Legenda: enviar videos-prontos/akylla/pneu.srt em Legendas, Português (Brasil)
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Por que o pneu não derrete no asfalto quente? 🛞
+Em 1839, a borracha virava gosma no calor e quebrava no frio. Charles Goodyear gastou tudo tentando resolver isso e chegou a ser preso por dívidas. Até que, diz a lenda, ele derrubou borracha com enxofre num fogão quente, e ela não derreteu: ficou firme e elástica. Era a vulcanização, o segredo de como o pneu é fabricado.
+Hoje o pneu cru é assado num molde a mais de 150 graus, e por baixo da borracha tem cintas de aço, lonas de tecido e um forro que segura o ar. Goodyear morreu em 1860 devendo cerca de 200 mil dólares, e mesmo assim todo carro roda na ideia dele.
+Você já tinha pensado nisso quando olhou para um pneu? Comenta PNEU 👇
+#comofunciona #pordentro #curiosidades #pneu #comoefeito
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 13/12/2026 às 19:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Por que o pneu não derrete no asfalto quente
+Em mil oitocentos e trinta e nove, a borracha virava gosma no calor
+Charles Goodyear gastou tudo tentando resolver isso e foi preso por dívidas
+Até que, diz a lenda, derrubou borracha com enxofre num fogão quente
+Ela não derreteu: endureceu e ficou elástica
+Agora, vamos abrir um pneu
+Sob a borracha tem cintas de aço, lonas de tecido e um forro que segura o ar
+Tudo é assado num molde a mais de cento e cinquenta graus
+O enxofre amarra a borracha numa teia que não derrete
+Goodyear morreu devendo duzentos mil dólares, e hoje todo carro roda na ideia dele
+Comenta PNEU se você não sabia
