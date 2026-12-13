@@ -213,6 +213,12 @@ e skill `canal-por-dentro`; fila em `canais/akylla/temas/temas.json`; horários 
   `marionete.py` recorta corpo/cabeça/queixo da própria imagem; medidas de cada pose ficam no `poses.json`
   (corte do queixo só na largura da boca, descendo em diagonal pela barba, para esconder a emenda).
 
+## PC novo e IA local (13/12/2026)
+
+O usuário vai comprar um PC com placa NVIDIA. Plano em `canais/producao/PC-NOVO.md`: o que melhorar no notebook atual (16 GB de RAM,
+personagens CC0 com animação pronta, coletâneas por ffmpeg), as peças do PC novo, o que instalar (ComfyUI, FLUX.1 schnell/SDXL, Wan/LTX-Video,
+cada um com autorização e em `C:\estudio-video\`) e o piloto de novelinha em quadrinho animado **original** (nunca repostar série de outro).
+
 ## Armadilhas conhecidas
 
 - **O app do Claude no Windows virtualiza o AppData** (app empacotado): o que as sessões gravam em `%LOCALAPPDATA%` vai,
