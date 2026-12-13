@@ -157,6 +157,7 @@ propósito; o atualizador envia o apagamento ao GitHub em vez de restaurar. Toda
 conflito com pessoa no 1º segundo, história verdadeira (2 fontes), o "por dentro" como reviravolta, comparação brasileira, final em loop;
 cena nova a cada 1-3 s, gente do kit `canais/akylla/base/kit/boneco3d.ts` (boneco próprio, multidão, quadros), legenda grande no
 centro (1-2 palavras), chicote nos cortes, trilha própria do ACE-Step e efeitos em cada ação. Os pedidos dos `.bat` já mandam seguir.
+**Diretrizes do YouTube (13/12/2026, `canais/producao/BASE-YOUTUBE.md`, valem acima do resto):** gancho em pergunta de 3-6 palavras no quadro 0, 35-45 s (medidor `--min-dur 30 --max-dur 50`), série/playlist, título sem hashtag (o `conferir-txt.mjs` barra), descrição de 50+ palavras, `.srt` (`canais/scripts/srt_de_transcript.py`), variação entre vídeos e fila com `prioridade` (campeões: carro, corpo, escala). Suporte, Lumi e outros vão para outros serviços, nunca o canal do Akylla.
 **Receita de retenção (26/11/2026, seção 0 do formato):** o canal travava em 1,2-1,8 mil views (59% continuavam; meta 80%) com
 ~4 mudanças/10 s e ~12 buracos de som. Agora: 45-60 s, um corte a cada 1,5-2,5 s mostrando algo novo, rosto em close, trilha com
 `volumeTrilha` (`base/ritmo.ts`), comentário de uma palavra no fim e loop. **Zoom brusco e flash nos cortes foram reprovados**
@@ -201,7 +202,7 @@ sozinho a cada 5 s. Caminhos de `arquivos` são relativos a `videos-prontos/`; `
 Vídeo pronto entra em `revisao`; só o usuário move para `aprovado`/`publicado`.
 Desde 13/11/2026 **o usuário posta sozinho** pelo `.txt` de postagem (a antiga publicação direta do Akylla acabou); só os Shorts de
 cortes (DKS GAMES) são postados pelo `Postar shorts.bat`. Akylla: pasta `canais/akylla/` (repositório `canais/`, fora do Git do estúdio)
-e skill `canal-por-dentro`; fila em `canais/akylla/temas/temas.json`; horários sugeridos 9h, 13h, 18h e 21h, YouTube e TikTok
+e skill `canal-por-dentro`; fila em `canais/akylla/temas/temas.json`; horários 12h e 19h (até 2 por dia somando Akylla e Tamanho, 13/12/2026), YouTube e TikTok
 (sem Facebook desde 16/11/2026). Nada de voz ou imagem de terceiros nesse repositório.
 
 ## Preferências do usuário
