@@ -175,13 +175,17 @@ Akylla (um React só); as peças 3D vêm de `../akylla/base`. Divide os horário
 
 ## Formato "Por que?" (desde 13/12/2026, posta no Akylla)
 
-`canais/porque`: Shorts de 35-50 s com **bonecos 2D de cabeça grande** (SVG no Remotion, renderiza em ~2 min na CPU) respondendo
+`canais/porque`: Shorts de **60-90 s** (desde 14/12/2026) com **bonecos 2D de cabeça grande** (SVG no Remotion, renderiza em ~2 min na CPU) respondendo
 "Por que [coisa do dia a dia] é assim?" com história verdadeira, o porquê em desenho simples e a ligação com hoje. Inspirado num Short
 de curiosidade com 427 mil views em canal de 578 inscritos (estudar o ritmo, nunca copiar personagens). Legenda dupla (frase no topo +
 uma palavra grande no centro), fundos em tons médios, fundo de som contínuo. Piloto e modelo: `canais/porque/videos/janela-aviao-redonda`
 (`src/gente.tsx` bonecos, `src/arte.tsx` peças). `Fazer video PorQue.bat`; fila `node scripts/fila.mjs --porque ...`, políticas
 `politicas.mjs --porque`, pedido `producao/pedido-porque.md`, vídeos em `videos-prontos/porque/`. Divide os horários com Akylla e Tamanho.
 O motor usa `DecidirFila` (o mesmo do Suporte) e o `ProximoSlotAkylla`.
+**Modelo: `janela-aviao-redonda-v2`** (protagonista real com falas e boca sincronizada, voz `brian` para estrangeiro, fundo desfocado,
+`LuzVinheta`, câmera que anda com `Viagem`/`EstradaViagem` em `src/cenario.tsx`; `KitViagem` é a composição de teste). Referências estudadas
+("eu te falo": 2,6 mi/2 mi/1,5 mi views em 12 dias, 76-92 s, fórmula "coisa estranha que alguém fez + motivo esperto") em
+`canais/producao/BASE-YOUTUBE.md` seção 11. Medidor do formato: `--min-dur 45 --max-dur 95`.
 
 ## Suporte de TI (desde 04/12/2026)
 
