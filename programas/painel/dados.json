@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "backup-3-2-1",
+      "empresa": "pessoal",
+      "titulo": "A regra 3-2-1 que salva a sua empresa",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "suporte/backup-3-2-1.mp4",
+      "notas": "Medidor ok: 70,2 s, 3,6 mudanças/10 s, maior parado 3,7 s, -14,9 LUFS, pico -1,8 dBTP",
+      "atualizado": "2026-12-14",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "suporte/backup-3-2-1.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "suporte/backup-3-2-1.jpg"
+        }
+      ]
+    },
+    {
       "id": "janela-aviao-redonda",
       "empresa": "pessoal",
       "titulo": "Por que a janela do avião é redonda? (piloto Por que?)",

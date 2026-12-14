@@ -1,0 +1,101 @@
+################################################################################
+  SUPORTE DE TI  |  Regra 3-2-1 de backup
+  Postar em: terça-feira 15/12/2026 às 12h (Brasília), mesmo horário no Instagram, no Facebook e no YouTube
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos/suporte/backup-3-2-1.mp4
+Duração ......: 1min10  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 22 MB
+Volume .......: -14,9 LUFS (medido)
+Capa .........: videos-prontos/suporte/backup-3-2-1.jpg (1º quadro; o problema já aparece em t=0)
+
+== 2. TEMA =====================================================================
+Tema .........: A regra 3-2-1 que salva a sua empresa
+Categoria ....: dados   |  Nº na fila: 4
+Problema (1º s): O HD do único computador da loja queimou numa segunda de manhã, e agora?
+Por dentro ...: O HD é um disco que gira o tempo todo; um dia ele para e os arquivos que só existiam nele somem de uma vez (notas, fotos, planilhas de clientes).
+Os 3 passos ..: 1) Tenha 3 cópias dos dados (o original + 2 backups)  2) Guarde em 2 tipos diferentes de lugar (HD externo e nuvem)  3) Deixe 1 cópia fora da empresa (nuvem ou HD em casa) e teste o backup de vez em quando
+Fontes .......: Veeam, regra 3-2-1 (https://www.veeam.com/blog/pt/321-backup-rule.html); RNP, Gestão de Backup (https://ajuda.rnp.br/servico-de-backup/manuais-de-uso-do-servico/manual-do-administrador-1); Proton, backup 3-2-1 (https://proton.me/pt-br/blog/3-2-1-backup); Dropbox, estratégia 3-2-1 (https://www.dropbox.com/pt_BR/resources/3-2-1-backup-strategy); CISA, back up business data (https://www.cisa.gov/back-business-data); NinjaOne, regra 3-2-1 explicada (https://www.ninjaone.com/pt-br/blog/the-3-2-1-backup-rule-explained/)
+Medidor ......: ok (70,2 s; 3,6 mudanças a cada 10 s; maior trecho sem mudança 3,7 s; -14,9 LUFS; pico -1,8 dBTP; sem silêncio morto)
+
+== 3. YOUTUBE (Shorts) ==========================================================
+TÍTULO (até 100 caracteres):
+O HD queimou e você não tem backup? A regra 3-2-1 salva
+
+DESCRIÇÃO:
+O HD do único computador da loja queimou numa segunda de manhã. Se os arquivos só existiam nele, foram embora junto. A regra 3-2-1 evita isso:
+1) Tenha 3 cópias dos seus dados: o original e mais 2 backups.
+2) Guarde em 2 tipos diferentes de lugar, como HD externo e nuvem.
+3) Deixe 1 cópia fora da empresa, na nuvem ou em um HD que o dono leva para casa.
+De vez em quando, teste abrir um arquivo do backup para ter certeza de que funciona.
+
+Sons: efeitos sintetizados (sem terceiros) e trilha instrumental gerada localmente. Animação 3D própria.
+
+#suportedeti #dicasdeti #pequenasempresas #backup #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+backup, regra 3-2-1, backup empresa, HD queimou, perder arquivos, backup na nuvem, HD externo, dicas de TI, suporte de TI, pequenas empresas, proteger dados, cópia de segurança
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 3D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 15/12/2026 às 12:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Qual problema de TI mais atrapalha a sua empresa?
+
+== 4. INSTAGRAM (Reels) ========================================================
+LEGENDA (até 2.200 caracteres; use 400 a 900; só a 1ª linha aparece antes do "mais"):
+O HD queimou e a empresa ficou sem os arquivos? 💾
+Isso acontece porque o HD é um disco que gira o tempo todo e, um dia, ele simplesmente para. Se as notas, as fotos e as planilhas de clientes só existem nele, tudo vai embora junto. A regra 3-2-1 evita esse susto.
+1️⃣ Tenha 3 cópias dos dados: o original e mais 2 backups
+2️⃣ Guarde em 2 tipos diferentes de lugar: HD externo e nuvem
+3️⃣ Deixe 1 cópia fora da empresa: na nuvem ou em um HD levado para casa
+De vez em quando, teste abrir um arquivo do backup para ter certeza de que funciona.
+Salva esse vídeo e manda pra quem cuida da TI da empresa.
+Hoje você tem pelo menos uma cópia fora da empresa? Conta aqui 👇
+#suportedeti #dicasdeti #pequenasempresas #empreendedorismo #tecnologia #backup #seguranca
+
+CONFIGURAÇÃO:
+- Capa: a capa do vídeo (o problema na tela); conferir o recorte quadrado do perfil
+- Compartilhar também no Feed: SIM
+- Rótulo de IA: NÃO (animação própria)  |  Local: (deixar em branco)
+- Programar: 15/12/2026 às 12:00
+
+== 5. FACEBOOK (Reels) =========================================================
+LEGENDA (aceita texto longo; use 300 a 700):
+O HD queimou e a empresa ficou sem os arquivos? 💾
+O HD é um disco que gira o tempo todo e, um dia, ele para. Sem cópia, tudo se perde.
+1) Tenha 3 cópias dos dados: o original e mais 2 backups
+2) Guarde em 2 tipos diferentes de lugar: HD externo e nuvem
+3) Deixe 1 cópia fora da empresa e teste o backup de vez em quando
+Hoje você tem pelo menos uma cópia fora da empresa? Conta nos comentários.
+#suportedeti #pequenasempresas #backup
+
+CONFIGURAÇÃO:
+- Publicar como Reels na página (não no perfil pessoal)
+- Programar: 15/12/2026 às 12:00
+
+== 6. CHECKLIST =================================================================
+[ ] YouTube Shorts programado e hora conferida       Link: ______________________
+[ ] Instagram Reels programado (também no Feed)
+[ ] Facebook Reels programado na página
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--suporte) e "publicado" no painel
+
+== 7. NARRAÇÃO COMPLETA (para conferência) =====================================
+O HD do único computador da loja queimou numa segunda de manhã, e agora?
+Por dentro, o HD é um disco que gira o tempo todo, e um dia ele simplesmente para
+Se os arquivos só existem nele, vão embora junto
+Notas, fotos, planilhas de clientes, tudo perdido de uma vez
+Existe uma regra simples que evita isso, a regra três, dois, um
+Passo um: tenha três cópias dos seus dados
+O original no computador, mais duas cópias de backup
+Se uma falhar, ainda sobram outras duas
+Passo dois: guarde em dois tipos diferentes de lugar
+Por exemplo, um HD externo e um serviço na nuvem
+Assim, o defeito de um tipo não leva os dois
+Passo três: deixe uma cópia fora da empresa
+Pode ser na nuvem, ou um HD que o dono leva pra casa
+Assim, um incêndio, uma enchente ou um roubo não pegam todas as cópias
+De vez em quando, teste abrir um arquivo do backup, pra ter certeza que funciona
+Três cópias, dois lugares, uma fora, e o seu negócio fica protegido
+Salva esse vídeo e manda pra quem cuida da TI da empresa
