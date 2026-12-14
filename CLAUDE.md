@@ -157,7 +157,15 @@ Pedido do usuário: **todo vídeo do estúdio (Akylla, Tamanho, Suporte, Por que
 vídeo de mais de 1 minuto. Os medidores do motor (`PerfilMedidor` no `fazer-video.ps1`) usam `--min-dur 61`. O teste de 35-45 s acabou.
 Suporte: o motor também recusa vídeo com "Akylla Studio", telefone ou WhatsApp de contato (`SemMarca`); os 3 primeiros vídeos tinham esse fecho e foram limpos.
 
-## Formato "história com gente" (Akylla e Tamanho, padrão desde 24/11/2026)
+## Akylla: formato "pixel por dentro" (desde 14/12/2026)
+
+Referência 8BitEngineering (`canais/producao/BASE-YOUTUBE.md` seção 11). Formato em `canais/producao/FORMATO-PIXEL.md`; modelo técnico
+`canais/akylla/videos/demo-pixel` e peças em `canais/akylla/base/pixel.tsx` (`TelaPixel` renderiza o 3D em 1/4 e amplia sem suavizar: pixel
+de verdade e render ~16x mais rápido; `mat8`, `Fundo8`, `Etiqueta8` em Silkscreen, `Bang`, `ContaGiros`, `voltas()`/`rpmEm()`). Imagem e som saem
+do mesmo `public/etapas.json`. Máquina que se mexe e faz barulho, escalada de velocidade, troca de câmera a cada 3-4 s, 62-75 s; medidor
+`--min-dur 61 --max-dur 80 --ritmo-min 2.5 --parado-max 5`. Fila com motores na frente (`prioridade` 4). Paleta e fonte próprias (nunca as do 8Bit).
+
+## Formato "história com gente" (Tamanho; foi o do Akylla de 24/11 a 14/12/2026)
 
 `canais/producao/FORMATO-HISTORIA.md` (aprovado pelo usuário no piloto `canais/akylla/videos/catalisador-historia`, o modelo):
 conflito com pessoa no 1º segundo, história verdadeira (2 fontes), o "por dentro" como reviravolta, comparação brasileira, final em loop;
