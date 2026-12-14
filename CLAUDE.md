@@ -15,7 +15,7 @@ Nunca use nada pago ou que exija conta/chave de API, mesmo que uma skill sugira:
 - ElevenLabs, OpenAI/Groq Whisper API
 
 **Exceção autorizada pelo usuário em 30/11/2026:** a YouTube Data API v3 (grátis) para o agente postar no **YouTube do Akylla Studio**
-(vídeos do Akylla e do Tamanho de Tudo): `canais/scripts/postar_youtube.py` (passo a passo e a trava de projeto sem auditoria em
+(vídeos do Akylla, do Tamanho de Tudo e, desde 14/12/2026, do "Por que?"; o `.bat` posta logo depois de produzir): `canais/scripts/postar_youtube.py` (passo a passo e a trava de projeto sem auditoria em
 `canais/producao/POSTAGEM-YOUTUBE.md`; acesso em `C:\estudio-video\youtube-akylla`, nunca no git). Não vale para outro canal ou uso.
 
 **Exceção ENCERRADA em 30/11/2026 (o usuário parou o canal DKS GAMES):** era assim: a YouTube Data API v3 (grátis), só para a postagem automática
