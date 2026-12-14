@@ -151,22 +151,28 @@ campo `agente` (hora, canais, quantidade, dias). Roda no notebook pessoal. Depoi
 **Regra do usuário: vídeo já postado sai das pastas** (MP4, `.txt`, capa) e do git: arquivo apagado em `videos-prontos` é de
 propósito; o atualizador envia o apagamento ao GitHub em vez de restaurar. Toda atualização os `.bat` pegam do git.
 
+## Duração: tudo acima de 60 s (14/12/2026)
+
+Pedido do usuário: **todo vídeo do estúdio (Akylla, Tamanho, Suporte, Por que?) passa de 60 s**, porque também vai para o TikTok, que só paga
+vídeo de mais de 1 minuto. Os medidores do motor (`PerfilMedidor` no `fazer-video.ps1`) usam `--min-dur 61`. O teste de 35-45 s acabou.
+Suporte: o motor também recusa vídeo com "Akylla Studio", telefone ou WhatsApp de contato (`SemMarca`); os 3 primeiros vídeos tinham esse fecho e foram limpos.
+
 ## Formato "história com gente" (Akylla e Tamanho, padrão desde 24/11/2026)
 
 `canais/producao/FORMATO-HISTORIA.md` (aprovado pelo usuário no piloto `canais/akylla/videos/catalisador-historia`, o modelo):
 conflito com pessoa no 1º segundo, história verdadeira (2 fontes), o "por dentro" como reviravolta, comparação brasileira, final em loop;
 cena nova a cada 1-3 s, gente do kit `canais/akylla/base/kit/boneco3d.ts` (boneco próprio, multidão, quadros), legenda grande no
 centro (1-2 palavras), chicote nos cortes, trilha própria do ACE-Step e efeitos em cada ação. Os pedidos dos `.bat` já mandam seguir.
-**Diretrizes do YouTube (13/12/2026, `canais/producao/BASE-YOUTUBE.md`, valem acima do resto):** gancho em pergunta de 3-6 palavras no quadro 0, 35-45 s (medidor `--min-dur 30 --max-dur 50`), série/playlist, título sem hashtag (o `conferir-txt.mjs` barra), descrição de 50+ palavras, `.srt` (`canais/scripts/srt_de_transcript.py`), variação entre vídeos e fila com `prioridade` (campeões: carro, corpo, escala). Suporte, Lumi e outros vão para outros serviços, nunca o canal do Akylla.
+**Diretrizes do YouTube (13/12/2026, `canais/producao/BASE-YOUTUBE.md`, valem acima do resto):** gancho em pergunta de 3-6 palavras no quadro 0, **62-75 s** (medidor `--min-dur 61 --max-dur 80`), série/playlist, título sem hashtag (o `conferir-txt.mjs` barra), descrição de 50+ palavras, `.srt` (`canais/scripts/srt_de_transcript.py`), variação entre vídeos e fila com `prioridade` (campeões: carro, corpo, escala). Suporte, Lumi e outros vão para outros serviços, nunca o canal do Akylla.
 **Receita de retenção (26/11/2026, seção 0 do formato):** o canal travava em 1,2-1,8 mil views (59% continuavam; meta 80%) com
-~4 mudanças/10 s e ~12 buracos de som. Agora: 45-60 s, um corte a cada 1,5-2,5 s mostrando algo novo, rosto em close, trilha com
+~4 mudanças/10 s e ~12 buracos de som. Agora: 62-75 s, um corte a cada 1,5-2,5 s mostrando algo novo, rosto em close, trilha com
 `volumeTrilha` (`base/ritmo.ts`), comentário de uma palavra no fim e loop. **Zoom brusco e flash nos cortes foram reprovados**
 (26/11/2026, "não dá pra entender nada"): o ritmo vem de cortes com informação nova. `python -I canais/scripts/medir_video.py VIDEO --conferir --max-dur 65` tem que dar
 `ok`: o `.bat` só marca `pronto` assim. Vídeo impulsionado (pago, ex.: o airbag) não entra nas comparações.
 
 ## Tamanho de Tudo (em produção desde 18/11/2026)
 
-`canais/tamanho`: comparação de escala com números exagerados, 9:16, 45-60 s. Começou como teste (14/11/2026) e virou
+`canais/tamanho`: comparação de escala com números exagerados, 9:16, 62-75 s. Começou como teste (14/11/2026) e virou
 produção sem limite de vídeos em 18/11/2026; posta no Akylla. Com 5 temas pendentes ou menos, o `.bat` pede mais 25.
 `Fazer video Tamanho.bat`; fila de 100 temas (`node scripts/fila.mjs --tamanho ...`), políticas (`politicas.mjs --tamanho`).
 Números com duas fontes antes do roteiro; tema sem graça vira `descartado`. Música de fundo sutil obrigatória (`trilhas/`),
@@ -175,7 +181,7 @@ Akylla (um React só); as peças 3D vêm de `../akylla/base`. Divide os horário
 
 ## Formato "Por que?" (desde 13/12/2026, posta no Akylla)
 
-`canais/porque`: Shorts de **60-90 s** (desde 14/12/2026) com **bonecos 2D de cabeça grande** (SVG no Remotion, renderiza em ~2 min na CPU) respondendo
+`canais/porque`: Shorts de **62-90 s** (desde 14/12/2026) com **bonecos 2D de cabeça grande** (SVG no Remotion, renderiza em ~2 min na CPU) respondendo
 "Por que [coisa do dia a dia] é assim?" com história verdadeira, o porquê em desenho simples e a ligação com hoje. Inspirado num Short
 de curiosidade com 427 mil views em canal de 578 inscritos (estudar o ritmo, nunca copiar personagens). Legenda dupla (frase no topo +
 uma palavra grande no centro), fundos em tons médios, fundo de som contínuo. Piloto e modelo: `canais/porque/videos/janela-aviao-redonda`
@@ -185,15 +191,15 @@ O motor usa `DecidirFila` (o mesmo do Suporte) e o `ProximoSlotAkylla`.
 **Modelo: `janela-aviao-redonda-v2`** (protagonista real com falas e boca sincronizada, voz `brian` para estrangeiro, fundo desfocado,
 `LuzVinheta`, câmera que anda com `Viagem`/`EstradaViagem` em `src/cenario.tsx`; `KitViagem` é a composição de teste). Referências estudadas
 ("eu te falo": 2,6 mi/2 mi/1,5 mi views em 12 dias, 76-92 s, fórmula "coisa estranha que alguém fez + motivo esperto") em
-`canais/producao/BASE-YOUTUBE.md` seção 11. Medidor do formato: `--min-dur 45 --max-dur 95`.
+`canais/producao/BASE-YOUTUBE.md` seção 11. Medidor do formato: `--min-dur 61 --max-dur 95`.
 
 ## Suporte de TI (desde 04/12/2026)
 
-`canais/suporte`: dicas rápidas de TI para **pequenas empresas** (impressora, Wi-Fi, PC lento, golpes, senhas, backup), 9:16, **55-65 s**,
+`canais/suporte`: dicas rápidas de TI para **pequenas empresas** (impressora, Wi-Fi, PC lento, golpes, senhas, backup), 9:16, **62-75 s**,
 o mesmo vídeo para **Instagram Reels, Facebook Reels e YouTube Shorts** (o usuário posta), 1 por dia às 12h (fora dos horários do Akylla).
 Formato "dica que resolve": problema com gente no 1º segundo, o "por dentro" em 3D, solução em 3 passos numerados (cada passo em 2 fontes)
 e fecho neutro. **Desde 07/12/2026 (pedido do usuário): sem marca e sem número** (nem no vídeo nem no `.txt`), ritmo calmo (corte a cada
-2,5-3,5 s, chicote só na troca de bloco) e voz `+5%`; o medidor usa o perfil do canal (`--min-dur 55 --ritmo-min 2.6 --ritmo-max 4.2 --parado-max 4.5`). `Fazer video Suporte.bat`; fila `node scripts/fila.mjs --suporte ...`, políticas
+2,5-3,5 s, chicote só na troca de bloco) e voz `+5%`; o medidor usa o perfil do canal (`--min-dur 61 --max-dur 80 --ritmo-min 2.6 --ritmo-max 4.2 --parado-max 4.5`). `Fazer video Suporte.bat`; fila `node scripts/fila.mjs --suporte ...`, políticas
 `politicas.mjs --suporte`, pedido `producao/pedido-suporte.md`, `.txt` com legenda de cada rede (`producao/modelo-postagem-suporte.txt`).
 Usa o modelo catalisador, a base e o `node_modules` do Akylla.
 
