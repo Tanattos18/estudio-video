@@ -1,0 +1,86 @@
+################################################################################
+  AKYLLA STUDIO  |  POR QUE?  |  O PNEU PRETO
+  Postar em: terça-feira 15/12/2026 às 19h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\porque\pneu-preto.mp4
+Duração ......: 1min15  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 36 MB
+Volume .......: -14,0 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+Legenda .....: videos-prontos\porque\pneu-preto.srt
+
+== 2. TEMA =====================================================================
+Tema .........: Por que o pneu é preto?
+Categoria ....: carro   |  Nº na fila: 2  |  Formato: Por que? (bonecos 2D)
+Gancho (1º s) : POR QUE O PNEU É PRETO? (fórmula: pergunta do dia a dia)
+Resumo .......: Os primeiros pneus eram claros, quase brancos: borracha pura com zinco, e se gastavam rápido (menos de 8 mil km sem o aditivo certo). Nos Estados Unidos, Edwin Binney vendia negro de fumo, um pó preto de gás queimado usado em tinta de impressão e na empresa dos giz Crayola. Misturado à borracha, o pó cortou o desgaste a cerca de um décimo e a Goodrich passou a encomendá-lo em toneladas. Quem pensou nisso primeiro e o ano exato (entre 1912 e 1917) ainda são discutidos. O preto veio de brinde: o que importa é a força. Os pneus de faixa branca são uma sobra dessa época.
+Fatos usados .: pneus antigos eram claros, borracha pura com zinco (Jalopnik, resposta da Michelin: https://jalopnik.com/heres-why-tires-are-black-1828925177; Mental Floss: https://www.mentalfloss.com/article/586576/reason-why-car-tires-are-black) | sem negro de fumo o pneu durava menos de 5.000 milhas (~8 mil km) e o desgaste cai cerca de dez vezes com ele (Jalopnik; SlashGear: https://www.slashgear.com/1902609/car-tires-why-always-black-explained-reason-color-matters/) | negro de fumo é pó de fuligem de gás/óleo queimado (Jalopnik; Wikipedia, Carbon black: https://en.wikipedia.org/wiki/Carbon_black) | Edwin Binney, da Binney & Smith (Crayola), produzia negro de fumo para tinta e o aplicou à borracha de pneus (Wikipedia, Edwin Binney: https://en.wikipedia.org/wiki/Edwin_Binney; Mental Floss) | a B.F. Goodrich encomendou o pó em grande quantidade (Jalopnik; Mental Floss) | quem descobriu primeiro e o ano são discutidos, entre 1912 e 1917 (Jalopnik; Mental Floss). As falas dos personagens são encenação.
+Medidor ......: ok (75,0 s; 7,5 mudanças a cada 10 s; maior trecho sem mudança 2,8 s; tela nunca clara demais; integrado -14,0 LUFS; pico -1,4 dBTP; sem silêncio morto)
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 50 caracteres, palavra-chave no começo, SEM hashtag):
+Por que o pneu é preto? A história da fuligem
+
+DESCRIÇÃO (50 palavras ou mais antes dos créditos):
+Os primeiros pneus eram claros, quase brancos, e acabavam rápido. Até que um vendedor de fuligem, dono da empresa dos giz de cera Crayola, entrou na história. Por que o pneu é preto, e não de outra cor?
+O negro de fumo, um pó preto feito de gás queimado, foi misturado à borracha e o desgaste caiu a cerca de um décimo. Quem pensou nisso primeiro e em que ano (entre 1912 e 1917) os historiadores ainda discutem, mas Edwin Binney e a Goodrich estão no centro da história.
+Coisas estranhas que as pessoas faziam, e o motivo esperto por trás delas.
+
+Sons: efeitos CC0 do Freesound por Disarmenemyships, LiezelDippenaar, PearceWilsonKing, TRP, TheBuilder15, Widds, audible-edge, deleted_user_2104797, greenvwbeetle, jmagiera, pan14, shelbyshark, smushy34 e unfa + sons sintetizados. Trilha própria (ACE-Step). Animação 2D própria.
+
+#porque #curiosidades #historia #pneu #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+por que o pneu é preto, pneu preto, cor do pneu, negro de fumo, Edwin Binney, Crayola, Goodrich, pneus brancos, história do pneu, borracha do pneu, curiosidades de carro, por que, curiosidades, engenharia, história
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 2D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 15/12/2026 às 19:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Seu pneu está mais para novo ou para careca: novo ou careca?
+- Playlist (série): Por quê?
+- Vídeo relacionado (campo do Short no Studio): nenhum ainda
+- Legenda: enviar videos-prontos/porque/pneu-preto.srt em Legendas, Português (Brasil)
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Por que o pneu é preto? 🛞
+Os primeiros pneus eram quase brancos e se gastavam rápido. Até que o negro de fumo, um pó de fuligem que Edwin Binney, da empresa dos giz Crayola, já vendia para tinta, foi misturado à borracha. A Goodrich passou a encomendar o pó em toneladas.
+O mais estranho: o desgaste caiu a cerca de um décimo, e até hoje os historiadores discutem quem pensou nisso primeiro e em que ano (entre 1912 e 1917). Na próxima vez que olhar um pneu, é fuligem segurando o carro.
+Seu pneu está novo ou careca? 👇
+#porque #curiosidades #historia #pneu #carro
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 15/12/2026 às 19:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--porque)
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Por que o pneu é preto?
+Os primeiros pneus eram claros, quase brancos
+Era a cor da borracha pura, com zinco misturado
+O problema é que eles se gastavam rápido demais
+Outro pneu careca? Troquei esse mês!
+Sem aditivo, um pneu podia durar menos de oito mil quilômetros
+Enquanto isso, nos Estados Unidos, um homem chamado Edwin Binney vendia fuligem
+Isso mesmo: um pó preto, feito de gás queimado, o negro de fumo
+Ele usava o pó em tinta de impressão, e a empresa dele fazia os giz de cera Crayola
+Se a fuligem é tão fina, ela gruda bem na borracha?
+Alguém misturou o pó preto na borracha, e o pneu mudou
+O desgaste caiu a cerca de um décimo
+Uma fábrica americana, a Goodrich, encomendou o pó em toneladas
+Quem pensou nisso primeiro, e em que ano, os historiadores ainda discutem
+Entre mil novecentos e doze e dezessete, os pneus ficaram pretos
+Então o preto é de propósito?
+Não. O preto veio de brinde, o que importa é a força
+Os pneus de faixa branca antigos são só uma sobra dessa época
+Hoje, uma parte enorme da receita do pneu é esse pó
+Na próxima vez que olhar um pneu, repare: é fuligem segurando o carro
+Comenta FULIGEM se você achava que era só tinta
