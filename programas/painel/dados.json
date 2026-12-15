@@ -57,6 +57,27 @@
   ],
   "videos": [
     {
+      "id": "cinto-tres-pontos",
+      "empresa": "pessoal",
+      "titulo": "Por que o cinto do carro tem 3 pontos?",
+      "etapa": "revisao",
+      "ferramenta": "Remotion (3D com Three.js)",
+      "voz": "Antônio",
+      "roteiro": "porque/cinto-tres-pontos.mp4",
+      "notas": "Medidor ok: 77,3 s, 7,6 mudanças/10 s, -14,6 LUFS, pico -1,8 dBTP. Protagonista Nils Bohlin (Volvo 1958-59).",
+      "atualizado": "2026-12-15",
+      "arquivos": [
+        {
+          "rotulo": "Texto de postagem",
+          "caminho": "porque/cinto-tres-pontos.txt"
+        },
+        {
+          "rotulo": "Capa",
+          "caminho": "porque/cinto-tres-pontos.jpg"
+        }
+      ]
+    },
+    {
       "id": "backup-3-2-1",
       "empresa": "pessoal",
       "titulo": "A regra 3-2-1 que salva a sua empresa",

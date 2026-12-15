@@ -1,0 +1,89 @@
+################################################################################
+  AKYLLA STUDIO  |  POR QUE?  |  O CINTO DE 3 PONTOS
+  Postar em: terça-feira 15/12/2026 às 12h (Brasília), mesmo horário no YouTube e no TikTok
+################################################################################
+
+== 1. ARQUIVOS =================================================================
+Vídeo ........: videos-prontos\porque\cinto-tres-pontos.mp4
+Duração ......: 1min17  |  Formato: 9:16, 1080x1920, 30 fps  |  Tamanho: 34 MB
+Volume .......: -14,6 LUFS (medido)
+Capa sugerida : 1º quadro do vídeo (título já aparece em t=0)
+Legenda .....: videos-prontos\porque\cinto-tres-pontos.srt
+
+== 2. TEMA =====================================================================
+Tema .........: Por que o cinto do carro tem três pontos?
+Categoria ....: carro   |  Nº na fila: 1  |  Formato: Por que? (bonecos 2D)
+Gancho (1º s) : POR QUE O CINTO TEM 3 PONTOS? (fórmula: pergunta do dia a dia)
+Resumo .......: Em 1958 a Volvo contrata o engenheiro Nils Bohlin, que vinha da indústria de aviões. Os carros tinham só uma faixa na cintura, que
+protegia pouco numa batida. Ele desenha e refaz até achar uma faixa só, em diagonal, presa em três pontos (os dois lados do quadril e o ombro), que
+divide a força entre o peito e a bacia. Em 1959 sai o primeiro carro de série com o cinto e a Volvo abre a patente de graça. A Volvo estima mais de um milhão de vidas salvas.
+Fatos usados .: Bohlin trabalhou na Saab com aviões e assentos ejetáveis e entrou na Volvo em 1958 (Wikipedia, Nils Bohlin: https://en.wikipedia.org/wiki/Nils_Bohlin; Volvo Cars, comunicado do cinto de 3 pontos: https://www.volvocars.com/us/media/press-releases/6F9543144E1D82E3/) | cinto de 2 pontos protegia pouco e Bohlin buscou um desenho simples (Volvo Cars, mesmo comunicado; DPMA: https://www.dpma.de/en/explore/milestones/inventions-that-made-history/three-point-safety-belt) | faixa diagonal em 3 pontos espalha a força (Lemelson-MIT: https://lemelson.mit.edu/resources/nils-bohlin; Volvo Group: https://www.volvogroup.com/en/about-us/heritage/three-point-safety-belt.html) | agosto de 1959, Volvo PV544 primeiro carro de série com o cinto (Volvo Cars; Volvo Group) | patente aberta de graça (Volvo Group; PRV: https://prv.se/en/patents/the-advanced-patent-guide/examples-of-what-patents-cost/examples-of-patents/life-saving-invention) | mais de um milhão de vidas é estimativa da Volvo (Volvo Group; Volvo Cars, 50 anos: https://www.volvocars.com/intl/media/press-releases/3994CD9300514746/). As falas dos personagens são encenação.
+Medidor ......: ok (77,3 s; 7,6 mudanças a cada 10 s; maior trecho sem mudança 3,2 s; tela nunca clara demais; integrado -14,6 LUFS; pico -1,8 dBTP; sem silêncio morto)
+
+== 3. YOUTUBE (Shorts) =========================================================
+TÍTULO (até 50 caracteres, palavra-chave no começo, SEM hashtag):
+Por que o cinto do carro tem 3 pontos?
+
+DESCRIÇÃO (50 palavras ou mais antes dos créditos):
+Os carros tinham só uma faixa na cintura, e ela protegia pouco quando alguém batia. Até que um engenheiro que fazia assentos ejetáveis de avião foi parar numa fábrica de carros. Por que o cinto de segurança tem três pontos, e não dois?
+Em 1958 a Volvo contratou o engenheiro sueco Nils Bohlin. Ele desenhou, testou e refez a ideia até chegar ao cinto de três pontos, e em 1959 o Volvo PV544 foi o primeiro carro de série com ele. Depois a Volvo abriu a patente para todos os fabricantes.
+Coisas estranhas que as pessoas faziam, e o motivo esperto por trás delas.
+
+Sons: efeitos CC0 do Freesound por alienbomb, kyles, pan14, TRP, deleted_user_2104797, smushy34, JD_Falotico, klangkonserve, PearceWilsonKing, greenvwbeetle, ninovisalli, Sandermotions, audible-edge, Disarmenemyships, TheBuilder15 e DAVESTALKER + sons sintetizados. Animação 2D própria.
+
+#porque #curiosidades #historia #cinto #shorts
+
+TAGS (separadas por vírgula, até 500 caracteres):
+por que o cinto tem três pontos, cinto de segurança, cinto de 3 pontos, Nils Bohlin, Volvo, Volvo PV544, história do cinto de segurança, segurança no carro, patente grátis, curiosidades de carro, por que, curiosidades, engenharia, história
+
+CONFIGURAÇÃO:
+- Público: NÃO é conteúdo para crianças
+- Conteúdo alterado ou sintético: NÃO (animação 2D, não realista)
+- Categoria: Ciência e tecnologia  |  Idioma do vídeo e do título: Português (Brasil)
+- Visibilidade: Programar para 15/12/2026 às 12:00 (GMT-3) e conferir a hora salva
+- Comentário fixado: Você usa o cinto no banco de trás também: sim ou às vezes?
+- Playlist (série): Por quê?
+- Vídeo relacionado (campo do Short no Studio): nenhum ainda
+- Legenda: enviar videos-prontos/porque/cinto-tres-pontos.srt em Legendas, Português (Brasil)
+
+== 4. TIKTOK ===================================================================
+LEGENDA (o TikTok aceita até 4.000 caracteres; use 400 a 900. Só a 1ª linha aparece no feed antes do "mais"):
+Por que o cinto do carro tem três pontos? 🚗
+Em 1958 a Volvo contratou Nils Bohlin, um engenheiro que fazia assentos ejetáveis de avião. Os carros só tinham uma faixa na cintura, e ela protegia pouco numa batida. Ele desenhou, testou e refez até achar o cinto de três pontos, que o Volvo PV544 trouxe de série em 1959.
+O mais estranho: a Volvo abriu a patente e deixou todo mundo usar de graça, e hoje estima que o cinto já salvou mais de um milhão de vidas. Aqui no Brasil ele é obrigatório em todos os bancos.
+Você usa o cinto no banco de trás também? 👇
+#porque #curiosidades #historia #cinto #carro
+
+CONFIGURAÇÃO:
+- Quem pode ver: Todos  |  Rótulo de conteúdo de IA: desligado
+- Quando publicar: Programar 15/12/2026 às 12:00 (Horário local GMT-3)
+- Capa: o quadro do título (início do vídeo)
+
+== 5. CHECKLIST DE POSTAGEM ====================================================
+[ ] YouTube programado e hora conferida      Link: ______________________
+[ ] TikTok programado (perfil @akylla.studio)
+[ ] Depois de postar: avisar o Claude para marcar "agendado" na fila (--porque)
+
+== 6. NARRAÇÃO COMPLETA (para conferência) =====================================
+Por que o cinto do carro tem três pontos?
+Em 1958, a Volvo contratou um engenheiro sueco chamado Nils Bohlin
+Ele vinha da indústria de aviões, onde ajudou a criar assentos ejetáveis
+Mas nos carros, o cinto era só uma faixa na cintura
+Isso aperta a barriga! Eu não uso
+Numa batida, o corpo dobrava por cima da faixa, e quase nada o segurava
+Bohlin queria um cinto que qualquer pessoa prendesse em um segundo
+Preciso segurar o peito e o quadril ao mesmo tempo
+Ele desenhou, testou e refez, até achar o jeito
+Uma faixa só, em diagonal, presa em três pontos
+No quadril, dos dois lados, e no ombro
+Na batida, a força se divide entre o peito e a bacia
+Os ossos mais fortes do corpo
+Em 1959, o primeiro carro de série com esse cinto saiu da fábrica, um Volvo PV544
+Aí veio a decisão mais estranha
+Vai vender a ideia só para você?
+Não. O cinto só salva se estiver em todos os carros
+A Volvo abriu a patente e deixou todo mundo usar de graça
+Hoje a Volvo estima que ele já salvou mais de um milhão de vidas
+Repare na próxima viagem: a faixa sempre cruza do ombro ao quadril
+Cinto colocado, vamos!
+Comenta CINTO se você já deu bronca em quem esquece dele
